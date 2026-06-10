@@ -1,0 +1,78 @@
+{
+  "fire_spread/frp": {
+    "min": 0.0,
+    "max": 5603.628158569336
+  },
+  "veg_fm_topo/fbfm13": {
+    "min": 1.0,
+    "max": 99.0
+  },
+  "veg_fm_topo/fbfm40": {
+    "min": 91.0,
+    "max": 203.0
+  },
+  "veg_fm_topo/asp": {
+    "min": -1.0,
+    "max": 359.0
+  },
+  "veg_fm_topo/elev": {
+    "min": 0.0,
+    "max": 3640.0
+  },
+  "veg_fm_topo/slpd": {
+    "min": 0.0,
+    "max": 76.0
+  },
+  "fuel_structure/adj": {
+    "min": 1.0,
+    "max": 1.0
+  },
+  "fuel_structure/cbd": {
+    "min": 0.0,
+    "max": 45.0
+  },
+  "fuel_structure/cbh": {
+    "min": 0.0,
+    "max": 100.0
+  },
+  "fuel_structure/cc": {
+    "min": 0.0,
+    "max": 95.0
+  },
+  "fuel_structure/ch": {
+    "min": 0.0,
+    "max": 430.0
+  },
+  "high_res_climate/lh": {
+    "min": 30.0,
+    "max": 206.5260009765625
+  },
+  "high_res_climate/lw": {
+    "min": 60.0,
+    "max": 172.33473205566406
+  },
+  "high_res_climate/m1": {
+    "min": 0.596290647983551,
+    "max": 59.99999237060547
+  },
+  "high_res_climate/m10": {
+    "min": 1.6003130674362183,
+    "max": 59.571170806884766
+  },
+  "high_res_climate/m100": {
+    "min": 3.3456950187683105,
+    "max": 38.16156768798828
+  },
+  "high_res_climate/wd": {
+    "min": 0.0,
+    "max": 360.0
+  },
+  "high_res_climate/ws": {
+    "min": 0.0,
+    "max": 44.061767578125
+  },
+  "veg_fm_topo/roads": {
+    "min": 0.0,
+    "max": 23.0
+  }
+}
