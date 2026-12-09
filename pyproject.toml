@@ -9,14 +9,14 @@ dependencies = [
     "geopandas==1.0.1",
     "grpcio==1.71.0",
     "matplotlib==3.9.4",
-    "numpy==1.24.0",
+    "numpy>=1.25,<2",
     "pandas==2.3.0",
     "protobuf==6.31.1",
     "psutil==7.0.0",
     "rasterio==1.4.3",
     "Requests==2.32.4",
     "tqdm==4.66.2",
-    "xarray==2024.7.0",
+    "xarray>=2024.10",
     "cfgrib==0.9.15.1",
     "dask==2024.8.0",
     "netCDF4==1.7.2",
@@ -24,6 +24,7 @@ dependencies = [
     "imageio==2.37.3",
     "imageio-ffmpeg==0.6.0",
     "pyyaml==6.0.2",
+    "zarr>=3,<3.1.6",
 ]
 
 [project.optional-dependencies]

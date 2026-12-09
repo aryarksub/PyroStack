@@ -9,6 +9,7 @@ from rasterio.features import rasterize
 from rasterio.transform import from_origin
 
 import util.general_util as gen_util
+import util.processing_util as proc_util
 
 # Supress SettingWithCopyWarning
 pd.set_option('mode.chained_assignment', None)
@@ -329,12 +330,14 @@ def driver_feds(
                 raise ValueError(f'GDF for variable {var} is empty')
 
         final_out_tif = gen_util.get_output_data_filename(fid, var, gen_util.subdir_firespread)
+        crs_projected = proc_util.get_crs_projected(fid)
 
         rasterize_gdf_and_save_as_tif(
             gdfs[var],
             out_tif=var_tif,
             gdf_times=times,
             time_range=trange,
+            crs=crs_projected,
             use_prev=use_prev,
             conv_delta=conv_delta,
             out_transform=final_transform,
@@ -524,12 +527,14 @@ def driver_frp(
     )
 
     final_out_tif = gen_util.get_output_data_filename(fid, var, gen_util.subdir_firespread)
+    crs_projected = proc_util.get_crs_projected(fid)
 
     final_transform, final_width, final_height = get_canonical_grid_from_bounds(final_bounds, res)
     rasterize_frp_and_save_as_tif(
         gdf_farea_rd,
         df_fp,
         out_tif=var_tif,
+        crs=crs_projected,
         start_time=fire_start,
         end_time=fire_end,
         num_hours=num_hours,

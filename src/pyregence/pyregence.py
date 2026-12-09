@@ -196,8 +196,9 @@ def driver_pyregence(fid, fire_center, fire_start, fire_hours, plot_types=[]):
             for vtype in gen_util.var_types
         ]
 
-        # Change CRS of original data to EPSG:5070
-        proc_util.change_tif_crs(pyr_var_fnames[0], pyr_var_fnames[1], 'EPSG:5070')
+        # Change CRS of original data to projected coordinates
+        crs_projected = proc_util.get_crs_projected(fid)
+        proc_util.change_tif_crs(pyr_var_fnames[0], pyr_var_fnames[1], crs_projected)
         # Resample CRS-converted data to resolution defined in resample_tif
         # For fuel/topography data, resample to 30m; for high-res climate data, resample to 600m
         # Use 30 or 600 based on which is closer to original resolution of CRS-converted data

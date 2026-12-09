@@ -4,6 +4,7 @@ import pandas as pd
 from era5.era5 import driver_era5
 from landfire.landfire import driver_landfire
 from pyregence.pyregence import driver_pyregence
+from local_store.high_res_climate import driver_local_high_res_climate
 import util.feds_util as feds_util
 import util.general_util as gen_util
 import util.processing_util as proc_util
@@ -14,7 +15,7 @@ firelist = pd.read_csv(feds_util.feds_firelist, index_col=0)
 
 def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True, verbose=False, plot=[], 
                         batch_plot=False, all_plot=False, del_sources=gen_util.data_sources, del_intermediate=False,
-                        validate=False):
+                        validate=False, download=True):
     """
     Driver function to process a single fire. Processing includes downloading data from different sources (ERA5, Pyregence,
     LANDFIRE, FEDS), cropping/rasterizing/resampling as needed, and creating plots of the layers.
@@ -37,6 +38,7 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         del_intermediate (bool, optional): True if intermediate downloaded data (e.g. zip/tar files) should be deleted;
          False otherwise. Defaults to False.
         validate (bool, optional): True if processed output should be validated; False otherwise. Defaults to False.
+        download (bool, optional): True to download data sources from API; False to retrieve from local storage. Defaults to True.
 
     Raises:
         ValueError: Occurs when the downloaded data is invalid (e.g. layer value is outside of min/max range).
@@ -53,14 +55,15 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     
     gen_util.create_dirs_for_fire(fid)
     # West/South/East/North bounds for the fire
-    bnds = proc_util.bufferbnds(gdf_farea_rd.total_bounds, res=0.005, bufgd=1)
+    bnds = proc_util.bufferbnds(gdf_farea_rd.total_bounds, res=0.1, bufgd=3)
     df_t = pd.to_datetime(gdf_farea_rd.t)
     # Add time-buffer to DataFrame
     df_t_with_buffer = proc_util.add_time_buffers(df_t)
 
-    # Convert gdf_farea to EPSG:5070
-    gdf_farea_5070 = gdf_farea_rd.to_crs('EPSG:5070') 
-    bounds_5070 = gdf_farea_5070.total_bounds
+    # Convert gdf_farea to projected coordinates (EPSG:5070 for CONUS, EPSG:3338 for AK)
+    crs_projected = proc_util.get_crs_projected(fid)
+    gdf_farea_projected = gdf_farea_rd.to_crs(crs_projected)
+    bounds_projected = gdf_farea_projected.total_bounds
 
     # Get fire center
     fire_row = firelist[firelist['Event_ID'] == fid]
@@ -84,18 +87,26 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         driver_era5(
             fid, era5_vars, df_t_with_buffer, bnds, 
             gen_util.get_era5_nc_filename(fid), 
-            plot_types=gen_util.var_types if gen_util.subdir_era5 in plot else []
+            plot_types=gen_util.var_types if gen_util.subdir_era5 in plot else [],
+            download=download
         )
     else:
         if verbose: print(f'No ERA5 variables specified; not getting ERA5 data for fire {fid}')
 
     # Pyregence download
     if do_pyr:
-        if verbose: print(f'Getting Pyregence data for fire {fid}')
-        driver_pyregence(
-            fid, (center_lat, center_lon), fire_start, fire_hours, 
-            plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
-        )
+        if download:
+            if verbose: print(f'Getting Pyregence data for fire {fid}')
+            driver_pyregence(
+                fid, (center_lat, center_lon), fire_start, fire_hours, 
+                plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
+            )
+        else:
+            if verbose: print(f'Retrieving high-res climate data from local storage for fire {fid}')
+            driver_local_high_res_climate(
+                fid, ['fm1', 'fm10', 'fm100', 'fm1_simard', 'fm10_simard', 'fm100_simard', 'herb', 'woody', 'herb_gsi1', 'woody_gsi1', 'wind'], df_t_with_buffer, bounds_projected, 
+                plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
+            )
     else:
         if verbose: print(f'Skipping Pyregence data for fire {fid}')
 
@@ -105,7 +116,8 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
 
         driver_landfire(
             fid, lf_vars, bnds, fire_start, 
-            plot_types=gen_util.var_types if gen_util.subdir_lf in plot else []
+            plot_types=gen_util.var_types if gen_util.subdir_lf in plot else [],
+            download=download
         )
     else:
         if verbose: print(f'No LANDFIRE variables specified; not getting LANDFIRE data for fire {fid}')       
@@ -115,9 +127,10 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     non_feds_input_tifs, pre_proc_non_feds_output_tifs = gen_util.get_all_var_and_output_tifs_for_fire(
         fid, exclude=[gen_util.subdir_feds]
     )
+    
     # The output TIFs here are post-processing and may not exist if the fire is being processed for the first time
     post_proc_non_feds_output_tifs = gen_util.get_all_tifs_in_output_dir_for_fire(fid)
-
+    
     # If no output TIFs do not exist, stop processing (there is an issue)
     if len(post_proc_non_feds_output_tifs) == 0 and len(pre_proc_non_feds_output_tifs) == 0:
         if verbose:
@@ -127,7 +140,7 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     elif len(pre_proc_non_feds_output_tifs) != 0:
         non_feds_output_tifs = pre_proc_non_feds_output_tifs
         # Make all non-FEDS TIFs centered and cropped to the same region
-        proc_util.center_and_crop_tifs_to_same_area(non_feds_input_tifs, non_feds_output_tifs, bounds_5070)
+        proc_util.center_and_crop_tifs_to_same_area(non_feds_input_tifs, non_feds_output_tifs, bounds_projected)
     # Otherwise, we have post-processing output TIFs, so continue with those
     else:
         non_feds_output_tifs = post_proc_non_feds_output_tifs
@@ -222,9 +235,10 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         remove_intermediate=del_intermediate,
         verbose=verbose
     )
+
 def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True, verbose=False, 
                            plot=[], batch_plot=False, all_plot=False, del_sources=gen_util.data_sources, del_intermediate=False, 
-                           validate=False):
+                           validate=False, download=True):
     """
     Driver function to process multiple fire. Processing includes downloading data from different sources (ERA5, Pyregence,
     LANDFIRE, FEDS), cropping/rasterizing/resampling as needed, and creating plots of the layers. The multiple fires to process
@@ -249,6 +263,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
         del_intermediate (bool, optional): True if intermediate downloaded data (e.g. zip/tar files) should be deleted;
          False otherwise. Defaults to False.
         validate (bool, optional): True if processed output should be validated; False otherwise. Defaults to False.
+        download (bool, optional): True to download data sources from API; False to retrieve from local storage. Defaults to True.
     """
     if len(fid_list) == 0 and fid_file is None:
         if verbose:
@@ -262,7 +277,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
         for fid in fid_list:
             process_single_fire(
                 fid, era5_vars, do_pyr, lf_vars, do_feds, verbose, plot, batch_plot, all_plot, del_sources, del_intermediate,
-                validate=validate
+                validate=validate, download=download
             )
             count += 1
             if count % 10 == 0 or count == len(fid_list):
@@ -276,7 +291,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
                     fid = line.strip()
                     process_single_fire(
                         fid, era5_vars, do_pyr, lf_vars, do_feds, verbose, plot, batch_plot, all_plot, del_sources, del_intermediate,
-                        validate=validate
+                        validate=validate, download=download
                     )
                     count += 1
                     if count % 20 == 0:
@@ -368,17 +383,18 @@ def random_select_fids(n=5, size_threshold=None, min_size=1000, duration_thresho
     return sample_fids
 
 if __name__=='__main__':
+    download = False
+
     creek_id = 'CA3720111927220200905'
     zogg_id = 'CA4054112256820200927'
     caldor_id = 'CA3858612053820210815'
-    temp_id = 'CA3338011743020180706'
 
     # To skip ERA5 download, set era5_vars = []
     era5_vars = ['surface_pressure', 'total_precipitation', '2m_temperature', '2m_dewpoint_temperature']
     # To skip Pyregence download, set get_pyr_data = False
     get_pyr_data = True
     # To skip LANDFIRE download, set lf_vars = []
-    lf_vars = ['ASP', 'ELEV', 'SLPD', 'EVT', 'FBFM13', 'FBFM40', 'ROADS']
+    lf_vars = ['ASP', 'ELEV', 'SLPD', 'EVT', 'FBFM13', 'FBFM40', 'ROADS', 'CC', 'CH', 'CBD', 'CBH']
     # To skip FEDS rasterization, set rasterize_feds = False
     rasterize_feds = True
     # To skip plotting, set plot_sources = []
@@ -386,16 +402,123 @@ if __name__=='__main__':
     
     # True : FIDs should be randomly selected
     # False: Use hard-coded FID(s)
-    do_sample_fids = True
+    do_sample_fids = False
 
     if do_sample_fids:
         fids_to_use = random_select_fids(n=1, min_size=1000, size_threshold=2000000, duration_threshold=150, method='random')
     else:
-        fids_to_use = [temp_id]
+        fids_to_use = ['CA3604711863120210910']
+        '''
+        fids_to_use = ['AK6089215721820220609', 'AK6465615244420130803', 'AK6426716014820170607', 'AK6508315160020150621', 'AK6428014593920230724', 'AK6393915220320130622', 'AK6607314222520190618', 'AK6118715463620150624', 'AK6149815578120150620', 'AK6350015174920190626', 'AK6576015988620190620', 'AK6519015119220230725', 'AK6077115639720200614', 'AK6578915762720150620', 'AK6586715326720150622', 'AK6475614646320190626', 'AK6436414900720150621', 'AK6524416010220190610', 'AK6149015915820160714', 'AK6566915397220220704', 'AK6412116029820130620', 'AK6333316183320140812', 'AK6585414957920200605', 'AK6258916346620220610', 'AK6057715534020160716', 'AK6296815936720150603', 'AK6534014119920220702', 'AK6455315210720150621', 'AK6388415351220150705', 'AK6171715759320190710']
+        '''
+        '''
+        fids_to_use = [
+            'ID4553611580520210823',
+            'NM3340610828920230519',
+            'WY4270611067920180916',
+            'OR4298012228220170729',
+            'MT4735311366620230718',
+            'OR4269312315820180716',
+            'ID4782411661420230803',
+            'CA4166512205420210628',
+            'ID4574911465420220901',
+            'NM3320410805920220514',
+            'AZ3381210982120171103',
+            'OR4395212248120210727',
+            'WA4872212113620230729',
+            'ID4636111481620220831',
+            'WY4494710777120210717',
+            'CA3795411955220220808',
+            'CO3985110606520200814',
+            'CA3850412233720200817',
+            'WA4879911726120170715',
+            'CA4159512351220230815',
+            'NM3583110586320200818',
+            'CO3991610764020180729',
+            'AZ3368910927620210616',
+            'ID4542611493820220820',
+            'UT3986911122820210604',
+            'UT3935811121620180607',
+            'OR4290412284620210802',
+            'NV4006311484620180813',
+            'MT4850811564920170830',
+            'WA4845112057920180729',
+            'OR4472811870820220822',
+            'WA4870812037220180811',
+            'MT4896011593020180729',
+            'NM3385010753320220501',
+            'AZ3345510938920210616',
+            'WY4219011071520170804',
+            'MT4616511024820210717',
+            'MT4795711307120170816',
+            'MT4775411540420170830',
+            'CO3749610529120180627',
+            'CA3627011849820170925',
+            'WA4796412068520220909',
+            'MT4817010962220170827',
+            'WA4888612140620220825',
+            'MT4665411363020170719',
+            'ID4524811543720200826',
+            'AZ3487111328820230701',
+            'CA3742412156820200816',
+            'NM3518410813520180412',
+            'WA4772812134620220910',
+            'AZ3414011221820210630',
+            'NM3302810845420230722',
+            'MT4727311313820170716',
+            'AZ3340811121020190608',
+            'AZ3631111214520171017',
+            'ID4663811466720210707',
+            'CA4137212367320230815',
+            'CA3612312160220200819',
+            'CA3966012280920200817',
+            'WY4234910689720190824',
+            'MT4577511386820220826',
+            'CA4010912278920190905',
+            'CA4077112312420170831',
+            'WA4877811903420210803',
+            'CA3867312307820200817',
+            'CA3568711855020210818',
+            'CA3424811795920200906',
+            'ID4562711495120220823',
+            'AZ3309311057520200821',
+            'ID4558511544420210705',
+            'MT4726811348520170724',
+            'WA4879111827120210805',
+            'OR4282612280720180716',
+            'ID4624611454720170813',
+            'NM3362410524420190619',
+            'CA4145912232920210625',
+            'FL2601008090020180410',
+            'ID4381111498020220814',
+            'AZ3662811235020200608',
+            'CA3726212222320200816',
+            'CA3906012314020180727',
+            'AZ3494811187820180729',
+            'CA4005312066920190904',
+            'OR4480012022420180817',
+            'ID4453711616920220813',
+            'CA4075212333720210731',
+            'OK3441309727820210304',
+            'OR4294112254720170808',
+            'NM3597510490820180628',
+            'CO3933610852620200731',
+            'CA3720111927220200905',
+            'CA4156412340420210801',
+            'ID4582211488520170831',
+            'MT4749511506020170829',
+            'CA4168112342020230816',
+            'ID4451711501920190710',
+            'MT4702111269120170715',
+            'OR4275312292520180715',
+            'ID4762711608320210708',
+            'WY4117610642220200917',
+        ]
+        '''
     
     # Standard procedure is to use del_sources=gen_util.data_sources to delete temporary created data files
     process_multiple_fires(
         fid_list=fids_to_use, era5_vars=era5_vars, do_pyr=get_pyr_data, lf_vars=lf_vars, do_feds=rasterize_feds,
         verbose=True, plot=plot_sources, batch_plot=False, all_plot=False, del_sources=gen_util.data_sources,
-        del_intermediate=False, validate=False
+        del_intermediate=True, validate=False, download=download
     )
