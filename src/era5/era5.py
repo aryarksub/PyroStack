@@ -137,7 +137,7 @@ def convert_era5_nc_to_tif(ds, fid, data_variables):
         # Compute transform (assumes regular grid)
         res_lat = abs(lat[1] - lat[0])
         res_lon = abs(lon[1] - lon[0])
-        from_origin(west=lon[0] - res_lon / 2, north=lat[0] + res_lat / 2, xsize=res_lon, ysize=res_lat)
+        transform = from_origin(west=lon[0] - res_lon / 2, north=lat[0] + res_lat / 2, xsize=res_lon, ysize=res_lat)
 
         # Write to multi-band GeoTIFF
         with rasterio.open(
