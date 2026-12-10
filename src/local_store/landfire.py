@@ -7,7 +7,7 @@ import shutil
 from util.feds_util import feds_firelist
 import util.general_util as gen_util
 
-STORE = "path/to/local/landfire/tifs" # path to pre-processed landfire tifs built by local_processing/landfire/build_tifs.py
+STORE = "path/to/local/landfire/tifs" # path to pre-processed landfire tifs built by local_processing/landfire/extract_tifs.py
 
 #define the earliest possible date for a LF version to be the optimal version
 LF_cutoffs = [

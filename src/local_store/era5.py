@@ -5,8 +5,8 @@ import xarray as xr
 from util.validation_util import GLOBAL_NULL_VALUE
 
 STORES = {
-    "conus": "/dfs10/jranders_lab2/projects/ERA5-Land/data/era5land_conus_2012_2024.zarr",
-    "ak": "/dfs10/jranders_lab2/projects/ERA5-Land/data/era5land_alaska_2012_2024.zarr",
+    "conus": "path/to/era5land/conus/zarr", # path to downloaded zarr store of ERA5-Land built by local_processing/era5/era5land_arco_to_zarr.py
+    "ak": "path/to/era5land/alaska/zarr",
 }
 
 SCHEMA = {

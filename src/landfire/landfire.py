@@ -203,6 +203,7 @@ def driver_landfire(fid, var_names, bounds, fire_start, plot_types=[], download=
         fire_start (pandas.TimeStamp): Time of fire start (including buffer).
         plot_types (list, optional): List of types of data plots should be created for. Available types of data are listed
          in gen_util.var_types. Defaults to [].
+        download (bool, optional): True to download from API; False to retrieve from local storage. Defaults to True.
 
     Raises:
         RuntimeError: Occurs when LANDFIRE download failed.

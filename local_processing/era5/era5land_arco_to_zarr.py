@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Retrieve ERA5-Land hourly (t2m, d2m, sp, tp) from ECMWF's ARCO Zarr mirror
 

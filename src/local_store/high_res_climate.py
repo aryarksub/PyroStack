@@ -24,7 +24,7 @@ SCHEMA = {
     'woody_gsi1' : 'lw_gsi1'
 }
 
-STORE = "/dfs10/jranders_lab2/projects/FuelMoisture/data/store"
+STORE = "path/to/high_res_climate/store" # path to local high_res_climate store built by local_processing/high_res_climate
 PRELIM = "/dfs10/jranders_lab2/projects/FuelMoisture/data/store/experiments/prelim_events" #TODO: remove prelim later
 
 ROOTS = {"t2m": "met", "d2m": "met", "wspd": "met", "wdir": "met", "ghi": "met",

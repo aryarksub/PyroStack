@@ -172,6 +172,7 @@ def driver_era5(fid, vars, df_t, bounds, out_nc_file, plot_types=[], download=Tr
         out_nc_file (str): Name of file to which final data will be stored (should have .nc suffix for NetCDF format).
         plot_types (list, optional): List of types of data plots should be created for. Available types of data are listed
          in gen_util.var_types. Defaults to [].
+        download (bool, optional): True to download from API; False to retrieve from local storage. Defaults to True.
     """
 
     # Download ERA5 data
