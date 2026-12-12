@@ -154,12 +154,17 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     if do_feds:
         if verbose: print(f'Getting/Rasterizing FEDS data for fire {fid}')
         feds_util.driver_feds(
-            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours, 
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
             plot_orig=True if gen_util.subdir_feds in plot else False,
             use_prev=False, conv_delta=conversion_delta
         )
         feds_util.driver_frp(
-            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours, 
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
+            plot_orig=True if gen_util.subdir_feds in plot else False,
+            use_prev=False, conv_delta=conversion_delta
+        )
+        feds_util.driver_frpconf(
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
             plot_orig=True if gen_util.subdir_feds in plot else False,
             use_prev=False, conv_delta=conversion_delta
         )

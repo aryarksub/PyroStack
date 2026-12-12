@@ -247,6 +247,10 @@ def driver_local_high_res_climate(fid, var_high_res, df_t, bounds, res=600, plot
     start_of_first_day = df_t.min().normalize()
     end_of_last_day = df_t.max().normalize() + pd.Timedelta(hours=23)
 
+    if region == 'ak' and start_of_first_day.year < 2013:
+        # High res climate is not available in 2012 for AK
+        return
+
     rows, cols = source_window(region, padded_bounds, res, crs_projected)
     cube = lambda v: open_cube(STORE, region, v, start_of_first_day, end_of_last_day, rows, cols)
     weights = None
