@@ -4,6 +4,7 @@ import pandas as pd
 from era5.era5 import driver_era5
 from landfire.landfire import driver_landfire
 from pyregence.pyregence import driver_pyregence
+from local_store.high_res_climate import driver_local_high_res_climate
 import util.feds_util as feds_util
 import util.general_util as gen_util
 import util.processing_util as proc_util
@@ -14,7 +15,7 @@ firelist = pd.read_csv(feds_util.feds_firelist, index_col=0)
 
 def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True, verbose=False, plot=[], 
                         batch_plot=False, all_plot=False, del_sources=gen_util.data_sources, del_intermediate=False,
-                        validate=False):
+                        validate=False, download=True):
     """
     Driver function to process a single fire. Processing includes downloading data from different sources (ERA5, Pyregence,
     LANDFIRE, FEDS), cropping/rasterizing/resampling as needed, and creating plots of the layers.
@@ -37,6 +38,7 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         del_intermediate (bool, optional): True if intermediate downloaded data (e.g. zip/tar files) should be deleted;
          False otherwise. Defaults to False.
         validate (bool, optional): True if processed output should be validated; False otherwise. Defaults to False.
+        download (bool, optional): True to download data sources from API; False to retrieve from local storage. Defaults to True.
 
     Raises:
         ValueError: Occurs when the downloaded data is invalid (e.g. layer value is outside of min/max range).
@@ -53,14 +55,15 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     
     gen_util.create_dirs_for_fire(fid)
     # West/South/East/North bounds for the fire
-    bnds = proc_util.bufferbnds(gdf_farea_rd.total_bounds, res=0.005, bufgd=1)
+    bnds = proc_util.bufferbnds(gdf_farea_rd.total_bounds, res=0.1, bufgd=3)
     df_t = pd.to_datetime(gdf_farea_rd.t)
     # Add time-buffer to DataFrame
     df_t_with_buffer = proc_util.add_time_buffers(df_t)
 
-    # Convert gdf_farea to EPSG:5070
-    gdf_farea_5070 = gdf_farea_rd.to_crs('EPSG:5070') 
-    bounds_5070 = gdf_farea_5070.total_bounds
+    # Convert gdf_farea to projected coordinates (EPSG:5070 for CONUS, EPSG:3338 for AK)
+    crs_projected = proc_util.get_crs_projected(fid)
+    gdf_farea_projected = gdf_farea_rd.to_crs(crs_projected)
+    bounds_projected = gdf_farea_projected.total_bounds
 
     # Get fire center
     fire_row = firelist[firelist['Event_ID'] == fid]
@@ -84,18 +87,26 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         driver_era5(
             fid, era5_vars, df_t_with_buffer, bnds, 
             gen_util.get_era5_nc_filename(fid), 
-            plot_types=gen_util.var_types if gen_util.subdir_era5 in plot else []
+            plot_types=gen_util.var_types if gen_util.subdir_era5 in plot else [],
+            download=download
         )
     else:
         if verbose: print(f'No ERA5 variables specified; not getting ERA5 data for fire {fid}')
 
     # Pyregence download
     if do_pyr:
-        if verbose: print(f'Getting Pyregence data for fire {fid}')
-        driver_pyregence(
-            fid, (center_lat, center_lon), fire_start, fire_hours, 
-            plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
-        )
+        if download:
+            if verbose: print(f'Getting Pyregence data for fire {fid}')
+            driver_pyregence(
+                fid, (center_lat, center_lon), fire_start, fire_hours, 
+                plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
+            )
+        else:
+            if verbose: print(f'Retrieving high-res climate data from local storage for fire {fid}')
+            driver_local_high_res_climate(
+                fid, ['fm1', 'fm10', 'fm100', 'fm1_simard', 'fm10_simard', 'fm100_simard', 'herb', 'woody', 'herb_gsi1', 'woody_gsi1', 'wind'], df_t_with_buffer, bounds_projected, 
+                plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
+            )
     else:
         if verbose: print(f'Skipping Pyregence data for fire {fid}')
 
@@ -105,7 +116,8 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
 
         driver_landfire(
             fid, lf_vars, bnds, fire_start, 
-            plot_types=gen_util.var_types if gen_util.subdir_lf in plot else []
+            plot_types=gen_util.var_types if gen_util.subdir_lf in plot else [],
+            download=download
         )
     else:
         if verbose: print(f'No LANDFIRE variables specified; not getting LANDFIRE data for fire {fid}')       
@@ -115,9 +127,10 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     non_feds_input_tifs, pre_proc_non_feds_output_tifs = gen_util.get_all_var_and_output_tifs_for_fire(
         fid, exclude=[gen_util.subdir_feds]
     )
+    
     # The output TIFs here are post-processing and may not exist if the fire is being processed for the first time
     post_proc_non_feds_output_tifs = gen_util.get_all_tifs_in_output_dir_for_fire(fid)
-
+    
     # If no output TIFs do not exist, stop processing (there is an issue)
     if len(post_proc_non_feds_output_tifs) == 0 and len(pre_proc_non_feds_output_tifs) == 0:
         if verbose:
@@ -127,7 +140,7 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     elif len(pre_proc_non_feds_output_tifs) != 0:
         non_feds_output_tifs = pre_proc_non_feds_output_tifs
         # Make all non-FEDS TIFs centered and cropped to the same region
-        proc_util.center_and_crop_tifs_to_same_area(non_feds_input_tifs, non_feds_output_tifs, bounds_5070)
+        proc_util.center_and_crop_tifs_to_same_area(non_feds_input_tifs, non_feds_output_tifs, bounds_projected)
     # Otherwise, we have post-processing output TIFs, so continue with those
     else:
         non_feds_output_tifs = post_proc_non_feds_output_tifs
@@ -141,12 +154,17 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
     if do_feds:
         if verbose: print(f'Getting/Rasterizing FEDS data for fire {fid}')
         feds_util.driver_feds(
-            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours, 
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
             plot_orig=True if gen_util.subdir_feds in plot else False,
             use_prev=False, conv_delta=conversion_delta
         )
         feds_util.driver_frp(
-            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours, 
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
+            plot_orig=True if gen_util.subdir_feds in plot else False,
+            use_prev=False, conv_delta=conversion_delta
+        )
+        feds_util.driver_frpconf(
+            fid, largest_var_tif_bounds, res=300.0, fire_start=fire_start, num_hours=fire_hours,
             plot_orig=True if gen_util.subdir_feds in plot else False,
             use_prev=False, conv_delta=conversion_delta
         )
@@ -222,9 +240,10 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         remove_intermediate=del_intermediate,
         verbose=verbose
     )
+
 def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True, verbose=False, 
                            plot=[], batch_plot=False, all_plot=False, del_sources=gen_util.data_sources, del_intermediate=False, 
-                           validate=False):
+                           validate=False, download=True):
     """
     Driver function to process multiple fire. Processing includes downloading data from different sources (ERA5, Pyregence,
     LANDFIRE, FEDS), cropping/rasterizing/resampling as needed, and creating plots of the layers. The multiple fires to process
@@ -249,6 +268,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
         del_intermediate (bool, optional): True if intermediate downloaded data (e.g. zip/tar files) should be deleted;
          False otherwise. Defaults to False.
         validate (bool, optional): True if processed output should be validated; False otherwise. Defaults to False.
+        download (bool, optional): True to download data sources from API; False to retrieve from local storage. Defaults to True.
     """
     if len(fid_list) == 0 and fid_file is None:
         if verbose:
@@ -262,7 +282,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
         for fid in fid_list:
             process_single_fire(
                 fid, era5_vars, do_pyr, lf_vars, do_feds, verbose, plot, batch_plot, all_plot, del_sources, del_intermediate,
-                validate=validate
+                validate=validate, download=download
             )
             count += 1
             if count % 10 == 0 or count == len(fid_list):
@@ -276,7 +296,7 @@ def process_multiple_fires(fid_list=[], fid_file=None, era5_vars=[], do_pyr=True
                     fid = line.strip()
                     process_single_fire(
                         fid, era5_vars, do_pyr, lf_vars, do_feds, verbose, plot, batch_plot, all_plot, del_sources, del_intermediate,
-                        validate=validate
+                        validate=validate, download=download
                     )
                     count += 1
                     if count % 20 == 0:
@@ -368,17 +388,18 @@ def random_select_fids(n=5, size_threshold=None, min_size=1000, duration_thresho
     return sample_fids
 
 if __name__=='__main__':
+    download = False
+
     creek_id = 'CA3720111927220200905'
     zogg_id = 'CA4054112256820200927'
     caldor_id = 'CA3858612053820210815'
-    temp_id = 'CA3338011743020180706'
 
     # To skip ERA5 download, set era5_vars = []
     era5_vars = ['surface_pressure', 'total_precipitation', '2m_temperature', '2m_dewpoint_temperature']
     # To skip Pyregence download, set get_pyr_data = False
     get_pyr_data = True
     # To skip LANDFIRE download, set lf_vars = []
-    lf_vars = ['ASP', 'ELEV', 'SLPD', 'EVT', 'FBFM13', 'FBFM40', 'ROADS']
+    lf_vars = ['ASP', 'ELEV', 'SLPD', 'EVT', 'FBFM13', 'FBFM40', 'ROADS', 'CC', 'CH', 'CBD', 'CBH']
     # To skip FEDS rasterization, set rasterize_feds = False
     rasterize_feds = True
     # To skip plotting, set plot_sources = []
@@ -386,16 +407,16 @@ if __name__=='__main__':
     
     # True : FIDs should be randomly selected
     # False: Use hard-coded FID(s)
-    do_sample_fids = True
+    do_sample_fids = False
 
     if do_sample_fids:
         fids_to_use = random_select_fids(n=1, min_size=1000, size_threshold=2000000, duration_threshold=150, method='random')
     else:
-        fids_to_use = [temp_id]
+        fids_to_use = ['CA3858612053820210815']
     
     # Standard procedure is to use del_sources=gen_util.data_sources to delete temporary created data files
     process_multiple_fires(
         fid_list=fids_to_use, era5_vars=era5_vars, do_pyr=get_pyr_data, lf_vars=lf_vars, do_feds=rasterize_feds,
         verbose=True, plot=plot_sources, batch_plot=False, all_plot=False, del_sources=gen_util.data_sources,
-        del_intermediate=False, validate=False
+        del_intermediate=True, validate=False, download=download
     )

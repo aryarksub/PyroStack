@@ -2,17 +2,40 @@ import os
 import argparse
 import zipfile
 import pandas as pd
+import numpy as np
 import rasterio
 from rasterio.windows import from_bounds, Window
-from rasterio.warp import transform_bounds, reproject, Resampling
-from rasterio.transform import from_origin
-import numpy as np
 import time
 import tempfile
 import shutil
 import math
 
 def get_zip_path_from_LF_version_and_variable(landfire_dir, LF_year, variable, region):
+    SCHEMA = {
+        "ROADS" : "Roads",
+        "SLPD" : "SlpD",
+        "ASP" : "Asp",
+        "ELEV" : "Elev",
+        "CH" : "CH",
+        "CC" : "CC",
+        "CBH" : "CBH",
+        "CBD" : "CBD",
+        "EVT" : "EVT",
+        "FBFM40" : "FBFM40",
+        "FBFM13" : "FBFM13",
+    }
+
+    var_name = SCHEMA[variable.upper()]
+
+    # Handle roads and topography layers with fixed versions
+    if var_name == 'Roads':
+        if region == 'AK':
+            return ValueError("No LANDFIRE roads product available in Alaska")
+        else:
+            return os.path.join(landfire_dir, "LF2023_Roads_CONUS.zip")
+    elif var_name in ["Elev", "SlpD", "Asp"]:
+        return os.path.join(landfire_dir, f"LF2020_{var_name}_{region}.zip")
+
     # Map version year to code (a unique identifier for each LF version filename)
     LF_version_year_to_code = {
         2010 : '_120_',
@@ -32,16 +55,16 @@ def get_zip_path_from_LF_version_and_variable(landfire_dir, LF_year, variable, r
 
     # Find zipfile with code and variable name
     zip_paths = os.listdir(landfire_dir)
-    candidates = [z for z in zip_paths if '.zip' in z and LF_code in z and variable in z and (region == 'AK') == ('AK' in z)]
+    candidates = [z for z in zip_paths if '.zip' in z and LF_code in z and var_name in z and (region == 'AK') == ('AK' in z)]
 
     if len(candidates) == 1:
         zip_path = os.path.join(landfire_dir, candidates[0])
         return zip_path
     elif len(candidates) == 0:
-        raise ValueError(f"Provided LF Version {LF_year} does not have variable {variable} in {landfire_dir}")
+        raise ValueError(f"Provided LF Version {LF_year} does not have variable {var_name} in {landfire_dir}")
     else:
         print(candidates)
-        raise ValueError(f"Multiple valid zipfiles for {LF_year} and variable {variable}")
+        raise ValueError(f"Multiple valid zipfiles for {LF_year} and variable {var_name}")
 
 def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path, output_dir, bilinear=False, region='CONUS'):
     os.makedirs(output_dir, exist_ok=True)
@@ -49,6 +72,8 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
     # Retrieve fire list corresponding to LF version
     df = pd.read_csv(csv_path)
     df = df[df['LF_version'] == landfire_version]
+    is_ak = df['Event_ID'].str.startswith('AK', na=False)
+    df = df[is_ak] if region == 'AK' else df[~is_ak]
     print(f"Processing {len(df)} fires...")
     
     with tempfile.TemporaryDirectory() as tmp_dir:
@@ -91,22 +116,8 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
             fire_id = row['Event_ID']
             minx, miny, maxx, maxy = row['minx'], row['miny'], row['maxx'], row['maxy']
 
-            if region == 'AK':
-                minx_5070, miny_5070, maxx_5070, maxy_5070 = minx, miny, maxx, maxy
-                minx_3338, miny_3338, maxx_3338, maxy_3338 = transform_bounds(
-                    "EPSG:5070", "EPSG:3338", 
-                    minx_5070, miny_5070, maxx_5070, maxy_5070
-                )
-                # Add a 5,000 meter buffer to the source bounds to account for rotation
-                buffer_m = 5000
-                minx_3338 -= buffer_m
-                miny_3338 -= buffer_m
-                maxx_3338 += buffer_m
-                maxy_3338 += buffer_m
-                window = from_bounds(minx_3338, miny_3338, maxx_3338, maxy_3338, transform)
-            else:
-                window = from_bounds(minx, miny, maxx, maxy, transform)
-                window = Window(window.col_off, window.row_off, int(round(window.width)), int(round(window.height)))
+            window = from_bounds(minx, miny, maxx, maxy, transform)
+            window = Window(window.col_off, window.row_off, int(round(window.width)), int(round(window.height)))
             
             h = int(window.height)
             w = int(window.width)
@@ -137,13 +148,28 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                 slice_tr = data[:, r0 : r0 + h, c1 : c1 + w]
                 slice_bl = data[:, r1 : r1 + h, c0 : c0 + w]
                 slice_br = data[:, r1 : r1 + h, c1 : c1 + w]
-                
+               
+                # Mask out nodata (-9999) and renormalize weights over valid cells
+                nodata = -9999
+                w_tl_m = w_tl * (slice_tl != nodata)
+                w_tr_m = w_tr * (slice_tr != nodata)
+                w_bl_m = w_bl * (slice_bl != nodata)
+                w_br_m = w_br * (slice_br != nodata)
+
+                total_w = w_tl_m + w_tr_m + w_bl_m + w_br_m
+                weighted_sum = (
+                    w_tl_m * slice_tl +
+                    w_tr_m * slice_tr +
+                    w_bl_m * slice_bl +
+                    w_br_m * slice_br
+                )
+
                 # Apply weights
-                sliced_data = (
-                    w_tl * slice_tl + 
-                    w_tr * slice_tr + 
-                    w_bl * slice_bl + 
-                    w_br * slice_br
+                sliced_data = np.divide(
+                    weighted_sum,
+                    total_w,
+                    out=np.full(weighted_sum.shape, nodata, dtype=np.float64),
+                    where=total_w > 0
                 ).astype(data.dtype)
             else:
                 # Mimic nearest neighbor resampling by snapping to the nearest gridcell
@@ -158,49 +184,15 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                 # Slice the array directly from memory
                 sliced_data = data[:, r0 : r0 + h, c0 : c0 + w]
 
-            if region == 'AK':
-                slice_transform = rasterio.windows.transform(window, transform)
-
-                dst_width = int(round((maxx_5070 - minx_5070) / 30))
-                dst_height = int(round((maxy_5070 - miny_5070) / 30))
-                dst_transform = from_origin(minx_5070, maxy_5070, 30, 30)
-                
-                slice_5070 = np.zeros((data.shape[0], dst_height, dst_width), dtype=data.dtype)
-
-                resampling = Resampling.bilinear if bilinear else Resampling.nearest
-                
-                reproject(
-                    source=sliced_data,
-                    destination=slice_5070,
-                    src_transform=slice_transform,
-                    src_crs="EPSG:3338",
-                    dst_transform=dst_transform,
-                    dst_crs="EPSG:5070",
-                    resampling=resampling
-                )
-
-                sliced_data = slice_5070
-
-                # Update metadata
-                out_profile = profile.copy()
-                out_profile.update({
-                    "crs": "EPSG:5070",
-                    "transform": dst_transform,
-                    "width": dst_width,
-                    "height": dst_height,
-                    "compress": "lzw"
-                })
-                
-            else:
-                # Update metadata
-                new_transform = rasterio.windows.transform(window, transform)
-                out_profile = profile.copy()
-                out_profile.update({
-                    "height": sliced_data.shape[1],
-                    "width": sliced_data.shape[2],
-                    "transform": new_transform,
-                    "compress": "lzw"
-                })
+            # Update metadata
+            new_transform = rasterio.windows.transform(window, transform)
+            out_profile = profile.copy()
+            out_profile.update({
+                "height": sliced_data.shape[1],
+                "width": sliced_data.shape[2],
+                "transform": new_transform,
+                "compress": "lzw"
+            })
             
             # Save to temporary directory
             out_path = os.path.join(tif_save_path, f"{fire_id}.tif")
