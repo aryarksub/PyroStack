@@ -25,7 +25,6 @@ SCHEMA = {
 }
 
 STORE = "path/to/high_res_climate/store" # path to local high_res_climate store built by local_processing/high_res_climate
-PRELIM = "/dfs10/jranders_lab2/projects/FuelMoisture/data/store/experiments/prelim_events" #TODO: remove prelim later
 
 ROOTS = {"t2m": "met", "d2m": "met", "wspd": "met", "wdir": "met", "ghi": "met",
          "precip": "precip", "fm1": "fm", "fm10": "fm", "fm100": "fm",
@@ -86,7 +85,7 @@ def open_cube(store, region, var, start, end, rows, cols):
     var_shortname = var.split('_')[0]
     root = ROOTS[var]
     
-    base = os.path.join(PRELIM if root in ("fm", "fm_simard_lag", "live", "live_gsi1") else store, root, "best" if root in ("fm", "fm_simard_lag", "precip") else "", region) # TODO: remove prelim later
+    base = os.path.join(store, root, "best" if root in ("fm", "fm_simard_lag", "precip") else "", region)
     hours = pd.date_range(start, end, freq="h")
 
     parts = []
