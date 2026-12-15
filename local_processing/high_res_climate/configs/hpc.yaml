@@ -1,0 +1,21 @@
+# Production configuration
+region: conus
+period:
+  spinup_start: 2011-10-01T00      # CONUS
+  ak_spinup_start: 2013-03-19T00   # Alaska: start of the RTMA-AK archive
+  start: 2012-01-01T00
+  end: 2024-12-31T23
+ak_fm_delivery_lag_days: 50   # Alaska fuel moisture is written from this long after its spin-up start
+tile_size: 128                # cells per side of a processing tile, also the output shard
+download_gust: false
+download_threads: 16
+evt_extract: true             # unzip each EVT raster to scratch before reading
+imerg_final_source: gee       # gee (Earth Engine) or gesdisc (GES DISC OPeNDAP)
+
+paths:
+  landfire: /path/to/LANDFIRE/data             # LANDFIRE EVT zips, as downloaded
+  nam: /path/to/FuelMoisture/data/nam          # NAM files (fmpipe/sources/nam.py)
+  scratch: $TMPDIR                             # raw downloads, deleted after decoding
+  staging_work: $TMPDIR/staging_work           # months being built
+  staging: /path/to/FuelMoisture/data/staging  # decoded sources, one Zarr store per month
+  store: /path/to/FuelMoisture/data/store      # static layers, inputs and outputs

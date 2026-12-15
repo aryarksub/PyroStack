@@ -1,0 +1,42 @@
+# conda env create -f environment.yml -p ./env
+name: fmpipe
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+
+  # Numerics
+  - numpy>=2.0
+  - scipy>=1.13
+  - numba>=0.60
+
+  # Arrays and storage
+  - xarray>=2025.1
+  - zarr>=3.0
+  - numcodecs>=0.15
+  - dask-core>=2024.12
+  - pandas>=2.2
+
+  # Decoding (GRIB2, HDF5, NetCDF)
+  - eccodes>=2.38
+  - python-eccodes>=2.38
+  - h5py>=3.11
+  - netcdf4>=1.7
+
+  # Geospatial
+  - rasterio>=1.4
+  - pyproj>=3.6
+  - shapely>=2.0
+  - geopandas>=1.0
+  - pyogrio>=0.9
+
+  # Source access
+  - s3fs>=2024.10
+  - earthengine-api>=1.1
+  - requests>=2.32
+
+  - pyyaml>=6.0
+
+variables:
+  # Keep CRS transforms offline (no datum grids fetched at run time)
+  PROJ_NETWORK: "OFF"

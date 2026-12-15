@@ -1,0 +1,1940 @@
+legend_family,VALUE,EVT_NAME,EVT_LF,group,basis
+lf1,-9999,Nodata,Nodata,nodata,fill
+lf1,3001,Inter-Mountain Basins Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3002,Mediterranean California Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3003,North Pacific Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3004,North American Warm Desert Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3006,Rocky Mountain Alpine/Montane Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3007,Western Great Plains Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3008,North Pacific Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3009,Northwestern Great Plains Aspen Forest and Parkland,Tree,other_vegetated,EVT_LF Tree
+lf1,3011,Rocky Mountain Aspen Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3012,Rocky Mountain Bigtooth Maple Ravine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3013,Western Great Plains Dry Bur Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3014,Central and Southern California Mixed Evergreen Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3015,California Coastal Redwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3016,Colorado Plateau Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3017,Columbia Plateau Western Juniper Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3018,East Cascades Mesic Montane Mixed-Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3019,Great Basin Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3020,Inter-Mountain Basins Subalpine Limber-Bristlecone Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3021,Klamath-Siskiyou Lower Montane Serpentine Mixed Conifer Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3022,Klamath-Siskiyou Upper Montane Serpentine Mixed Conifer Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3023,Madrean Encinal,Tree,other_vegetated,EVT_LF Tree
+lf1,3024,Madrean Lower Montane Pine-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3025,Madrean Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3026,Madrean Upper Montane Conifer-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3027,Mediterranean California Dry-Mesic Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3028,Mediterranean California Mesic Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3029,Mediterranean California Mixed Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3030,Mediterranean California Lower Montane Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3031,California Montane Jeffrey Pine(-Ponderosa Pine) Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3032,Mediterranean California Red Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3033,Mediterranean California Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3034,Mediterranean California Mesic Serpentine Woodland and Chaparral,Tree,other_vegetated,EVT_LF Tree
+lf1,3035,North Pacific Dry Douglas-fir(-Madrone) Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3036,North Pacific Hypermaritime Seasonal Sitka Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3037,North Pacific Maritime Dry-Mesic Douglas-fir-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3038,North Pacific Maritime Mesic Subalpine Parkland,Tree,other_vegetated,EVT_LF Tree
+lf1,3039,North Pacific Maritime Mesic-Wet Douglas-fir-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3041,North Pacific Mountain Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3042,North Pacific Mesic Western Hemlock-Silver Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3043,Mediterranean California Mixed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3044,Northern California Mesic Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3045,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3046,Northern Rocky Mountain Subalpine Woodland and Parkland,Tree,other_vegetated,EVT_LF Tree
+lf1,3047,Northern Rocky Mountain Mesic Montane Mixed Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3048,Northwestern Great Plains Highland White Spruce Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3049,Rocky Mountain Foothill Limber Pine-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3050,Rocky Mountain Lodgepole Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3051,Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3052,Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3053,Northern Rocky Mountain Ponderosa Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3054,Southern Rocky Mountain Ponderosa Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3055,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3056,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3057,Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3058,Sierra Nevada Subalpine Lodgepole Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3059,Southern Rocky Mountain Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3060,East Cascades Ponderosa Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3061,Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3062,Inter-Mountain Basins Curl-leaf Mountain Mahogany Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3063,North Pacific Broadleaf Landslide Forest and Shrubland,Tree,other_vegetated,EVT_LF Tree
+lf1,3064,Colorado Plateau Mixed Low Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3065,Columbia Plateau Scabland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3066,Inter-Mountain Basins Mat Saltbush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3067,Mediterranean California Alpine Fell-Field,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3068,North Pacific Dry and Mesic Alpine Dwarf-Shrubland or Fell-field or Meadow,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3070,Rocky Mountain Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3071,Sierra Nevada Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3072,Wyoming Basins Dwarf Sagebrush Shrubland and Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3074,Chihuahuan Creosotebush Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3075,Chihuahuan Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3076,Chihuahuan Stabilized Coppice Dune and Sand Flat Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3077,Chihuahuan Succulent Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3078,Colorado Plateau Blackbrush-Mormon-tea Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3079,Great Basin Xeric Mixed Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3080,Inter-Mountain Basins Big Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3081,Inter-Mountain Basins Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3082,Mojave Mid-Elevation Mixed Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3083,North Pacific Avalanche Chute Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3084,North Pacific Montane Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3085,Northwestern Great Plains Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3086,Rocky Mountain Lower Montane-Foothill Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3087,Sonora-Mojave Creosotebush-White Bursage Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3088,Sonora-Mojave Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3090,Sonoran Granite Outcrop Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3091,Sonoran Mid-Elevation Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3092,Southern California Coastal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3093,Southern Colorado Plateau Sand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3094,Western Great Plains Sandhill Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3095,Apacherian-Chihuahuan Mesquite Upland Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3096,California Maritime Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3097,California Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3098,California Montane Woodland and Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3099,California Xeric Serpentine Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3100,Chihuahuan Mixed Desert and Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3101,Madrean Oriental Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3103,Great Basin Semi-Desert Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3104,Mogollon Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3105,Northern and Central California Dry-Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3106,Northern Rocky Mountain Montane-Foothill Deciduous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3107,Rocky Mountain Gambel Oak-Mixed Montane Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3108,Sonora-Mojave Semi-Desert Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3109,Sonoran Paloverde-Mixed Cacti Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3110,Southern California Dry-Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3111,Western Great Plains Mesquite Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3112,California Central Valley Mixed Oak Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3113,California Coastal Live Oak Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3114,California Lower Montane Foothill Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3115,Inter-Mountain Basins Juniper Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3116,Madrean Juniper Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3117,Southern Rocky Mountain Ponderosa Pine Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3118,Southern California Oak Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3119,Southern Rocky Mountain Juniper Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3120,Willamette Valley Upland Prairie and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3121,Apacherian-Chihuahuan Semi-Desert Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3122,Chihuahuan Gypsophilous Grassland and Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3123,Columbia Plateau Steppe and Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3124,Columbia Plateau Low Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3125,Inter-Mountain Basins Big Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3126,Inter-Mountain Basins Montane Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3127,Inter-Mountain Basins Semi-Desert Shrub-Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3128,Northern California Coastal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3129,California Central Valley and Southern Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3130,California Mesic Serpentine Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3131,California Northern Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3132,Central Mixedgrass Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3133,Chihuahuan Sandy Plains Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3134,Columbia Basin Foothill and Canyon Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3135,Inter-Mountain Basins Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3136,Mediterranean California Alpine Dry Tundra,Herb,other_vegetated,EVT_LF Herb
+lf1,3137,Mediterranean California Subalpine Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3138,North Pacific Montane Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3139,Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3140,Northern Rocky Mountain Subalpine-Upper Montane Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3141,Northwestern Great Plains Mixedgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3142,Columbia Basin Palouse Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3143,Rocky Mountain Alpine Fell-Field,Herb,other_vegetated,EVT_LF Herb
+lf1,3144,Rocky Mountain Alpine Turf,Herb,other_vegetated,EVT_LF Herb
+lf1,3145,Rocky Mountain Subalpine-Montane Mesic Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3146,Southern Rocky Mountain Montane-Subalpine Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3147,Western Great Plains Foothill and Piedmont Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3148,Western Great Plains Sand Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3149,Western Great Plains Shortgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3150,Western Great Plains Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3151,California Central Valley Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3152,California Montane Riparian Systems,Tree,other_vegetated,EVT_LF Tree
+lf1,3153,Inter-Mountain Basins Greasewood Flat,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3154,Inter-Mountain Basins Montane Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3155,North American Warm Desert Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3156,North Pacific Lowland Riparian Forest and Shrubland,Tree,other_vegetated,EVT_LF Tree
+lf1,3157,North Pacific Swamp Systems,Tree,other_vegetated,EVT_LF Tree
+lf1,3158,North Pacific Montane Riparian Woodland and Shrubland,Tree,other_vegetated,EVT_LF Tree
+lf1,3159,Rocky Mountain Montane Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3160,Rocky Mountain Subalpine/Upper Montane Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3161,Northern Rocky Mountain Conifer Swamp,Tree,other_vegetated,EVT_LF Tree
+lf1,3162,Western Great Plains Floodplain Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3163,Pacific Coastal Marsh Systems,Herb,other_vegetated,EVT_LF Herb
+lf1,3164,Rocky Mountain Wetland-Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3165,Northern Rocky Mountain Foothill Conifer Wooded Steppe,Tree,other_vegetated,EVT_LF Tree
+lf1,3166,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3167,Rocky Mountain Poor-Site Lodgepole Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3168,Northern Rocky Mountain Avalanche Chute Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3169,Northern Rocky Mountain Subalpine Deciduous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3170,Klamath-Siskiyou Xeromorphic Serpentine Savanna and Chaparral,Tree,other_vegetated,EVT_LF Tree
+lf1,3171,North Pacific Alpine and Subalpine Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3172,Sierran-Intermontane Desert Western White Pine-White Fir Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3173,North Pacific Wooded Volcanic Flowage,Tree,other_vegetated,EVT_LF Tree
+lf1,3174,North Pacific Dry-Mesic Silver Fir-Western Hemlock-Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3177,California Coastal Closed-Cone Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3178,North Pacific Hypermaritime Western Red-cedar-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3179,Northwestern Great Plains-Black Hills Ponderosa Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3180,Introduced Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3181,Introduced Upland Vegetation-Annual Grassland,Herb,annual_herb,LF 1.x equivalent of the seed list
+lf1,3182,Introduced Upland Vegetation-Perennial Grassland and Forbland,Herb,other_vegetated,EVT_LF Herb
+lf1,3183,Introduced Upland Vegetation-Annual and Biennial Forbland,Herb,annual_herb,LF 1.x equivalent of the seed list
+lf1,3184,California Annual Grassland,Herb,annual_herb,LF 1.x equivalent of the seed list
+lf1,3185,Introduced Forest Wetland,Tree,other_vegetated,EVT_LF Tree
+lf1,3186,Introduced Upland Vegetation-Shrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3187,Introduced Upland Vegetation-Treed,Tree,other_vegetated,EVT_LF Tree
+lf1,3191,Recently Logged-Herb and Grass Cover,Herb,other_vegetated,EVT_LF Herb
+lf1,3192,Recently Logged-Shrub Cover,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3193,Recently Logged-Tree Cover,Tree,other_vegetated,EVT_LF Tree
+lf1,3194,Ruderal Upland-Treed,Tree,other_vegetated,EVT_LF Tree
+lf1,3195,Recently Burned-Herb and Grass Cover,Herb,other_vegetated,EVT_LF Herb
+lf1,3196,Introduced Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3199,Introduced Herbaceous Wetland,Herb,other_vegetated,EVT_LF Herb
+lf1,3200,Coastal Douglas-fir Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3201,Quercus garryana Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3202,Juniperus occidentalis Wooded Herbaceous Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3203,Juniperus occidentalis Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3204,Western Great Plains Mesquite Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3205,Tsuga mertensiana-Abies amabilis Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3206,Pseudotsuga menziesii Giant Forest Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3207,Central Mixedgrass Prairie Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3208,Abies concolor Forest Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3209,Western Great Plains Sand Prairie Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3210,Coleogyne ramosissima Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3211,Grayia spinosa Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3212,Western Great Plains Sandhill Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3213,Quercus havardii Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3214,Arctostaphylos patula Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3215,Quercus turbinella Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3216,Cercocarpus montanus Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3217,Quercus gambelii Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3218,North American Warm Desert Sparsely Vegetated Systems II,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3219,Inter-Mountain Basins Sparsely Vegetated Systems II,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3220,Artemisia tridentata ssp. vaseyana Shrubland Alliance,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3221,Mediterranean California Sparsely Vegetated Systems II,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3222,Rocky Mountain Alpine/Montane Sparsely Vegetated Systems II,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3223,Sonoran Desert Sparsely Vegetated,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3227,Dry-mesic Montane Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3228,Dry-mesic Montane Western Larch Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3229,Pinus albicaulis Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3230,Pinus sabiniana Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3231,Sequoiadendron giganteum Forest Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3232,Abies grandis Forest Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3233,Subalpine Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3234,Mesic Montane Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3235,Xeric Montane Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3236,Subalpine Western Larch Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3237,Mesic Montane Western Larch Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3238,Laurentian-Acadian Northern Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3239,Laurentian-Acadian Northern Pine-Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3240,Laurentian-Acadian Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3241,Laurentian-Acadian Pine-Hemlock-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3242,Laurentian Oak Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3243,Laurentian Pine-Oak Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3244,Boreal Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3245,Boreal White Spruce-Fir-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3247,Southern Appalachian Grass Bald,Herb,other_vegetated,EVT_LF Herb
+lf1,3248,Northern Atlantic Coastal Plain Dune and Swale Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3249,Atlantic Coastal Plain Peatland Pocosin and Canebrake Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3250,Inter-Mountain Basins Curl-leaf Mountain Mahogany Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3251,Rocky Mountain Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3252,Rocky Mountain Subalpine/Upper Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3253,Western Great Plains Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3254,Western Great Plains Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3255,Inter-Mountain Basins Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3256,Apacherian-Chihuahuan Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3257,California Central Valley Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3258,North American Warm Desert Riparian Herbaceous,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3259,Introduced Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3260,Mediterranean California Lower Montane Black Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3261,Mediterranean California Lower Montane Black Oak - Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3262,East Cascades Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3263,East Cascades Oak - Ponderosa Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3264,California Lower Montane Blue Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3265,California Lower Montane Blue Oak-Foothill Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3266,Oregon White Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3267,Douglas-fir - Oregon White Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3268,Eastern Great Plains Tallgrass Aspen Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3269,Laurentian Shrubland Barrens,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3270,North-Central Interior Sand and Gravel Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3271,Eastern Boreal Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3272,Eastern Boreal Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3273,Eastern Great Plains Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3274,Central Interior and Appalachian Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3275,Central Interior and Appalachian Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3276,Laurentian-Acadian Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3277,Laurentian-Acadian Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3278,Boreal Acidic Peatland Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3279,Boreal Acidic Peatland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3280,Central Interior and Appalachian Swamp Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3281,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3282,Great Lakes Coastal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3283,Central Interior and Appalachian Shrub Wetlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3284,Laurentian-Acadian Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3285,Laurentian-Acadian Shrub Wetlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3286,Paleozoic Plateau Bluff and Talus Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3287,Modified/Managed Northern Tallgrass Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3288,Central Appalachian Rocky Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3289,Acadian-Appalachian Subalpine Heath-Krummholz,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3290,North-Central Oak Barrens Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3291,Central Interior Highlands Calcareous Glade and Barrens Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3292,Open Water,Water,nonvegetated,EVT_LF Water
+lf1,3293,Snow-Ice,Barren,nonvegetated,EVT_LF Barren
+lf1,3294,Barren,Barren,nonvegetated,EVT_LF Barren
+lf1,3295,Quarries-Strip Mines-Gravel Pits,Barren,nonvegetated,EVT_LF Barren
+lf1,3296,Developed-Low Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3297,Developed-Medium Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3298,Developed-High Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3299,Developed-Roads,Developed,nonvegetated,EVT_LF Developed
+lf1,3300,Central Interior and Appalachian Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3301,Boreal Aspen-Birch Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3302,Laurentian-Acadian Northern Hardwoods Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3303,Northeastern Interior Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3304,Ozark-Ouachita Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3305,Southern Interior Low Plateau Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3306,East Gulf Coastal Plain Northern Loess Plain Oak-Hickory Upland,Tree,other_vegetated,EVT_LF Tree
+lf1,3307,East Gulf Coastal Plain Northern Dry Upland Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3308,Crosstimbers Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3309,Southern Appalachian Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3310,North-Central Interior Dry-Mesic Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3311,North-Central Interior Dry Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3312,Ouachita Montane Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3313,North-Central Interior Beech-Maple Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3314,North-Central Interior Maple-Basswood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3315,Southern Appalachian Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3316,Southern Piedmont Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3317,Allegheny-Cumberland Dry Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3318,Southern and Central Appalachian Cove Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3319,Central Interior and Appalachian Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3320,Central and Southern Appalachian Montane Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3321,South-Central Interior Mesophytic Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3322,Crowley's Ridge Mesic Loess Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3323,West Gulf Coastal Plain Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3324,Northern Atlantic Coastal Plain Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3325,East Gulf Coastal Plain Northern Mesic Hardwood Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3326,South-Central Interior/Upper Coastal Plain Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3327,East Gulf Coastal Plain Northern Loess Bluff Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3328,Southern Coastal Plain Limestone Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3329,East Gulf Coastal Plain Southern Loess Bluff Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3330,Southern Coastal Plain Dry Upland Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3331,Eastern Great Plains Tallgrass Aspen Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3332,Gulf and Atlantic Coastal Plain Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3333,South Florida Hardwood Hammock,Tree,other_vegetated,EVT_LF Tree
+lf1,3334,Ozark-Ouachita Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3335,Southern Atlantic Coastal Plain Dry and Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3336,Southwest Florida Coastal Strand and Maritime Hammock,Tree,other_vegetated,EVT_LF Tree
+lf1,3337,Southeast Florida Coastal Strand and Maritime Hammock,Tree,other_vegetated,EVT_LF Tree
+lf1,3338,Central and South Texas Coastal Fringe Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3339,West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3340,Appalachian Shale Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3342,Piedmont Hardpan Woodland and Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3343,Southern Atlantic Coastal Plain Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3344,Boreal Jack Pine-Black Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3346,Atlantic Coastal Plain Fall-line Sandhills Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3347,Atlantic Coastal Plain Upland Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3348,West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3349,East Gulf Coastal Plain Interior Upland Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3350,Central and Southern Appalachian Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3351,Southeastern Interior Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3352,Southern Appalachian Montane Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3353,Southern Appalachian Low-Elevation Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3354,Northeastern Interior Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3355,Northern Atlantic Coastal Plain Pitch Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3356,Florida Longleaf Pine Sandhill,Tree,other_vegetated,EVT_LF Tree
+lf1,3357,Southern Coastal Plain Mesic Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3358,East-Central Texas Plains Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3359,Gulf and Atlantic Coastal Plain Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3361,Central Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3362,Laurentian-Acadian Northern Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3363,Central Interior Highlands Dry Acidic Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3364,Ozark-Ouachita Dry Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3365,Boreal White Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3366,Laurentian-Acadian Pine-Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3367,Ozark-Ouachita Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3368,Southern Piedmont Dry Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3369,Central Appalachian Dry Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3370,Appalachian Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3371,West Gulf Coastal Plain Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3372,East Gulf Coastal Plain Interior Shortleaf Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3373,Acadian Low-Elevation Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3374,Acadian-Appalachian Montane Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3375,Eastern Serpentine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3376,Southern Ridge and Valley/Cumberland Dry Calcareous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3377,Central Appalachian Rocky Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3378,West Gulf Coastal Plain Sandhill Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3379,Northern Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3380,East Gulf Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3381,Lower Mississippi River Dune Woodland and Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3382,Southern Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3383,Edwards Plateau Limestone Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3384,Mississippi Delta Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3385,Western Great Plains Wooded Draw and Ravine,Tree,other_vegetated,EVT_LF Tree
+lf1,3386,Acadian-Appalachian Alpine Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3387,Florida Peninsula Inland Scrub Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3389,Acadian-Appalachian Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3390,Tamaulipan Mixed Deciduous Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3391,Tamaulipan Mesquite Upland Tree,Tree,other_vegetated,EVT_LF Tree
+lf1,3392,Tamaulipan Calcareous Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3393,Edwards Plateau Limestone Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3394,North-Central Interior Oak Savanna,Tree,other_vegetated,EVT_LF Tree
+lf1,3395,North-Central Oak Barrens Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3396,Gulf and Atlantic Coastal Plain Tidal Marsh Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3397,Nashville Basin Limestone Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3398,Cumberland Sandstone Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3399,Northern Atlantic Coastal Plain Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3400,Central Appalachian Alkaline Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3401,Central Interior Highlands Calcareous Glade and Barrens Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3402,Laurentian-Acadian Swamp Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3403,West Gulf Coastal Plain Catahoula Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3405,West Gulf Coastal Plain Nepheline Syenite Glade,Tree,other_vegetated,EVT_LF Tree
+lf1,3406,Southern Piedmont Dry Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3407,Laurentian Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3408,Alabama Ketona Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3409,Great Lakes Alvar Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3410,Llano Uplift Acidic Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3411,Great Lakes Wet-Mesic Lakeplain Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3412,North-Central Interior Sand and Gravel Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3413,Bluegrass Savanna and Woodland,Herb,other_vegetated,EVT_LF Herb
+lf1,3414,Southern Appalachian Shrub Bald,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3415,Arkansas Valley Prairie and Woodland,Herb,other_vegetated,EVT_LF Herb
+lf1,3416,Western Highland Rim Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf1,3417,Eastern Highland Rim Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf1,3418,Pennyroyal Karst Plain Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf1,3419,Southern Ridge and Valley Patch Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3420,Northern Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3421,Central Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3422,Texas Blackland Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3423,Southeastern Great Plains Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3425,Florida Dry Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3426,Southern Atlantic Coastal Plain Dune and Maritime Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3428,West Gulf Coastal Plain Northern Calcareous Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3429,West Gulf Coastal Plain Southern Calcareous Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3430,Southern Coastal Plain Blackland Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3433,East Gulf Coastal Plain Jackson Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3434,Texas-Louisiana Coastal Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3435,East Gulf Coastal Plain Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3436,Northern Atlantic Coastal Plain Dune and Swale Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3437,Central and Upper Texas Coast Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3438,Tamaulipan Savanna Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3439,South Texas Lomas,Herb,other_vegetated,EVT_LF Herb
+lf1,3440,Tamaulipan Clay Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3442,South Texas Sand Sheet Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3443,South Texas Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3444,Eastern Boreal Floodplain Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3446,South Florida Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3447,South Florida Cypress Dome,Tree,other_vegetated,EVT_LF Tree
+lf1,3448,Southern Piedmont Dry Oak-Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3449,Central Atlantic Coastal Plain Wet Longleaf Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3450,Southern Atlantic Coastal Plain Wet Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3451,West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3452,Atlantic Coastal Plain Peatland Pocosin and Canebrake Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3453,Central Florida Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3454,East Gulf Coastal Plain Near-Coast Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3455,East Gulf Coastal Plain Southern Loblolly Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3456,Northern Atlantic Coastal Plain Pitch Pine Lowland,Tree,other_vegetated,EVT_LF Tree
+lf1,3457,South-Central Interior/Upper Coastal Plain Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3458,West Gulf Coastal Plain Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3459,Atlantic Coastal Plain Clay-Based Carolina Bay Wetland,Tree,other_vegetated,EVT_LF Tree
+lf1,3460,Southern Coastal Plain Nonriverine Cypress Dome Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3461,Southern Coastal Plain Seepage Swamp and Baygall Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3462,West Gulf Coastal Plain Seepage Swamp and Baygall,Tree,other_vegetated,EVT_LF Tree
+lf1,3463,Central Appalachian Dry Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3464,Acadian Near-Boreal Spruce Barrens,Tree,other_vegetated,EVT_LF Tree
+lf1,3466,Great Lakes Wooded Dune and Swale,Tree,other_vegetated,EVT_LF Tree
+lf1,3467,Tamaulipan Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3468,Atlantic Coastal Plain Streamhead Seepage Swamp-Pocosin-Baygall,Tree,other_vegetated,EVT_LF Tree
+lf1,3469,Eastern Great Plains Floodplain Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3470,Caribbean Coastal Wetland Systems,Tree,other_vegetated,EVT_LF Tree
+lf1,3471,Central Interior and Appalachian Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3472,Central Interior and Appalachian Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3473,Gulf and Atlantic Coastal Plain Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3474,Gulf and Atlantic Coastal Plain Small Stream Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3475,Laurentian-Acadian Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3476,Tamaulipan Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3477,Boreal Acidic Peatland Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3478,Caribbean Forested Swamp,Tree,other_vegetated,EVT_LF Tree
+lf1,3479,Central Interior and Appalachian Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3480,Gulf and Atlantic Coastal Plain Swamp Systems,Tree,other_vegetated,EVT_LF Tree
+lf1,3481,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3482,Great Plains Prairie Pothole,Herb,other_vegetated,EVT_LF Herb
+lf1,3483,South Florida Everglades Sawgrass Marsh,Herb,other_vegetated,EVT_LF Herb
+lf1,3485,East Gulf Coastal Plain Savanna and Wet Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3486,Texas Saline Coastal Prairie,Herb,other_vegetated,EVT_LF Herb
+lf1,3488,Eastern Great Plains Wet Meadow-Prairie-Marsh,Herb,other_vegetated,EVT_LF Herb
+lf1,3489,Floridian Highlands Freshwater Marsh Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3490,Gulf and Atlantic Coastal Plain Tidal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3491,Acadian Salt Marsh and Estuary Systems,Herb,other_vegetated,EVT_LF Herb
+lf1,3492,Great Lakes Coastal Marsh Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3493,Central Interior and Appalachian Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3494,Laurentian-Acadian Forested Wetlands,Tree,other_vegetated,EVT_LF Tree
+lf1,3495,Western Great Plains Depressional Wetland Systems,Herb,other_vegetated,EVT_LF Herb
+lf1,3497,Central Interior and Appalachian Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3498,Gulf and Atlantic Coastal Plain Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3499,Laurentian-Acadian Sparsely Vegetated Systems,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3501,Southern Atlantic Coastal Plain Nonriverine Swamp and Wet Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3502,Central Appalachian Dry Oak-Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3503,Chihuahuan Loamy Plains Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3504,Chihuahuan-Sonoran Desert Bottomland and Swale Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3506,West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3507,Ozark-Ouachita Shortleaf Pine-Bluestem Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3509,Mississippi River Alluvial Plain Dry-Mesic Loess Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3510,Crowley's Ridge Sand Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3511,Appalachian Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3512,Appalachian Hemlock-Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3513,Lower Mississippi River Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3517,Paleozoic Plateau Bluff and Talus Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3518,North-Central Interior Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3519,East-Central Texas Plains Post Oak Savanna and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3522,Northern Atlantic Coastal Plain Heathland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3523,Edwards Plateau Dry-Mesic Slope Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3524,Edwards Plateau Mesic Canyon,Tree,other_vegetated,EVT_LF Tree
+lf1,3525,Edwards Plateau Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3526,Laurentian-Acadian Swamp Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3527,East Gulf Coastal Plain Interior Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3528,Ruderal Upland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3529,Ruderal Upland Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3531,Ruderal Upland Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3532,Ruderal Forest-Northern and Central Hardwood and Conifer,Tree,other_vegetated,EVT_LF Tree
+lf1,3533,Ruderal Forest-Southeast Hardwood and Conifer,Tree,other_vegetated,EVT_LF Tree
+lf1,3534,Managed Tree Plantation-Northern and Central Hardwood and Conifer Plantation Group,Tree,other_vegetated,EVT_LF Tree
+lf1,3535,Managed Tree Plantation-Southeast Conifer and Hardwood Plantation Group,Tree,other_vegetated,EVT_LF Tree
+lf1,3536,Introduced Wetland Vegetation-Tree,Tree,other_vegetated,EVT_LF Tree
+lf1,3538,Introduced Wetland Vegetation-Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3539,Modified/Managed Northern Tallgrass Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3540,Modified/Managed Southern Tallgrass Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3546,East Gulf Coastal Plain Interior Shortleaf Pine-Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3550,Pinus taeda Forest Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3551,Pinus elliottii Saturated Temperate Woodland Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3552,Pinus palustris-Pinus elliottii Forest Alliance,Tree,other_vegetated,EVT_LF Tree
+lf1,3553,Mixed Loblolly-Slash Pine,Tree,other_vegetated,EVT_LF Tree
+lf1,3554,Acadian Low-Elevation Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3555,Acadian Low-Elevation Spruce-Fir-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3556,Central Appalachian Rocky Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3557,Central Appalachian Rocky Pine-Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3558,Edwards Plateau Limestone Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3559,Edwards Plateau Limestone Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3560,Tamaulipan Mesquite Upland Shrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3561,Llano Uplift Acidic Herbaceous Glade,Herb,other_vegetated,EVT_LF Herb
+lf1,3562,Tamaulipan Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3563,Edwards Plateau Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3564,Modified/Managed Southern Tallgrass Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3565,Florida Peninsula Inland Scrub Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3566,Florida Dry Prairie Shruband,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3567,Southern Coastal Plain Blackland Prairie Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3568,East Gulf Coastal Plain Jackson Prairie Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3569,Central Atlantic Coastal Plain Wet Longleaf Pine Savanna and Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3570,Southern Coastal Plain Nonriverine Cypress Dome Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3571,Southern Coastal Plain Seepage Swamp and Baygall Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3572,South Florida Cypress Dome Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3573,Gulf and Atlantic Coastal Plain Small Stream Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3574,Gulf and Atlantic Coastal Plain Small Stream Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3575,Caribbean Herbaceous Swamp,Herb,other_vegetated,EVT_LF Herb
+lf1,3576,South Florida Everglades Forest,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3577,East Gulf Coastal Plain Wet Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3578,East Gulf Coastal Plain Wet Prairie Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3579,Floridian Highlands Freshwater Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3580,Floridian Highlands Freshwater Marsh Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3581,South Florida Everglades Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3582,Ozark-Ouachita Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3583,Ozark-Ouachita Shortleaf Pine-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3584,West Gulf Coastal Plain Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3585,West Gulf Coastal Plain Pine-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3586,West Gulf Coastal Plain Sandhill Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3587,West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3588,East Gulf Coastal Plain Southern Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3589,East Gulf Coastal Plain Southern Loblolly-Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3590,West Gulf Coastal Plain Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3591,West Gulf Coastal Plain Pine-Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf1,3600,Western North American Boreal White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3601,Western North American Boreal Treeline White Spruce Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3602,Western North American Boreal Spruce-Lichen Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3603,Alaska Boreal White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3604,Western North American Boreal Mesic Black Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3605,Western North American Boreal Mesic Birch-Aspen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3606,Western North American Boreal Dry Aspen-Steppe Bluff,Tree,other_vegetated,EVT_LF Tree
+lf1,3607,Western North American Boreal Subalpine Balsam Poplar-Aspen Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3608,Alaska Sub-boreal Avalanche Slope Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3609,Alaska Sub-boreal Mesic Subalpine Alder Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3610,Western North American Boreal Mesic Scrub Birch-Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3611,Western North American Sub-boreal Mesic Bluejoint Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3612,Western North American Boreal Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3631,Western North American Boreal Alpine Dwarf-Shrub Summit,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3633,Western North American Boreal Alpine Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3634,Western North American Boreal Alpine Dryas Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3635,Western North American Boreal Alpine Ericaceous Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3636,Western North American Boreal Alpine Dwarf-Shrub-Lichen Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3638,Alaska Arctic Mesic Alder Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3639,Alaska Arctic Mesic-Wet Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3640,Aleutian Mesic-Wet Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3641,North Pacific Maritime Mesic Subalpine Parkland,Tree,other_vegetated,EVT_LF Tree
+lf1,3642,Aleutian Kenai Birch-Cottonwood-Poplar Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3643,Alaskan Pacific Maritime Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3644,Alaskan Pacific Maritime Sitka Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3645,Alaska Sub-boreal and Maritime Alpine Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3646,Alaskan Pacific Maritime Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3648,Alaskan Pacific Maritime Mountain Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3649,Alaskan Pacific Maritime Subalpine Mountain Hemlock Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3650,Alaskan Pacific Maritime Periglacial Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3651,Aleutian Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3652,Alaskan Pacific Maritime Subalpine Alder-Salmonberry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3653,Alaskan Pacific Maritime Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3654,Alaskan Pacific Maritime Sitka Spruce Beach Ridge,Tree,other_vegetated,EVT_LF Tree
+lf1,3671,Aleutian American Dunegrass Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3672,Alaskan Pacific Maritime Subalpine Copperbush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3674,Alaskan Pacific Maritime Alpine Sparse Shrub and Fell-field,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3675,North Pacific Mesic Western Hemlock-Yellow-cedar Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3677,Alaska Sub-boreal White-Lutz Spruce Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3678,Alaska Sub-boreal Mountain Hemlock-White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3679,Alaska Sub-boreal White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3680,Alaskan Pacific Maritime Avalanche Slope Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3682,Alaska Arctic Scrub Birch-Ericaceous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3683,Alaska Arctic Mesic Sedge-Willow Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3684,Alaska Arctic Mesic Sedge-Dryas Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3685,Alaska Arctic Acidic Sparse Tundra,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3686,Alaska Arctic Non-Acidic Sparse Tundra,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3687,Alaska Arctic Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3688,Alaska Arctic Acidic Dryas Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3689,Alaska Arctic Non-Acidic Dryas Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3690,Alaska Arctic Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3691,Alaska Arctic Acidic Dwarf-Shrub Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3692,Alaska Arctic Non-Acidic Dwarf-Shrub Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3699,Alaska Arctic Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3709,Alaska Arctic Marine Beach and Beach Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3718,Aleutian Mesic Alder-Salmonberry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3719,Aleutian Crowberry-Herbaceous Heath,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3720,Aleutian Mixed Dwarf-Shrub-Herbaceous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3725,Aleutian Marine Beach and Beach Meadow,Herb,other_vegetated,EVT_LF Herb
+lf1,3730,Aleutian Sparse Heath and Fell-Field,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3731,Aleutian Oval-leaf Blueberry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3736,Barren,Barren,nonvegetated,EVT_LF Barren
+lf1,3737,Snow-Ice,Snow-Ice,nonvegetated,EVT_LF Snow-Ice
+lf1,3738,Open Water,Water,nonvegetated,EVT_LF Water
+lf1,3739,North Pacific Hypermaritime Western Red-cedar-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3740,Boreal Aquatic Beds,Herb,other_vegetated,EVT_LF Herb
+lf1,3741,Polar Tidal Marshes and Aquatic Beds,Herb,other_vegetated,EVT_LF Herb
+lf1,3742,"Temperate Pacific Tidal Marshes, Aquatic Beds, and Intertidal Flats",Herb,other_vegetated,EVT_LF Herb
+lf1,3743,Aleutian Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3744,Arctic Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3745,Boreal Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3746,Pacific Maritime Herbaceous Wetlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3747,Arctic Sedge Meadows,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3748,Aleutian Shrub-Herbaceous Wetlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3749,Pacific Maritime Coastal Meadows and Slough-Levee,Herb,other_vegetated,EVT_LF Herb
+lf1,3750,Alaska Sub-boreal Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3751,Boreal Coniferous Woody Wetland,Tree,other_vegetated,EVT_LF Tree
+lf1,3752,Pacific Maritime Coniferous Woody Wetland,Tree,other_vegetated,EVT_LF Tree
+lf1,3753,Boreal Coniferous-Deciduous Woody Wetland,Tree,other_vegetated,EVT_LF Tree
+lf1,3754,Agriculture-Pasture and Hay,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3755,Agriculture-Cultivated Crops and Irrigated Agriculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3756,Arctic Dwarf Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3757,Boreal Dwarf Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3758,Pacific Maritime Dwarf Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3759,Recently Burned - Herb Cover,Herb,other_vegetated,EVT_LF Herb
+lf1,3760,Recently Burned - Shrub Cover,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3761,Aleutian Shrub Floodplains,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3762,Arctic Floodplains,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3763,Boreal Forested Floodplains,Tree,other_vegetated,EVT_LF Tree
+lf1,3764,Pacific Maritime Forested Floodplains,Tree,other_vegetated,EVT_LF Tree
+lf1,3765,Boreal Forest-Tussock Tundra,Tree,other_vegetated,EVT_LF Tree
+lf1,3766,Alaskan Pacific Maritime Periglacial Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3767,Developed-Open Space,Developed,nonvegetated,EVT_LF Developed
+lf1,3768,Developed-Low Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3769,Developed-Medium Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3770,Developed-High Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3771,Aleutian Shrub Peatlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3772,Arctic Shrub Peatlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3773,Boreal Peatlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3774,Pacific Maritime Forested Peatlands,Tree,other_vegetated,EVT_LF Tree
+lf1,3775,Aleutian Forested Floodplains,Tree,other_vegetated,EVT_LF Tree
+lf1,3776,Boreal Riparian Stringer Forest and Shrubland,Tree,other_vegetated,EVT_LF Tree
+lf1,3777,Boreal Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3778,Pacific Maritime Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3779,Alaska Boreal Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3780,Alaska Boreal White Spruce-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3781,Arctic Shrub Sedge-Tussock-Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3782,Boreal Tussock Tundra,Herb,other_vegetated,EVT_LF Herb
+lf1,3783,Arctic Shrub Tussock Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3784,Arctic Shrub-Tussock Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3785,Arctic Shrub Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3786,Boreal Shrub-Tussock Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3787,Boreal Herbaceous Floodplains,Herb,other_vegetated,EVT_LF Herb
+lf1,3788,Boreal Shrub Floodplains,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3789,Alaska Sub-boreal White Spruce-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3790,Pacific Maritime Shrub Floodplains,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3791,Aleutian Sparsely Vegetated,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3792,Arctic Sparsely Vegetated,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3793,Boreal Sparsely Vegetated,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3794,Pacific Maritime Sparsely Vegetated,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3795,Aleutian Herbaceous Peatlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3796,Arctic Herbaceous Peatlands,Herb,other_vegetated,EVT_LF Herb
+lf1,3797,Pacific Maritime Shrub Peatlands,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3798,Arctic Herbaceous Sedge-Tussock-Lichen Tundra,Herb,other_vegetated,EVT_LF Herb
+lf1,3799,Arctic Herbaceous Tussock Tundra,Herb,other_vegetated,EVT_LF Herb
+lf1,3800,Developed-Open Space,Developed,nonvegetated,EVT_LF Developed
+lf1,3801,Developed-Low Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3802,Developed-Medium Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3803,Developed-High Intensity,Developed,nonvegetated,EVT_LF Developed
+lf1,3804,Agriculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3805,Water,Water,nonvegetated,EVT_LF Water
+lf1,3806,Hawai'i Bog,Herb,other_vegetated,EVT_LF Herb
+lf1,3807,Hawai'i Islands Introduced Wetland Vegetation-Tree,Tree,other_vegetated,EVT_LF Tree
+lf1,3808,Hawai'i Lowland Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf1,3809,Hawai'i Montane Cloud Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3810,Hawai'i Montane Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf1,3811,Hawai'i Wet Cliff and Ridge Crest Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3812,Hawai'i Introduced Wetland Vegetation-Shrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3813,Hawai'i Lowland Dry Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3814,Hawai'i Lowland Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3815,Hawai'i Montane-Subalpine Dry Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3816,Hawai'i Montane-Subalpine Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3817,Hawai'i Lowland Dry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3818,Hawai'i Lowland Mesic Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3819,Hawai'i Lowland Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3820,Hawai'i Lowland Mesic Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3821,Hawai'i Montane-Subalpine Dry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3822,Hawai'i Montane-Subalpine Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3823,Hawai'i Montane-Subalpine Mesic Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3824,Hawai'i Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3825,Hawai'i Dry Cliff,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3826,Hawai'i Dry Coastal Strand,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3827,Hawai'i Wet-Mesic Coastal Strand,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3828,Hawai'i Subalpine Mesic Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3830,Barren,Barren,nonvegetated,EVT_LF Barren
+lf1,3832,Barren,Barren,nonvegetated,EVT_LF Barren
+lf1,3833,Pacific Islands Limestone Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3834,Pacific Islands Littoral/Strand Vegetation,Tree,other_vegetated,EVT_LF Tree
+lf1,3835,Pacific Islands Lowland Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3836,Pacific Islands Mangrove Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3837,Pacific Islands Palm Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3838,Hawai'i Introduced Wetland Vegetation-Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3839,Pacific Islands Ravine Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3840,Pacific Islands Savannah,Tree,other_vegetated,EVT_LF Tree
+lf1,3841,Pacific Islands Scrub Forest/Shrub,Tree,other_vegetated,EVT_LF Tree
+lf1,3842,Pacific Islands Swamp/Marsh,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3843,Pacific Islands Upland Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3845,Hawai'i Introduced Dry Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3846,Hawai'i Introduced Wet-Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3847,Hawai'i Introduced Deciduous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3848,Hawai'i Introduced Perennial Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3849,Hawai'i Introduced Evergreen Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3850,Pacific Islands Introduced Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3852,Hawai'i Introduced Coastal Wetland Vegetation - Tree,Tree,other_vegetated,EVT_LF Tree
+lf1,3853,Hawai'i Introduced Coastal Wetland Vegetation - Shrub,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3854,Hawai'i Introduced Coastal Wetland Vegetation - Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3855,Hawai'i Managed Tree Plantation,Tree,other_vegetated,EVT_LF Tree
+lf1,3856,Pacific Islands Plantation Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3857,Urban,Developed,nonvegetated,EVT_LF Developed
+lf1,3858,Agriculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3859,Water,Water,nonvegetated,EVT_LF Water
+lf1,3860,Caribbean High-medium density urban,Developed,nonvegetated,EVT_LF Developed
+lf1,3861,Caribbean Low-medium density urban,Developed,nonvegetated,EVT_LF Developed
+lf1,3862,Caribbean Herbaceous agriculture - cultivated lands,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3863,Caribbean Active sun coffee and mixed woody agriculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3864,"Caribbean Pasture, hay or inactive agriculture",Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3865,"Caribbean Pasture, hay or other grassy areas",Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3866,Caribbean Drought deciduous open woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3867,Caribbean Drought deciduous dense woodland,Tree,other_vegetated,EVT_LF Tree
+lf1,3868,"Caribbean Deciduous, evergreen coastal and mixed forest or shrubland with succulents",Tree,other_vegetated,EVT_LF Tree
+lf1,3869,Caribbean Semi-deciduous and drought deciduous forest on alluvium and non-carbonate substrates,Tree,other_vegetated,EVT_LF Tree
+lf1,3870,Caribbean Semi-deciduous and drought deciduous forest on karst (includes semi-evergreen forest),Tree,other_vegetated,EVT_LF Tree
+lf1,3871,"Caribbean Drought deciduous, semi-deciduous and seasonal evergreen forest on serpentine",Tree,other_vegetated,EVT_LF Tree
+lf1,3872,Caribbean Seasonal evergreen and semi-deciduous forest on karst,Tree,other_vegetated,EVT_LF Tree
+lf1,3873,Caribbean Seasonal evergreen and evergreen forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3874,Caribbean Seasonal evergreen forest with coconut palm,Tree,other_vegetated,EVT_LF Tree
+lf1,3875,Caribbean Evergreen and seasonal evergreen forest on karst,Tree,other_vegetated,EVT_LF Tree
+lf1,3876,Caribbean Evergreen forest on serpentine,Tree,other_vegetated,EVT_LF Tree
+lf1,3877,"Caribbean Elfin, sierra palm, transitional and tall cloud forest",Tree,other_vegetated,EVT_LF Tree
+lf1,3878,Caribbean Emergent wetlands including seasonnally flooded pasture,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3879,Caribbean Salt or mud flats,Sparse,other_vegetated,EVT_LF Sparse
+lf1,3880,Caribbean Mangrove,Tree,other_vegetated,EVT_LF Tree
+lf1,3881,Caribbean Seasonally flooded savannahs and woodlands,Tree,other_vegetated,EVT_LF Tree
+lf1,3882,Caribbean Pterocarpus swamp,Tree,other_vegetated,EVT_LF Tree
+lf1,3883,Caribbean Tidally flooded evergreen dwarf-shrubland and forb vegetation,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3884,Quarries,Barren,nonvegetated,EVT_LF Barren
+lf1,3885,Coastal sand and rock,Barren,nonvegetated,EVT_LF Barren
+lf1,3886,Bare soil,Barren,nonvegetated,EVT_LF Barren
+lf1,3887,Water,Water,nonvegetated,EVT_LF Water
+lf1,3900,Western Cool Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3901,Western Cool Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3902,Western Cool Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3903,Western Cool Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3904,Western Cool Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3905,Eastern Cool Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3906,Eastern Cool Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3907,Eastern Cool Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3908,Eastern Cool Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3909,Eastern Cool Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3910,Western Warm Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3911,Western Warm Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3912,Western Warm Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3913,Western Warm Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3914,Western Warm Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3915,Eastern Warm Temperate Urban Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3916,Eastern Warm Temperate Urban Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3917,Eastern Warm Temperate Urban Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3918,Eastern Warm Temperate Urban Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf1,3919,Eastern Warm Temperate Urban Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3920,Western Cool Temperate Developed Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3921,Western Cool Temperate Developed Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3922,Western Cool Temperate Developed Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3923,Western Cool Temperate Developed Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3924,Western Cool Temperate Developed Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3925,Western Warm Temperate Developed Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3926,Western Warm Temperate Developed Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3927,Western Warm Temperate Developed Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3928,Western Warm Temperate Developed Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3929,Western Warm Temperate Developed Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3930,Eastern Cool Temperate Developed Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3931,Eastern Cool Temperate Developed Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3932,Eastern Cool Temperate Developed Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3933,Eastern Cool Temperate Developed Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3934,Eastern Cool Temperate Developed Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3935,Eastern Warm Temperate Developed Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3936,Eastern Warm Temperate Developed Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3937,Eastern Warm Temperate Developed Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3938,Eastern Warm Temperate Developed Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3939,Eastern Warm Temperate Developed Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3940,Western Cool Temperate Undeveloped Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3941,Western Cool Temperate Undeveloped Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3942,Western Cool Temperate Undeveloped Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3943,Western Cool Temperate Undeveloped Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3944,Western Cool Temperate Undeveloped Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3945,Western Warm Temperate Undeveloped Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3946,Western Warm Temperate Undeveloped Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3947,Western Warm Temperate Undeveloped Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3948,Western Warm Temperate Undeveloped Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3949,Western Warm Temperate Undeveloped Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3950,Eastern Cool Temperate Undeveloped Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3951,Eastern Cool Temperate Undeveloped Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3952,Eastern Cool Temperate Undeveloped Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3953,Eastern Cool Temperate Undeveloped Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3954,Eastern Cool Temperate Undeveloped Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3955,Eastern Warm Temperate Undeveloped Ruderal Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3956,Eastern Warm Temperate Undeveloped Ruderal Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3957,Eastern Warm Temperate Undeveloped Ruderal Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf1,3958,Eastern Warm Temperate Undeveloped Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3959,Eastern Warm Temperate Undeveloped Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf1,3960,Western Cool Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf1,3961,Western Cool Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3962,Western Cool Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3963,Western Cool Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3964,Western Cool Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3965,Western Cool Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3966,Western Cool Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf1,3967,Western Cool Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf1,3968,Western Cool Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3969,Western Cool Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3970,Eastern Cool Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf1,3971,Eastern Cool Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3972,Eastern Cool Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3973,Eastern Cool Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3974,Eastern Cool Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3975,Eastern Cool Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3976,Eastern Cool Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf1,3977,Eastern Cool Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf1,3978,Eastern Cool Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3979,Eastern Cool Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3980,Western Warm Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf1,3981,Western Warm Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3982,Western Warm Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3983,Western Warm Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3984,Western Warm Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3985,Western Warm Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3986,Western Warm Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf1,3987,Western Warm Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf1,3988,Western Warm Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3989,Western Warm Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3990,Eastern Warm Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf1,3991,Eastern Warm Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3992,Eastern Warm Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf1,3993,Eastern Warm Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3994,Eastern Warm Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3995,Eastern Warm Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3996,Eastern Warm Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf1,3997,Eastern Warm Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf1,3998,Eastern Warm Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf1,3999,Eastern Warm Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,-9999,Fill-NoData,,nodata,fill
+lf2,4401,Alaska Arctic Coastal Sedge-Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4402,Alaska Arctic Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4403,Alaska Arctic Large River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4404,Alaska Arctic Mesic Alder Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4405,Alaska Arctic Permafrost Plateau Dwarf-Shrub Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4406,Alaska Arctic Tidal Flat,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4407,Alaska Sub-boreal and Maritime Alpine Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4408,Alaska Sub-boreal Mesic Subalpine Alder Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4409,Alaska Sub-boreal Mountain Hemlock-White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4410,Alaska Sub-boreal White-Lutz Spruce Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4411,Alaskan Pacific Acidic Shrub Peatland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4412,Alaskan Pacific Alpine-Subalpine Dwarf-shrubland & Heath,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4413,Alaskan Pacific Floodplain Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4414,Alaskan Pacific Maritime Alpine Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4415,Alaskan Pacific Maritime Avalanche Slope Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4416,Alaskan Pacific Maritime Coastal Meadow and Slough-Levee,Herb,other_vegetated,EVT_LF Herb
+lf2,4417,Alaskan Pacific Maritime Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4418,Alaskan Pacific Maritime Mountain Hemlock-Shore Pine Peatland,Tree,other_vegetated,EVT_LF Tree
+lf2,4419,Alaskan Pacific Maritime Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4420,Alaskan Pacific Mesic Western Hemlock-Yellow-cedar Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4421,Alaskan Pacific Mountain Hemlock Forest and Subalpine Woodland ,Tree,other_vegetated,EVT_LF Tree
+lf2,4422,Alaskan Pacific Poorly Drained Conifer Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4423,Alaskan Pacific Sitka Spruce Forest and Beach Ridge,Tree,other_vegetated,EVT_LF Tree
+lf2,4424,Alaskan Pacific Wet Low Shrubland & Floodplain Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4425,Alaskan Pacific-Aleutian Alder-Salmonberry-Copperbush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4426,Alaskan Pacific-Aleutian Coastal Dune Beach and Beach Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4427,Alaskan Pacific-Aleutian Fen and Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4428,Alaskan Pacific-Aleutian Rocky Coastline and Sea Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4429,Aleutian Ericaceous Dwarf-shrubland Heath and Fell-field,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4430,Aleutian Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4431,Aleutian Mesic-Wet Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4432,Aleutian Volcanic Rock and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4434,North American Arctic Bedrock and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4435,North American Arctic Dryas Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4436,North American Arctic Dwarf-Shrub Lichen Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4437,North American Arctic Dwarf-shrub-Sphagnum Peatland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4438,North American Arctic Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,4439,North American Arctic Lichen Tundra,Herb,other_vegetated,EVT_LF Herb
+lf2,4440,North American Arctic Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4441,North American Arctic Mesic Sedge-Willow Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4442,North American Arctic Mesic-Wet Low Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4443,North American Arctic Polygonal Ground Shrub-Tussock Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4444,North American Arctic Scrub Birch-Ericaceous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4445,North American Arctic Sparse Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4446,North American Arctic Wet Sedge Tundra and Polygonal Ground ,Herb,other_vegetated,EVT_LF Herb
+lf2,4447,North American Arctic-Subarctic Coastal Dune & Beach Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4448,North American Arctic-Subarctic Shrub-Tussock Tundra,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4449,North American Arctic-Subarctic Tidal Salt and Brackish Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,4450,North American Arctic-Subarctic Tussock Tundra,Herb,other_vegetated,EVT_LF Herb
+lf2,4453,Western North American Boreal Alpine Dwarf-shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4454,Western North American Boreal Alpine Mesic Herbaceous Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4455,Western North American Boreal Montane-Alpine Talus and Bedrock,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4456,Western North American Boreal Black Spruce Bog and Dwarf-Tree Peatland,Tree,other_vegetated,EVT_LF Tree
+lf2,4457,Western North American Boreal Black Spruce-Tamarack Fen,Tree,other_vegetated,EVT_LF Tree
+lf2,4458,Western North American Boreal Cliff Scree and Rock,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4459,Western North American Boreal Dry Aspen-Steppe Bluff,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4460,Western North American Boreal Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,4461,Western North American Boreal Freshwater Emergent Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,4462,Western North American Boreal Lowland Large River Floodplain Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4463,Western North American Boreal Mesic Birch-Aspen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4464,Western North American Boreal Mesic Bluejoint-Forb Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4465,Western North American Boreal Mesic Scrub Birch-Willow Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4466,Western North American Boreal Mesic White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4467,Western North American Boreal Mesic-Wet Black Spruce Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4468,Western North American Boreal Montane Floodplain Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4469,Western North American Boreal Riparian Stringer Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4470,Western North American Boreal Shrub Floodplain,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4471,Western North American Boreal Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4472,Western North American Boreal Shrub-Sedge Bog & Acidic Fen,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4473,Western North American Boreal Shrub-Sedge Rich and Alkaline Fen,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4474,Western North American Boreal Spruce-Lichen Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4475,Western North American Boreal Treeline White Spruce Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4476,Western North American Boreal Wet Black Spruce-Tussock Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4477,Western North American Boreal Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,4478,Western North American Boreal Treeline Hardwood-White Spruce Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4479,Western North American Boreal Treeline White Spruce-Hardwood Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4480,Western North American Boreal Mesic Hardwood-White Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4481,Western North American Boreal Mesic White Spruce-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4482,Alaska Sub-boreal Hardwood-White-Lutz Spruce Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4483,Alaska Sub-boreal White-Lutz Spruce-Hardwood Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4484,Western North American Boreal Mesic-Wet Black Spruce-Hardwood Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,4485,Alaskan Pacific Floodplain Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4486,Alaskan Pacific Floodplain Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4487,Western North American Boreal Lowland Large River Floodplain Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4488,Western North American Boreal Lowland Large River Floodplain Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4489,Western North American Boreal Montane Floodplain Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4490,Western North American Boreal Montane Floodplain Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4491,Western North American Boreal Riparian Stringer Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4492,Western North American Boreal Riparian Stringer Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4601,Micronesian Dry Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4602,Micronesian Dry-Site Lava Flow,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4603,Micronesian Dry Coastal Strand,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4604,Micronesian Lowland Rain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4605,Micronesian Lowland Limestone Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4606,Central and Southern Polynesian Montane Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf2,4609,Micronesian Ravine and Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4610,Polynesian Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,4611,Micronesian Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4612,Western Pacific Mangrove,Tree,other_vegetated,EVT_LF Tree
+lf2,4614,Central and Southern Polynesian Coastal Wooded Strand,Tree,other_vegetated,EVT_LF Tree
+lf2,4615,Central and Southern Polynesian Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4616,Central and Southern Polynesian Lava Flow,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4617,Central and Southern Polynesian Dry Coastal Strand,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4618,Central and Southern Polynesian Lowland Rain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4620,Central and Southern Polynesian Cloud Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4621,Central and Southern Polynesian Littoral Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4622,Central and Southern Polynesian Ravine and Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4623,Central and Southern Polynesian Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,4624,Micronesian Ravine and Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4627,Central and Southern Polynesian Dry Coastal Strand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4628,Central and Southern Polynesian Dry Coastal Strand Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,4629,Micronesian Dry Coastal Strand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4630,Micronesian Dry Coastal Strand Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,4902,Alaska Arctic Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4903,Alaska Arctic Large River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,4904,Alaska Arctic Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,4905,Alaska Arctic Large River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,4911,Alaskan Pacific Acidic Sedge Peatland,Herb,other_vegetated,EVT_LF Herb
+lf2,4913,Alaskan Pacific Floodplain Shrubland (Conifer Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4914,Alaskan Pacific Maritime Alpine Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,4937,North American Arctic Wet Sedge-Sphagnum Peatland,Herb,other_vegetated,EVT_LF Herb
+lf2,4943,North American Arctic Polygonal Ground Tussock Tundra,Herb,other_vegetated,EVT_LF Herb
+lf2,4947,North American Arctic-Subarctic Coastal Dune & Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4962,Western North American Boreal Lowland Large River Floodplain Shrubland (Conifer Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4963,Western North American Boreal Lowland Large River Floodplain Sparse Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4964,Western North American Boreal Montane Floodplain Sparse Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4965,Alaskan Pacific Floodplain Sparse Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4966,Alaska Arctic Large River Floodplain Sparse Vegetation ,Sparse,other_vegetated,EVT_LF Sparse
+lf2,4968,Western North American Boreal Montane Floodplain Shrubland (Conifer Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4969,Western North American Boreal Riparian Stringer Shrubland (Conifer Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4970,Western North American Boreal Herbaceous Floodplain,Herb,other_vegetated,EVT_LF Herb
+lf2,4973,Western North American Boreal Herbaceous Rich and Alkaline Fen,Herb,other_vegetated,EVT_LF Herb
+lf2,4985,Alaskan Pacific Floodplain Shrubland (Deciduous Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4986,Alaskan Pacific Floodplain Shrubland (Mixed Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4987,Western North American Boreal Lowland Large River Floodplain Shrubland (Deciduous Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4988,Western North American Boreal Lowland Large River Floodplain Shrubland (Mixed Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4989,Western North American Boreal Montane Floodplain Shrubland (Deciduous Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4990,Western North American Boreal Montane Floodplain Shrubland (Mixed Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4991,Western North American Boreal Riparian Stringer Shrubland (Deciduous Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,4992,Western North American Boreal Riparian Stringer Shrubland (Mixed Forest),Shrub,other_vegetated,EVT_LF Shrub
+lf2,7008,North Pacific Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7009,Northwestern Great Plains Aspen Forest and Parkland,Tree,other_vegetated,EVT_LF Tree
+lf2,7010,Northern Rocky Mountain Western Larch Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7011,Rocky Mountain Aspen Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7012,Rocky Mountain Bigtooth Maple Ravine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7013,Western Great Plains Dry Bur Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7014,Central and Southern California Mixed Evergreen Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7015,California Coastal Redwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7016,Colorado Plateau Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7017,Columbia Plateau Western Juniper Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7018,East Cascades Mesic Montane Mixed-Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7019,Great Basin Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7020,Inter-Mountain Basins Subalpine Limber-Bristlecone Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7021,Klamath-Siskiyou Lower Montane Serpentine Mixed Conifer Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7022,Klamath-Siskiyou Upper Montane Serpentine Mixed Conifer Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7023,Madrean Encinal,Tree,other_vegetated,EVT_LF Tree
+lf2,7024,Madrean Lower Montane Pine-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7025,Madrean Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7026,Madrean Upper Montane Conifer-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7027,Mediterranean California Dry-Mesic Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7028,Mediterranean California Mesic Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7029,Mediterranean California Mixed Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7030,Mediterranean California Lower Montane Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7031,California Montane Jeffrey Pine-(Ponderosa Pine) Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7032,Mediterranean California Red Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7033,Mediterranean California Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7034,Mediterranean California Mesic Serpentine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7035,North Pacific Dry Douglas-fir-(Madrone) Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7036,North Pacific Seasonal Sitka Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7037,North Pacific Maritime Dry-Mesic Douglas-fir-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7038,North Pacific Maritime Mesic Subalpine Parkland,Tree,other_vegetated,EVT_LF Tree
+lf2,7039,North Pacific Maritime Mesic-Wet Douglas-fir-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7041,North Pacific Mountain Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7042,North Pacific Mesic Western Hemlock-Silver Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7043,Mediterranean California Mixed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7044,Northern California Mesic Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7045,Northern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7046,Northern Rocky Mountain Subalpine Woodland and Parkland,Tree,other_vegetated,EVT_LF Tree
+lf2,7047,Northern Rocky Mountain Mesic Montane Mixed Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7048,Northwestern Great Plains Highland White Spruce Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7049,Rocky Mountain Foothill Limber Pine-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7050,Rocky Mountain Lodgepole Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7051,Southern Rocky Mountain Dry-Mesic Montane Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7052,Southern Rocky Mountain Mesic Montane Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7053,Northern Rocky Mountain Ponderosa Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7054,Southern Rocky Mountain Ponderosa Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7055,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7056,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7057,Rocky Mountain Subalpine-Montane Limber-Bristlecone Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7058,Sierra Nevada Subalpine Lodgepole Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7059,Southern Rocky Mountain Pinyon-Juniper Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7060,East Cascades Ponderosa Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7061,Inter-Mountain Basins Aspen-Mixed Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7062,Inter-Mountain Basins Curl-leaf Mountain Mahogany Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7063,North Pacific Broadleaf Landslide Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7064,Colorado Plateau Mixed Low Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7065,Columbia Plateau Scabland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7066,Inter-Mountain Basins Mat Saltbush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7067,Mediterranean California Alpine Fell-Field,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7068,North Pacific Dry and Mesic Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7069,North Pacific Dry and Mesic Alpine Fell-field or Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,7070,Rocky Mountain Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7071,Sierra Nevada Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7072,Wyoming Basins Dwarf Sagebrush Shrubland and Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7073,Baja Semi-Desert Coastal Succulent Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7074,Chihuahuan Creosotebush Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7075,Chihuahuan Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7076,Chihuahuan Stabilized Coppice Dune and Sand Flat Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7077,Chihuahuan Succulent Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7078,Colorado Plateau Blackbrush-Mormon-tea Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7079,Great Basin Xeric Mixed Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7080,Inter-Mountain Basins Big Sagebrush Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7081,Inter-Mountain Basins Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7082,Mojave Mid-Elevation Mixed Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7083,North Pacific Avalanche Chute Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7084,North Pacific Montane Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7085,Northwestern Great Plains Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7086,Rocky Mountain Lower Montane-Foothill Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7087,Sonora-Mojave Creosotebush-White Bursage Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7088,Sonora-Mojave Mixed Salt Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7090,Sonoran Granite Outcrop Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7091,Sonoran Mid-Elevation Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7092,Southern California Coastal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7093,Southern Colorado Plateau Sand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7094,Western Great Plains Sandhill Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7096,California Maritime Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7097,California Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7098,California Montane Woodland and Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7099,California Xeric Serpentine Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7100,Chihuahuan Mixed Desert and Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7101,Madrean Oriental Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7102,Colorado Plateau Pinyon-Juniper Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7103,Great Basin Semi-Desert Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7104,Mogollon Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7105,Northern and Central California Dry-Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7106,Northern Rocky Mountain Montane-Foothill Deciduous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7107,Rocky Mountain Gambel Oak-Mixed Montane Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7108,Sonora-Mojave Semi-Desert Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7109,Sonoran Paloverde-Mixed Cacti Desert Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7110,Southern California Dry-Mesic Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7111,Western Great Plains Mesquite Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7112,California Central Valley Mixed Oak Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7113,California Coastal Live Oak Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7114,California Lower Montane Foothill Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7115,Inter-Mountain Basins Juniper Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7116,Madrean Juniper Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7117,Southern Rocky Mountain Ponderosa Pine Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7118,Southern California Oak Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7119,Southern Rocky Mountain Juniper Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7120,Willamette Valley Upland Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7121,Apacherian-Chihuahuan Semi-Desert Shrub-Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7122,Chihuahuan Gypsophilous Grassland and Steppe,Herb,other_vegetated,EVT_LF Herb
+lf2,7123,Columbia Plateau Steppe and Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7124,Columbia Plateau Low Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7125,Inter-Mountain Basins Big Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7126,Inter-Mountain Basins Montane Sagebrush Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7127,Inter-Mountain Basins Semi-Desert Shrub-Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7128,Northern California Coastal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7129,California Central Valley and Southern Coastal Grassland,Herb,annual_herb,seed list
+lf2,7130,California Mesic Serpentine Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7131,California Northern Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7132,Central Mixedgrass Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7133,Chihuahuan Sandy Plains Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7134,Columbia Basin Foothill and Canyon Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7135,Inter-Mountain Basins Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7136,Mediterranean California Alpine Dry Tundra,Herb,other_vegetated,EVT_LF Herb
+lf2,7137,Mediterranean California Subalpine Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,7138,North Pacific Montane Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7139,Northern Rocky Mountain Lower Montane-Foothill-Valley Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7140,Northern Rocky Mountain Subalpine-Upper Montane Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7141,Northwestern Great Plains Mixedgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7142,Columbia Basin Palouse Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7143,Rocky Mountain Alpine Fell-Field,Herb,other_vegetated,EVT_LF Herb
+lf2,7144,Rocky Mountain Alpine Turf,Herb,other_vegetated,EVT_LF Herb
+lf2,7145,Rocky Mountain Subalpine-Montane Mesic Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,7146,Southern Rocky Mountain Montane-Subalpine Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7147,Western Great Plains Foothill and Piedmont Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7148,Western Great Plains Sand Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7149,Western Great Plains Shortgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7150,Western Great Plains Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7151,California Central Valley Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7152,California Central Valley Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7153,Inter-Mountain Basins Greasewood Flat,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7156,North Pacific Lowland Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7157,North Pacific Lowland Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7158,North Pacific Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7159,North Pacific Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7161,Northern Rocky Mountain Conifer Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,7165,Northern Rocky Mountain Foothill Conifer Wooded Steppe,Tree,other_vegetated,EVT_LF Tree
+lf2,7166,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7167,Rocky Mountain Poor-Site Lodgepole Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7168,Northern Rocky Mountain Avalanche Chute Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7169,Northern Rocky Mountain Subalpine Deciduous Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7170,Klamath-Siskiyou Xeromorphic Serpentine Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7171,North Pacific Alpine and Subalpine Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7172,Sierran-Intermontane Desert Western White Pine-White Fir Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7173,North Pacific Wooded Volcanic Flowage,Tree,other_vegetated,EVT_LF Tree
+lf2,7174,North Pacific Dry-Mesic Silver Fir-Western Hemlock-Douglas-fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7177,California Coastal Closed-Cone Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7178,North Pacific Hypermaritime Western Red-cedar-Western Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7179,Northwestern Great Plains-Black Hills Ponderosa Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7191,Recently Logged-Herb and Grass Cover,Herb,other_vegetated,EVT_LF Herb
+lf2,7192,Recently Logged-Shrub Cover,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7193,Recently Logged-Tree Cover,Tree,other_vegetated,EVT_LF Tree
+lf2,7195,Recently Burned-Herb and Grass Cover,Herb,other_vegetated,EVT_LF Herb
+lf2,7196,Recently Burned-Shrub Cover,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7197,Recently Burned-Tree Cover,Tree,other_vegetated,EVT_LF Tree
+lf2,7198,Recently Disturbed Other-Herb and Grass Cover,Herb,other_vegetated,EVT_LF Herb
+lf2,7199,Recently Disturbed Other-Shrub Cover,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7200,Recently Disturbed Other-Tree Cover,Tree,other_vegetated,EVT_LF Tree
+lf2,7207,Central Mixedgrass Prairie Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7234,Mediterranean California Mesic Serpentine Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7238,Laurentian-Acadian Northern Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7239,Laurentian-Acadian Northern Pine-(Oak) Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7240,Laurentian-Acadian Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7241,Laurentian-Acadian Pine-Hemlock-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7242,Laurentian Oak Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7243,Laurentian Pine-Oak Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7247,Southern Appalachian Grass Bald,Herb,other_vegetated,EVT_LF Herb
+lf2,7248,Northern Atlantic Coastal Plain Dune and Swale Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7249,Atlantic Coastal Plain Peatland Pocosin and Canebrake Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7250,Inter-Mountain Basins Curl-leaf Mountain Mahogany Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7256,Apacherian-Chihuahuan Semi-Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7260,Mediterranean California Lower Montane Black Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7261,Mediterranean California Lower Montane Black Oak-Conifer Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7262,East Cascades Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7263,East Cascades Oak-Ponderosa Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7264,California Lower Montane Blue Oak Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7265,California Lower Montane Blue Oak-Foothill Pine Woodland and Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7268,Eastern Great Plains Tallgrass Aspen Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7270,Klamath-Siskiyou Xeromorphic Serpentine Chaparral,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7272,Eastern Boreal Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7286,Paleozoic Plateau Bluff and Talus Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7288,Acadian-Appalachian Alpine Tundra Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,7289,Acadian-Appalachian Subalpine Heath-Krummholz,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7290,North-Central Oak Barrens Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7291,Central Interior Highlands Calcareous Glade and Barrens Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7292,Open Water,Water,nonvegetated,EVT_LF Water
+lf2,7295,Quarries-Strip Mines-Gravel Pits-Well and Wind Pads,Barren,nonvegetated,EVT_LF Barren
+lf2,7296,Developed-Low Intensity,Developed,nonvegetated,EVT_LF Developed
+lf2,7297,Developed-Medium Intensity,Developed,nonvegetated,EVT_LF Developed
+lf2,7298,Developed-High Intensity,Developed,nonvegetated,EVT_LF Developed
+lf2,7299,Developed-Roads,Developed,nonvegetated,EVT_LF Developed
+lf2,7300,Developed-Open Space,Developed,nonvegetated,EVT_LF Developed
+lf2,7301,Laurentian-Acadian Sub-boreal Aspen-Birch Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7302,Laurentian-Acadian Northern Hardwoods Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7303,Northeastern Interior Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7304,Ozark-Ouachita Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7305,Southern Interior Low Plateau Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7306,East Gulf Coastal Plain Northern Loess Plain Oak-Hickory Upland,Tree,other_vegetated,EVT_LF Tree
+lf2,7307,East Gulf Coastal Plain Northern Dry Upland Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7308,Crosstimbers Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7309,Southern Appalachian Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7310,North-Central Interior Dry-Mesic Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7311,North-Central Interior Dry Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7312,Ouachita Montane Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7313,North-Central Interior Beech-Maple Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7314,North-Central Interior Maple-Basswood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7315,Southern Appalachian Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7316,Southern Piedmont Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7317,Allegheny-Cumberland Dry Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7318,Southern and Central Appalachian Cove Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7320,Central and Southern Appalachian Montane Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7321,South-Central Interior Mesophytic Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7322,Crowley's Ridge Mesic Loess Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7323,West Gulf Coastal Plain Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7324,Northern Atlantic Coastal Plain Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7325,East Gulf Coastal Plain Northern Mesic Hardwood Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7326,South-Central Interior / Upper Coastal Plain Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7327,East Gulf Coastal Plain Northern Loess Bluff Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7328,Southern Coastal Plain Limestone Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7329,East Gulf Coastal Plain Southern Loess Bluff Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7330,Southern Coastal Plain Dry Upland Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7331,Eastern Great Plains Tallgrass Aspen Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7333,South Florida Hardwood Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,7334,Ozark-Ouachita Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7335,Southern Atlantic Coastal Plain Dry and Dry-Mesic Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7336,Southwest Florida Maritime Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,7337,Southeast Florida Maritime Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,7338,Central and South Texas Coastal Fringe Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7339,West Gulf Coastal Plain Chenier and Upper Texas Coastal Fringe Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7340,Appalachian Shale Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7342,Piedmont Hardpan Woodland and Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7343,Southern Atlantic Coastal Plain Mesic Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7346,Atlantic Coastal Plain Fall-line Sandhills Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7347,Atlantic Coastal Plain Upland Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7348,West Gulf Coastal Plain Upland Longleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7349,East Gulf Coastal Plain Interior Upland Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7350,Central and Southern Appalachian Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7351,Southeastern Interior Longleaf Pine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7352,Southern Appalachian Montane Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7353,Southern Appalachian Low-Elevation Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7354,Northeastern Interior Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7355,Northern Atlantic Coastal Plain Pitch Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7356,Florida Longleaf Pine Sandhill,Tree,other_vegetated,EVT_LF Tree
+lf2,7357,Southern Coastal Plain Mesic Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7358,Bastrop Lost Pines Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7360,South Florida Pine Rockland,Tree,other_vegetated,EVT_LF Tree
+lf2,7361,Central Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7362,Laurentian-Acadian Northern Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7363,Central Interior Highlands Dry Acidic Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7364,Ozark-Ouachita Dry Oak Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7366,Laurentian-Acadian Pine-Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7367,Ozark-Ouachita Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7368,Southern Piedmont Dry Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7369,Central Appalachian Dry Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7370,Appalachian Hemlock Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7371,West Gulf Coastal Plain Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7372,East Gulf Coastal Plain Interior Shortleaf Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7373,Acadian Low-Elevation Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7374,Acadian-Appalachian Montane Spruce-Fir Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7375,Eastern Serpentine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7376,Southern Ridge and Valley / Cumberland Dry Calcareous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7377,Central Appalachian Pine Rocky Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7378,West Gulf Coastal Plain Sandhill Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7379,Northern Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7380,East Gulf Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7381,Lower Mississippi River Dune Woodland and Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7382,Southern Atlantic Coastal Plain Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7383,Edwards Plateau Limestone Savanna and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7384,Mississippi Delta Maritime Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7385,Great Plains Wooded Draw and Ravine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7386,Acadian-Appalachian Alpine Tundra Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7387,Florida Peninsula Inland Scrub Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7389,Acadian-Appalachian Subalpine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7390,Tamaulipan Mixed Deciduous Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7391,Tamaulipan Mesquite Upland Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7392,Tamaulipan Calcareous Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7393,Edwards Plateau Limestone Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7394,North-Central Interior Oak Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7395,North-Central Oak Barrens Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7396,Great Plains Wooded Draw and Ravine Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7397,Nashville Basin Limestone Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7398,Cumberland Sandstone Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7399,Northern Atlantic Coastal Plain Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7400,Central Appalachian Alkaline Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7401,Central Interior Highlands Calcareous Glade and Barrens Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7403,West Gulf Coastal Plain Catahoula Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7405,West Gulf Coastal Plain Nepheline Syenite Glade,Tree,other_vegetated,EVT_LF Tree
+lf2,7406,Southern Piedmont Dry Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7407,Laurentian Pine Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7408,Alabama Ketona Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7409,Great Lakes Alvar,Herb,other_vegetated,EVT_LF Herb
+lf2,7410,Llano Uplift Acidic Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7411,Great Lakes Wet-Mesic Lakeplain Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7412,North-Central Interior Sand and Gravel Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7413,Bluegrass Savanna and Woodland Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7414,Southern Appalachian Shrub Bald,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7415,Arkansas Valley Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7416,Western Highland Rim Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf2,7417,Eastern Highland Rim Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf2,7418,Pennyroyal Karst Plain Prairie and Barrens,Herb,other_vegetated,EVT_LF Herb
+lf2,7419,Southern Ridge and Valley Patch Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7420,Northern Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7421,Central Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7422,Texas Blackland Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7423,Southeastern Great Plains Tallgrass Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7424,East-Central Texas Plains Xeric Sandyland,Herb,other_vegetated,EVT_LF Herb
+lf2,7425,Florida Dry Prairie Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7426,Southern Atlantic Coastal Plain Dune and Maritime Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7428,West Gulf Coastal Plain Northern Calcareous Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7429,West Gulf Coastal Plain Southern Calcareous Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7430,Southern Coastal Plain Blackland Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7431,Southwest Florida Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7434,Texas-Louisiana Coastal Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7435,East Gulf Coastal Plain Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7436,Northern Atlantic Coastal Plain Dune and Swale Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7437,Texas Coast Dune and Coastal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7438,Tamaulipan Savanna Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7439,Tamaulipan Lomas,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7441,Bluegrass Savanna and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7442,Arkansas Valley Prairie and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7444,Eastern Boreal Floodplain Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7445,South Florida Dwarf Cypress Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7446,South Florida Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7447,South Florida Cypress Dome,Tree,other_vegetated,EVT_LF Tree
+lf2,7448,Southern Piedmont Dry Oak-(Pine) Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7449,Central Atlantic Coastal Plain Wet Longleaf Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7450,Southern Atlantic Coastal Plain Wet Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7451,West Gulf Coastal Plain Wet Longleaf Pine Savanna and Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7452,Atlantic Coastal Plain Peatland Pocosin and Canebrake Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7453,Central Florida Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7454,East Gulf Coastal Plain Near-Coast Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7455,East Gulf Coastal Plain Southern Loblolly Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7456,Northern Atlantic Coastal Plain Pitch Pine Lowland,Tree,other_vegetated,EVT_LF Tree
+lf2,7457,South-Central Interior / Upper Coastal Plain Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7458,West Gulf Coastal Plain Pine Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7459,Atlantic Coastal Plain Clay-Based Carolina Bay Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7460,Southern Coastal Plain Nonriverine Cypress Dome,Tree,other_vegetated,EVT_LF Tree
+lf2,7461,Southern Coastal Plain Seepage Swamp and Baygall Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7462,West Gulf Coastal Plain Seepage Swamp and Baygall,Tree,other_vegetated,EVT_LF Tree
+lf2,7463,Central Appalachian Dry Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7464,Acadian Sub-Boreal Spruce Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,7465,Acadian Sub-Boreal Spruce Flat,Tree,other_vegetated,EVT_LF Tree
+lf2,7466,Great Lakes Wooded Dune and Swale,Tree,other_vegetated,EVT_LF Tree
+lf2,7467,Tamaulipan Floodplain Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7468,Atlantic Coastal Plain Streamhead Seepage Swamp-Pocosin-Baygall Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7469,Atlantic Coastal Plain Streamhead Seepage Swamp-Pocosin-Baygall Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7471,Southwest Florida Coastal Strand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7472,Southeast Florida Coastal Strand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7474,Tamaulipan Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7475,Tamaulipan Floodplain Herbaceous ,Herb,other_vegetated,EVT_LF Herb
+lf2,7476,Tamaulipan Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7481,Laurentian-Acadian Alkaline Conifer-Hardwood Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,7482,Great Plains Prairie Pothole,Herb,other_vegetated,EVT_LF Herb
+lf2,7483,South Florida Everglades Sawgrass Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7484,South Florida Wet Marl Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7485,East Gulf Coastal Plain Wet Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7486,Texas Saline Coastal Prairie,Herb,other_vegetated,EVT_LF Herb
+lf2,7487,Texas-Louisiana Coastal Prairie Pondshore,Herb,other_vegetated,EVT_LF Herb
+lf2,7488,Eastern Great Plains Wet Meadow-Prairie-Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7489,Floridian Highlands Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7500,South Texas Salt and Brackish Tidal Flat,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7501,Southern Atlantic Coastal Plain Nonriverine Swamp and Wet Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7502,Central Appalachian Dry Oak-Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7503,Chihuahuan Loamy Plains Desert Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7504,Chihuahuan-Sonoran Desert Bottomland and Swale Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7505,Ouachita Novaculite Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7506,West Gulf Coastal Plain Nonriverine Wet Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7507,Ozark-Ouachita Shortleaf Pine-Bluestem Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7509,Mississippi River Alluvial Plain Dry-Mesic Loess Slope Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7510,Crowley's Ridge Sand Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7511,Appalachian Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7512,Appalachian (Hemlock)-Northern Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7513,Lower Mississippi River Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7514,Central Florida Herbaceous Pondshore,Herb,other_vegetated,EVT_LF Herb
+lf2,7515,Southern Coastal Plain Herbaceous Seep and Bog,Herb,other_vegetated,EVT_LF Herb
+lf2,7516,Atlantic Coastal Plain Sandhill Seep,Herb,other_vegetated,EVT_LF Herb
+lf2,7517,Paleozoic Plateau Bluff and Talus Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7518,North-Central Interior Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7519,East-Central Texas Plains Post Oak Savanna and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7522,Northern Atlantic Coastal Plain Heathland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7523,Edwards Plateau Dry-Mesic Slope Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7524,Edwards Plateau Mesic Canyon,Tree,other_vegetated,EVT_LF Tree
+lf2,7525,Edwards Plateau Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7527,East Gulf Coastal Plain Interior Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7545,East Gulf Coastal Plain Near-Coast Pine Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7546,East Gulf Coastal Plain Interior Shortleaf Pine-Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7547,Central Florida Pine Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7548,South Florida Pine Wet Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7554,Acadian Low-Elevation Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7555,Acadian Low-Elevation Spruce-Fir-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7556,Central Appalachian Oak Rocky Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7557,Central Appalachian Pine-Oak Rocky Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7560,Tamaulipan Mesquite Upland Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7561,Llano Uplift Acidic Herbaceous Glade,Herb,other_vegetated,EVT_LF Herb
+lf2,7562,Tamaulipan Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7563,Edwards Plateau Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7564,Edwards Plateau Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7565,Florida Peninsula Inland Scrub Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7566,Florida Dry Prairie Shruband,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7567,Southern Coastal Plain Blackland Prairie Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7571,Southern Coastal Plain Seepage Swamp and Baygall Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7573,Tamaulipan Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7578,East Gulf Coastal Plain Wet Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7582,Ozark-Ouachita Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7583,Ozark-Ouachita Shortleaf Pine-Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7584,West Gulf Coastal Plain Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7585,West Gulf Coastal Plain Pine-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7586,West Gulf Coastal Plain Sandhill Oak Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7587,West Gulf Coastal Plain Sandhill Oak and Shortleaf Pine Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7588,East Gulf Coastal Plain Southern Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7589,East Gulf Coastal Plain Southern Loblolly-Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7590,West Gulf Coastal Plain Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7591,West Gulf Coastal Plain Pine-Hardwood Flatwoods,Tree,other_vegetated,EVT_LF Tree
+lf2,7662,Temperate Pacific Freshwater Emergent Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7663,North Pacific Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7668,Temperate Pacific Tidal Salt and Brackish Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7669,Temperate Pacific Intertidal Flat,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7733,North Pacific Montane Massive Bedrock-Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7734,North Pacific Alpine and Subalpine Bedrock and Scree,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7735,North American Glacier and Ice Field,Snow-Ice,nonvegetated,EVT_LF Snow-Ice
+lf2,7736,Unconsolidated Shore,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7737,North American Glacial Outwash,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7754,Agriculture-Pasture and Hay,Herb,other_vegetated,EVT_LF Herb
+lf2,7755,Agriculture-Cultivated Crops and Irrigated Agriculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7800,Hawai'i Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7802,Hawai'i Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7804,Hawai'i Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7806,Hawai'i Bog,Herb,other_vegetated,EVT_LF Herb
+lf2,7807,Northern Polynesia Tidal Salt Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7808,Hawai'i Lowland Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf2,7809,Hawai'i Montane Cloud Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7810,Hawai'i Montane Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf2,7811,Hawai'i Wet Cliff and Ridge Crest Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7812,Hawai'i Mesic Coastal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7813,Hawai'i Lowland Dry Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7814,Hawai'i Lowland Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7815,Hawai'i Montane-Subalpine Dry Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7816,Hawai'i Montane-Subalpine Mesic Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7817,Hawai'i Lowland Dry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7818,Hawai'i Lowland Mesic Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7819,Hawai'i Lowland Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7820,Hawai'i Lowland Mesic Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7821,Hawai'i Montane-Subalpine Dry Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7822,Hawai'i Montane-Subalpine Dry Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7823,Hawai'i Montane-Subalpine Mesic Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,7824,Hawai'i Alpine Dwarf-Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7826,Hawai'i Dry Coastal Strand Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7827,Hawai'i Wet-Mesic Coastal Strand,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7828,Hawai'i Subalpine Mesic Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7829,Hawai'i Alpine Bedrock and Scree,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7830,Hawai'i Dry Coastal Strand Sparse Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7831,Hawai'i Dry-Site Lava Flow,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7832,Hawai'I Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7833,Hawai'i Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7834,Tropical Pacific Orchard,Tree,other_vegetated,EVT_LF Tree
+lf2,7835,Tropical Pacific Bush fruit and Berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7836,Tropical Pacific Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7837,Sugar Cane,Herb,other_vegetated,EVT_LF Herb
+lf2,7838,Caribbean Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7860,Caribbean Coastal Dry Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7861,Caribbean Coastal Mangrove,Tree,other_vegetated,EVT_LF Tree
+lf2,7862,Caribbean Coastal Rocky Shore,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7863,Caribbean Coastal Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7864,Caribbean Dry Karst Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7865,"Caribbean Edapho-Xerophilous ""Mogote"" Complex",Tree,other_vegetated,EVT_LF Tree
+lf2,7866,Caribbean Emergent Herbaceous Estuary,Herb,other_vegetated,EVT_LF Herb
+lf2,7867,Caribbean Estuary Mangrove,Tree,other_vegetated,EVT_LF Tree
+lf2,7868,Caribbean Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7869,Caribbean Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,7870,Caribbean Lowland Moist Serpentine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7871,Caribbean Montane Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,7872,Caribbean Montane Wet Elfin Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7873,Caribbean Montane Wet Serpentine Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,7874,Caribbean Montane Wet Short Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7875,Caribbean Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7876,Caribbean Salt Flat and Pond,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7877,Caribbean Sand Beach Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7878,Caribbean Sand Savanna,Tree,other_vegetated,EVT_LF Tree
+lf2,7879,Caribbean Seasonal Evergreen Lowland Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7880,Caribbean Seasonal Evergreen Submontane/Lowland Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7881,Caribbean Semi-deciduous Lowland Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7882,Caribbean Serpentine Dry Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7883,Caribbean Submontane/Montane Karstic Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7884,Caribbean Wet Montane Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7885,Caribbean Wet Submontane/Lowland Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7886,Stabilized Caribbean Dunes,Sparse,other_vegetated,EVT_LF Sparse
+lf2,7887,Caribbean Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7888,Caribbean Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7900,Western Cool Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7901,Western Cool Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7902,Western Cool Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7903,Western Cool Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7904,Western Cool Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7905,Eastern Cool Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7906,Eastern Cool Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7907,Eastern Cool Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7908,Eastern Cool Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7909,Eastern Cool Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7910,Western Warm Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7911,Western Warm Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7912,Western Warm Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7913,Western Warm Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7914,Western Warm Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7915,Eastern Warm Temperate Urban Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7916,Eastern Warm Temperate Urban Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7917,Eastern Warm Temperate Urban Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7918,Eastern Warm Temperate Urban Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7919,Eastern Warm Temperate Urban Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7920,Western Cool Temperate Developed Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7921,Western Cool Temperate Developed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7922,Western Cool Temperate Developed Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7923,Western Cool Temperate Developed Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7924,Western Cool Temperate Developed Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7925,Eastern Cool Temperate Developed Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7926,Eastern Cool Temperate Developed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7927,Eastern Cool Temperate Developed Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7928,Eastern Cool Temperate Developed Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7929,Eastern Cool Temperate Developed Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7930,Western Warm Temperate Developed Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7931,Western Warm Temperate Developed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7932,Western Warm Temperate Developed Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7933,Western Warm Temperate Developed Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7934,Western Warm Temperate Developed Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7935,Eastern Warm Temperate Developed Deciduous Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7936,Eastern Warm Temperate Developed Evergreen Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7937,Eastern Warm Temperate Developed Mixed Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,7938,Eastern Warm Temperate Developed Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7939,Eastern Warm Temperate Developed Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,7940,Western Cool Temperate Developed Ruderal Deciduous Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7941,Western Cool Temperate Developed Ruderal Evergreen Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7942,Western Cool Temperate Developed Ruderal Mixed Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7943,Western Cool Temperate Developed Ruderal Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7944,Western Cool Temperate Developed Ruderal Herbaceous Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,7945,Western Warm Temperate Developed Ruderal Deciduous Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7946,Western Warm Temperate Developed Ruderal Evergreen Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7947,Western Warm Temperate Developed Ruderal Mixed Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7948,Western Warm Temperate Developed Ruderal Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7949,Western Warm Temperate Developed Ruderal Herbaceous Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,7950,Eastern Cool Temperate Developed Ruderal Deciduous Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7951,Eastern Cool Temperate Developed Ruderal Evergreen Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7952,Eastern Cool Temperate Developed Ruderal Mixed Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7953,Eastern Cool Temperate Developed Ruderal Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7954,Eastern Cool Temperate Developed Ruderal Herbaceous Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,7955,Eastern Warm Temperate Developed Ruderal Deciduous Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7956,Eastern Warm Temperate Developed Ruderal Evergreen Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7957,Eastern Warm Temperate Developed Ruderal Mixed Forested Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,7958,Eastern Warm Temperate Developed Ruderal Shrub Wetland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7959,Eastern Warm Temperate Developed Ruderal Herbaceous Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,7960,Western Cool Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf2,7961,Western Cool Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7962,Western Cool Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7963,Western Cool Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7964,Western Cool Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7965,Western Cool Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7966,Western Cool Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf2,7967,Western Cool Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf2,7968,Western Cool Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7969,Western Cool Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7970,Eastern Cool Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf2,7971,Eastern Cool Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7972,Eastern Cool Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7973,Eastern Cool Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7974,Eastern Cool Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7975,Eastern Cool Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7976,Eastern Cool Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf2,7977,Eastern Cool Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf2,7978,Eastern Cool Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7979,Eastern Cool Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7980,Western Warm Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf2,7981,Western Warm Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7982,Western Warm Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7983,Western Warm Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7984,Western Warm Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7985,Western Warm Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7986,Western Warm Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf2,7987,Western Warm Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf2,7988,Western Warm Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7989,Western Warm Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7990,Eastern Warm Temperate Orchard,Tree,other_vegetated,EVT_LF Tree
+lf2,7991,Eastern Warm Temperate Vineyard,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7992,Eastern Warm Temperate Bush fruit and berries,Shrub,other_vegetated,EVT_LF Shrub
+lf2,7993,Eastern Warm Temperate Row Crop - Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7994,Eastern Warm Temperate Row Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7995,Eastern Warm Temperate Close Grown Crop,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7996,Eastern Warm Temperate Fallow/Idle Cropland,Herb,other_vegetated,EVT_LF Herb
+lf2,7997,Eastern Warm Temperate Pasture and Hayland,Herb,other_vegetated,EVT_LF Herb
+lf2,7998,Eastern Warm Temperate Wheat,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,7999,Eastern Warm Temperate Aquaculture,Agriculture,nonvegetated,EVT_LF Agriculture
+lf2,9001,Colorado Plateau Mixed Bedrock Canyon and Tableland,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9002,Columbia Basin Foothill Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9003,Great Basin Foothill and Lower Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9004,Inter-Mountain Basins Active and Stabilized Dune,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9005,Inter-Mountain Basins Alkaline Closed Depression,Herb,other_vegetated,EVT_LF Herb
+lf2,9006,Inter-Mountain Basins Cliff and Canyon,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9008,Inter-Mountain Basins Playa,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9009,Inter-Mountain Basins Shale Badland,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9010,Inter-Mountain Basins Wash,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9011,North American Arid West Emergent Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9012,Northern Rocky Mountain Lower Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9014,Northwestern Great Plains Floodplain Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9015,Northwestern Great Plains Riparian Forest ,Tree,other_vegetated,EVT_LF Tree
+lf2,9016,Rocky Mountain Alpine Bedrock and Scree,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9017,Rocky Mountain Alpine-Montane Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,9018,Rocky Mountain Cliff Canyon and Massive Bedrock,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9019,Rocky Mountain Lower Montane-Foothill Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9021,Rocky Mountain Subalpine-Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9022,Rocky Mountain Subalpine-Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9023,Western Great Plains Badlands,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9024,Western Great Plains Cliff and Outcrop,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9025,Western Great Plains Closed Depression Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9026,Western Great Plains Floodplain Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9027,Western Great Plains Open Freshwater Depression Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9028,Western Great Plains Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9029,Western Great Plains Saline Depression Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9030,Columbia Plateau Silver Sagebrush Seasonally Flooded Shrub-Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9032,Columbia Plateau Ash and Tuff Badland,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9033,Inter-Mountain Basins Volcanic Rock and Cinder Land,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9034,North American Warm Desert Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9035,North American Warm Desert Lower Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9036,Acadian Coastal Salt Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9037,Acadian Estuary Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9038,Acadian Maritime Bog,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9039,Acadian-Appalachian Conifer Seepage Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9040,Acadian-North Atlantic Rocky Coast,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9041,Atlantic Coastal Plain Blackwater Stream Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9042,Atlantic Coastal Plain Brownwater Stream Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9044,Atlantic Coastal Plain Embayed Region Tidal Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9045,Atlantic Coastal Plain Embayed Region Tidal Salt and Brackish Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9047,Atlantic Coastal Plain Indian River Lagoon Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9048,Atlantic Coastal Plain Northern Bog,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9050,Atlantic Coastal Plain Small Blackwater River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9051,Atlantic Coastal Plain Small Brownwater River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9055,Boreal-Laurentian Bog,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9056,Boreal-Laurentian Conifer Acidic Swamp and Treed Poor Fen,Tree,other_vegetated,EVT_LF Tree
+lf2,9057,Boreal-Laurentian-Acadian Acidic Basin Fen,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9059,Central Appalachian River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9060,Central Appalachian Stream and Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9061,Central Atlantic Coastal Plain Sandy Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9062,Central California Coast Ranges Cliff and Canyon,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9063,Central Florida Wet Prairie and Herbaceous Seep,Herb,other_vegetated,EVT_LF Herb
+lf2,9064,Central Interior Acidic Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9065,Central Interior Calcareous Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9066,Central Interior Highlands and Appalachian Sinkhole and Depression Pond,Tree,other_vegetated,EVT_LF Tree
+lf2,9068,Central Texas Coastal Prairie Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9069,Central Texas Coastal Prairie River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9071,Columbia Bottomlands Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9073,Cumberland Acidic Cliff and Rockhouse,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9075,Cumberland Seepage Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9077,East Gulf Coastal Plain Depression Pondshore,Herb,other_vegetated,EVT_LF Herb
+lf2,9080,East Gulf Coastal Plain Freshwater Tidal Wooded Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9082,East Gulf Coastal Plain Large River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9083,East Gulf Coastal Plain Northern Seepage Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9085,East Gulf Coastal Plain Small Stream and River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9088,Laurentian-Acadian Sub-boreal Dry-Mesic Pine-Black Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9089,Laurentian-Acadian Sub-boreal Mesic Balsam Fir-Spruce Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9091,Edwards Plateau Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9092,Edwards Plateau Floodplain Terrace Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9094,Florida Big Bend Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9095,Florida Big Bend Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9097,Florida Panhandle Beach Vegetation,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9098,Florida River Floodplain Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9099,Great Lakes Acidic Rocky Shore and Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9100,Great Lakes Alkaline Rocky Shore and Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9101,Great Lakes Dune,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9102,Great Lakes Freshwater Estuary and Delta,Herb,other_vegetated,EVT_LF Herb
+lf2,9103,Gulf Coast Chenier Plain Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9104,Gulf Coast Chenier Plain Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9105,Gulf Coast Chenier Plain Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9106,High Allegheny Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,9110,Klamath-Siskiyou Cliff and Outcrop,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9111,Laurentian Acidic Rocky Outcrop Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9112,Laurentian Jack Pine-Red Pine Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9113,Laurentian-Acadian Acidic Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9114,Laurentian-Acadian Alkaline Fen,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9115,Laurentian-Acadian Calcareous Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9116,Laurentian-Acadian Calcareous Rocky Outcrop Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9117,Laurentian-Acadian Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9118,Laurentian-Acadian Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9119,Laurentian-Acadian Lakeshore Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9120,Laurentian-Acadian Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,9121,Llano Estacado Caprock Escarpment and Breaks Shrubland and Steppe,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9122,Louisiana Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9125,Mediterranean California Alpine Bedrock and Scree,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9129,Mediterranean California Foothill and Lower Montane Riparian Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9130,Mediterranean California Northern Coastal Dune,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9133,Mediterranean California Serpentine Foothill and Lower Montane Riparian Woodland and Seep,Tree,other_vegetated,EVT_LF Tree
+lf2,9134,Mediterranean California Southern Coastal Dune,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9136,Mississippi Delta Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9137,Mississippi Delta Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9138,Mississippi River Bottomland Depression,Tree,other_vegetated,EVT_LF Tree
+lf2,9139,Mississippi River High Floodplain (Bottomland) Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9140,Mississippi River Low Floodplain (Bottomland) Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9141,Mississippi River Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9142,Mississippi Sound Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9143,Mississippi Sound Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9145,North American Warm Desert Active and Stabilized Dune,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9146,North American Warm Desert Badland,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9147,North American Warm Desert Bedrock Cliff and Outcrop,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9148,North American Warm Desert Cienega,Herb,other_vegetated,EVT_LF Herb
+lf2,9150,North American Warm Desert Pavement,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9151,North American Warm Desert Playa,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9152,North American Warm Desert Riparian Mesquite Bosque Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9153,North American Warm Desert Volcanic Rockland,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9154,North American Warm Desert Wash Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9160,North Pacific Active Volcanic Rock and Cinder Land,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9165,North Pacific Hardwood-Conifer Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9166,North Pacific Herbaceous Bald and Bluff,Herb,other_vegetated,EVT_LF Herb
+lf2,9167,North Pacific Hypermaritime Herbaceous Headland,Herb,other_vegetated,EVT_LF Herb
+lf2,9170,North Pacific Lowland Mixed Hardwood-Conifer Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9171,North Pacific Maritime Coastal Sand Dune and Strand,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9173,North-Central Appalachian Acidic Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9174,North-Central Appalachian Acidic Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9175,North-Central Appalachian Circumneutral Cliff and Talus,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9176,North-Central Appalachian Seepage Fen,Herb,other_vegetated,EVT_LF Herb
+lf2,9177,North-Central Interior and Appalachian Acidic Peatland Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9178,North-Central Interior and Appalachian Rich Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9179,North-Central Interior Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9180,North-Central Interior Freshwater Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9181,North-Central Interior Quartzite Glade,Tree,other_vegetated,EVT_LF Tree
+lf2,9182,North-Central Interior Shrub Alkaline Fen,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9183,North-Central Interior Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9184,Northeastern Erosional Bluff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9185,Northern Appalachian-Acadian Conifer-Hardwood Acidic Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9186,Northern Appalachian-Acadian Rocky Heath Outcrop Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9187,Northern Atlantic Coastal Plain Basin Peat Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9188,Northern Atlantic Coastal Plain Basin Swamp and Wet Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9189,Northern Atlantic Coastal Plain Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9190,Northern Atlantic Coastal Plain Calcareous Ravine,Tree,other_vegetated,EVT_LF Tree
+lf2,9191,Northern Atlantic Coastal Plain Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9192,Northern Atlantic Coastal Plain Pond,Herb,other_vegetated,EVT_LF Herb
+lf2,9193,Northern Atlantic Coastal Plain Sandy Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9195,Northern Atlantic Coastal Plain Riparian and Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9197,Northern Atlantic Coastal Plain Tidal Salt Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9198,Northern Atlantic Coastal Plain Tidal Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9202,Northern Great Lakes Coastal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9203,Northern Great Lakes Interdunal Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9207,Ozark-Ouachita Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9208,Panhandle Florida Limestone Glade,Tree,other_vegetated,EVT_LF Tree
+lf2,9209,Piedmont Seepage Wetland,Tree,other_vegetated,EVT_LF Tree
+lf2,9210,Piedmont Upland Depression Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9211,Red River Large Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9213,Sierra Nevada Cliff and Canyon,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9216,South Florida Bayhead Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9218,South Florida Hydric Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,9220,South Florida Pond-apple/Popash Slough,Tree,other_vegetated,EVT_LF Tree
+lf2,9221,South Florida Shell Hash Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9222,South Florida Slough Gator Hole and Willow Head Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9223,South-Central Interior Large Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9224,South-Central Interior Small Stream and Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9226,Southeast Florida Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9227,Southeastern Coastal Plain Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9228,Southeastern Coastal Plain Interdunal Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9229,Southeastern Coastal Plain Natural Lakeshore,Tree,other_vegetated,EVT_LF Tree
+lf2,9230,Southeastern Great Plains Floodplain Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9231,Southeastern Great Plains Riparian Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9232,Southern and Central Appalachian Bog and Fen,Tree,other_vegetated,EVT_LF Tree
+lf2,9233,Southern and Central Appalachian Mafic Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,9234,Southern Appalachian Granitic Dome,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9237,Southern Appalachian Seepage Wetland,Herb,other_vegetated,EVT_LF Herb
+lf2,9239,Southern Atlantic Coastal Plain Depression Pondshore,Herb,other_vegetated,EVT_LF Herb
+lf2,9240,Southern Atlantic Coastal Plain Florida Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9241,Southern Atlantic Coastal Plain Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9242,Southern Atlantic Coastal Plain Large River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9243,Southern Atlantic Coastal Plain Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9244,Southern Atlantic Coastal Plain Sea Island Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9245,Southern Atlantic Coastal Plain Tidal Wooded Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9246,Southern California Coast Ranges Cliff and Canyon,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9247,Southern Coastal Plain Blackwater River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9248,Southern Coastal Plain Hydric Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,9249,Southern Coastal Plain Nonriverine Basin Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9250,Southern Coastal Plain Oak Dome and Hammock,Tree,other_vegetated,EVT_LF Tree
+lf2,9251,Southern Coastal Plain Sinkhole,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9256,Southern Piedmont Glade and Barrens,Tree,other_vegetated,EVT_LF Tree
+lf2,9257,Southern Piedmont Granite Flatrock and Outcrop,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9258,Southern Piedmont Large Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9259,Southern Piedmont Small Floodplain and Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9260,Southern Ridge and Valley Calcareous Glade and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9261,Southern Ridge and Valley Seepage Fen,Herb,other_vegetated,EVT_LF Herb
+lf2,9262,Southwest Florida Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9265,Southwestern Great Plains Canyon,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9266,Tamaulipan Closed Depression Wetland Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9268,Tamaulipan Ramadero,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9270,Tamaulipan Saline Thornscrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9272,Temperate Pacific Subalpine-Montane Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,9273,Texas Coast Beach,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9274,Texas Coast Fresh and Oligohaline Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9275,Texas Coast Salt and Brackish Tidal Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9282,West Gulf Coastal Plain Large River Floodplain Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9283,West Gulf Coastal Plain Near-Coast Large River Swamp,Tree,other_vegetated,EVT_LF Tree
+lf2,9284,West Gulf Coastal Plain Small Stream and River Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9288,Northeastern Interior Calcareous Oak Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9289,Madrean Mesic Canyon Forest and Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9290,Southeastern Great Plains Cliff,Sparse,other_vegetated,EVT_LF Sparse
+lf2,9295,Laurentian-Acadian Sub-boreal Dry-Mesic Pine-Black Spruce-Hardwood Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9301,California Ruderal Grassland and Meadow,Herb,annual_herb,seed list
+lf2,9302,Californian Ruderal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9303,Caribbean & Mesoamerican Lowland Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9304,Caribbean Forest Plantation,Tree,other_vegetated,EVT_LF Tree
+lf2,9305,Caribbean Ruderal Dry Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9307,Great Basin & Intermountain Introduced Annual and Biennial Forbland,Herb,annual_herb,seed list
+lf2,9308,Great Basin & Intermountain Introduced Annual Grassland,Herb,annual_herb,seed list
+lf2,9309,Great Basin & Intermountain Introduced Perennial Grassland and Forbland,Herb,other_vegetated,EVT_LF Herb
+lf2,9310,North American Warm Desert Ruderal & Planted Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9311,North Pacific Maritime Coastal Sand Dune Ruderal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9312,Northeastern North American Temperate Forest Plantation,Tree,other_vegetated,EVT_LF Tree
+lf2,9314,Northern & Central Native Ruderal Flooded & Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9315,Northern & Central Native Ruderal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9316,Northern & Central Plains Ruderal & Planted Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9317,Northern & Central Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9318,Northern & Central Ruderal Wet Meadow & Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9319,Southeastern Exotic Ruderal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9320,Southeastern Native Ruderal Flooded & Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9321,Southeastern Native Ruderal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9322,Southeastern North American Temperate Forest Plantation,Tree,other_vegetated,EVT_LF Tree
+lf2,9323,Southeastern Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9324,Southeastern Ruderal Wet Meadow & Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9325,Great Plains Comanchian Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9326,Southern Vancouverian Lowland Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9327,Interior West Ruderal Riparian Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9328,Interior Western North American Temperate Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9329,Western North American Ruderal Wet Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9332,Southeastern Exotic Ruderal Flooded & Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9336,Great Basin & Intermountain Ruderal Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9337,California Ruderal Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9340,Caribbean Lowland Ruderal Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf2,9341,Caribbean Montane Ruderal Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9343,Hawaiian Montane Ruderal Forest & Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9344,Hawaiian Ruderal Coastal Salt Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9345,Hawaiian Ruderal Flooded & Swamp Forest,Tree,other_vegetated,EVT_LF Tree
+lf2,9346,Hawaiian Ruderal Freshwater Wet Meadow & Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9347,Hawaiian Ruderal Mangrove,Tree,other_vegetated,EVT_LF Tree
+lf2,9348,Polynesian Ruderal Dry Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9349,Polynesian Ruderal Lowland Rainforest,Tree,other_vegetated,EVT_LF Tree
+lf2,9350,Polynesian Ruderal Lowland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9351,Polynesian Ruderal Scrub Coastal Strand,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9352,Polynesian Ruderal Subalpine-Montane Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9353,Tropical Pacific Forest Plantation,Tree,other_vegetated,EVT_LF Tree
+lf2,9354,Caribbean Ruderal Freshwater Wet Meadow & Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9355,Tropical Agroforestry Plantation,Tree,other_vegetated,EVT_LF Tree
+lf2,9502,Columbia Basin Foothill Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9503,Great Basin Foothill and Lower Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9504,Columbia Basin Foothill Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9505,Great Basin Foothill and Lower Montane Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9512,Northern Rocky Mountain Lower Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9513,Northwestern Great Plains Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9514,Northwestern Great Plains Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9515,Northwestern Great Plains Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9516,Northwestern Great Plains Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9519,Rocky Mountain Lower Montane-Foothill Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9526,Western Great Plains Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9527,Western Great Plains Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9528,Western Great Plains Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9529,Western Great Plains Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9533,North American Warm Desert Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9534,North American Warm Desert Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9535,North American Warm Desert Lower Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9541,Atlantic Coastal Plain Blackwater Stream Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9542,Atlantic Coastal Plain Blackwater Stream Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9559,Central Appalachian River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9560,Central Appalachian Stream and Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9561,Central Appalachian River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9562,Central Appalachian Stream and Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9568,Central Texas Coastal Prairie Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9569,Central Texas Coastal Prairie River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9570,Central Texas Coastal Prairie Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9571,Central Texas Coastal Prairie River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9582,East Gulf Coastal Plain Large River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9583,East Gulf Coastal Plain Large River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9585,East Gulf Coastal Plain Small Stream and River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9586,East Gulf Coastal Plain Small Stream and River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9592,Edwards Plateau Floodplain Terrace Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9593,Edwards Plateau Floodplain Terrace Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9601,Great Lakes Dune Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9604,Gulf Coast Chenier Plain Fresh and Oligohaline Tidal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9605,Gulf Coast Chenier Plain Salt and Brackish Tidal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9611,Laurentian Acidic Rocky Outcrop Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9616,Laurentian-Acadian Calcareous Rocky Outcrop Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9617,Laurentian-Acadian Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9620,Laurentian-Acadian Shrub Swamp,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9629,Mediterranean California Foothill and Lower Montane Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9633,Mediterranean California Serpentine Foothill and Lower Montane Riparian Shrubland and Seep,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9639,Mississippi River High Floodplain (Bottomland) Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9640,Mississippi River Low Floodplain (Bottomland) Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9641,Mississippi River High Floodplain (Bottomland) Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9642,Mississippi River Low Floodplain (Bottomland) Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9652,North American Warm Desert Riparian Mesquite Bosque Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9654,North American Warm Desert Wash Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9667,North Pacific Hypermaritime Shrub Headland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9677,North-Central Interior and Appalachian Acidic Peatland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9679,North-Central Interior Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9682,North-Central Interior Graminoid Alkaline Fen,Herb,other_vegetated,EVT_LF Herb
+lf2,9683,North-Central Interior Wet Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,9686,Northern Appalachian-Acadian Rocky Heath Outcrop Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9695,Northern Atlantic Coastal Plain Riparian and Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9696,Northern Atlantic Coastal Plain Riparian and Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9707,Ozark-Ouachita Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9708,Ozark-Ouachita Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9722,South Florida Slough Gator Hole and Willow Head Woodland,Tree,other_vegetated,EVT_LF Tree
+lf2,9723,South-Central Interior Large Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9724,South-Central Interior Small Stream and Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9725,South-Central Interior Large Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9726,South-Central Interior Small Stream and Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9730,Southeastern Great Plains Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9731,Southeastern Great Plains Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9732,Southeastern Great Plains Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9733,Southeastern Great Plains Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9742,Southern Atlantic Coastal Plain Large River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9743,Southern Atlantic Coastal Plain Large River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9758,Southern Piedmont Large Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9759,Southern Piedmont Small Floodplain and Riparian Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9760,Southern Piedmont Large Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9761,Southern Piedmont Small Floodplain and Riparian Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9766,Tamaulipan Closed Depression Wetland Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9774,Texas Coast Fresh and Oligohaline Tidal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9775,Texas Coast Salt and Brackish Tidal Marsh Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9782,West Gulf Coastal Plain Large River Floodplain Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9783,West Gulf Coastal Plain Large River Floodplain Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9784,West Gulf Coastal Plain Small Stream and River Shrubland,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9785,West Gulf Coastal Plain Small Stream and River Herbaceous,Herb,other_vegetated,EVT_LF Herb
+lf2,9803,Caribbean & Mesoamerican Lowland Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9810,North American Warm Desert Ruderal & Planted Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9811,North Pacific Maritime Coastal Sand Dune Ruderal Herb Vegetation,Herb,other_vegetated,EVT_LF Herb
+lf2,9816,Northern & Central Plains Ruderal & Planted Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9817,Northern & Central Ruderal Meadow,Herb,other_vegetated,EVT_LF Herb
+lf2,9823,Southeastern Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9825,Great Plains Comanchian Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9826,Southern Vancouverian Lowland Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9827,Interior West Ruderal Riparian Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9828,Interior Western North American Temperate Ruderal Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9829,Western North American Ruderal Wet Meadow & Marsh,Herb,other_vegetated,EVT_LF Herb
+lf2,9848,Polynesian Ruderal Dry Scrub,Shrub,other_vegetated,EVT_LF Shrub
+lf2,9850,Polynesian Ruderal Lowland Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9851,Polynesian Ruderal Herb Coastal Strand,Herb,other_vegetated,EVT_LF Herb
+lf2,9852,Polynesian Ruderal Subalpine-Montane Grassland,Herb,other_vegetated,EVT_LF Herb
+lf2,9993,West Gulf Coastal Plain Flatwoods Pond,Herb,other_vegetated,EVT_LF Herb
+lf2,9994,West Gulf Coastal Plain Herbaceous Seep and Bog,Herb,other_vegetated,EVT_LF Herb
