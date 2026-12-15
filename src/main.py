@@ -104,7 +104,7 @@ def process_single_fire(fid, era5_vars=[], do_pyr=True, lf_vars=[], do_feds=True
         else:
             if verbose: print(f'Retrieving high-res climate data from local storage for fire {fid}')
             driver_local_high_res_climate(
-                fid, ['fm1', 'fm10', 'fm100', 'fm1_simard', 'fm10_simard', 'fm100_simard', 'herb', 'woody', 'herb_gsi1', 'woody_gsi1', 'wind'], df_t_with_buffer, bounds_projected, 
+                fid, ['fm1', 'fm10', 'fm100', 'herb', 'woody', 'wind'], df_t_with_buffer, bounds_projected, 
                 plot_types=gen_util.var_types if gen_util.subdir_pyr in plot else []
             )
     else:

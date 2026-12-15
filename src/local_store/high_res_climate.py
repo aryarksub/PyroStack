@@ -17,20 +17,13 @@ SCHEMA = {
     'fm100' : 'm100',
     'herb' : 'lh',
     'woody' : 'lw',
-    'fm1_simard' : 'm1_simard',
-    'fm10_simard' : 'm10_simard',
-    'fm100_simard' : 'm100_simard',
-    'herb_gsi1' : 'lh_gsi1',
-    'woody_gsi1' : 'lw_gsi1'
 }
 
 STORE = "path/to/high_res_climate/store" # path to local high_res_climate store built by local_processing/high_res_climate
 
 ROOTS = {"t2m": "met", "d2m": "met", "wspd": "met", "wdir": "met", "ghi": "met",
          "precip": "precip", "fm1": "fm", "fm10": "fm", "fm100": "fm",
-         "herb": "live", "woody": "live", "gsi": "live",
-         "fm1_simard": "fm_simard_lag", "fm10_simard": "fm_simard_lag", "fm100_simard": "fm_simard_lag",
-         "herb_gsi1": "live_gsi1", "woody_gsi1": "live_gsi1"}
+         "herb": "live_gsi1", "woody": "live_gsi1"}
 
 GRIDS = {
     "conus": ("+proj=lcc +lon_0=265 +lat_0=25 +lat_1=25 +lat_2=25 +R=6371229",
