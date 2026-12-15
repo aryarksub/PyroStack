@@ -13,40 +13,21 @@ if src_path not in sys.path:
 
 from local_store.landfire import get_datetime_cutoffs_for_LF_version, get_fires_for_LF_versions
 from util.processing_util import pad_bounds_to_resolution_multiple
-from util.feds_util import dir_feds25
+import util.feds_util as feds_util
 
 def get_bounds_for_fires(args, df_fires):
-    # generate a list of geopackage paths
-    years = df_fires['Year'].unique()
-
-    gpkgs = []
-    for y in years:
-        year_path = os.path.join(dir_feds25, str(y))
-        gpkgs.extend(os.listdir(year_path))
-
     # retrieve the reprojected, padded bounds for each fire
     bounds = []
     for i, row in df_fires.iterrows():
-        year = row['Year']
         fid = row['Event_ID']
 
-        #Retrieve gpkg path
-        matches = [m for m in gpkgs if fid in m]
-    
-        if len(matches) == 0:
-            raise RuntimeError(f"No FID match for {fid} in {dir_feds25}")
-        elif len(matches) > 1:
-            raise RuntimeError(f"Multiple FID matches for {fid} in {dir_fed25}")
-        
-        gpkg_path = os.path.join(dir_feds25, str(year), matches[0])
-
         #Reproject fire to projected coordinates and get total bounds
-        gdf_fperim_rd = gpd.read_file(gpkg_path, layer='perimeter')
+        gdf_fperim_rd = feds_util.read_gdf_fire(fid, layer='perimeter')
 
         crs_projected = 'EPSG:3338' if fid.startswith('AK') else 'EPSG:5070'
         gdf_fperim_projected = gdf_fperim_rd.to_crs(crs_projected) 
         bounds_projected = gdf_fperim_projected.total_bounds
-
+        
         padded_bounds_projected = pad_bounds_to_resolution_multiple(bounds_projected)
 
         bounds.append(padded_bounds_projected)
