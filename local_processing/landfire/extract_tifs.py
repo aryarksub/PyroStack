@@ -151,10 +151,11 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                
                 # Mask out nodata (-9999) and renormalize weights over valid cells
                 nodata = -9999
-                w_tl_m = w_tl * (slice_tl != nodata)
-                w_tr_m = w_tr * (slice_tr != nodata)
-                w_bl_m = w_bl * (slice_bl != nodata)
-                w_br_m = w_br * (slice_br != nodata)
+                not_usa = -1111
+                w_tl_m = w_tl * ((slice_tl != nodata) & (slice_tl != not_usa))
+                w_tr_m = w_tr * ((slice_tr != nodata) & (slice_tr != not_usa))
+                w_bl_m = w_bl * ((slice_bl != nodata) & (slice_bl != not_usa))
+                w_br_m = w_br * ((slice_br != nodata) & (slice_br != not_usa))
 
                 total_w = w_tl_m + w_tr_m + w_bl_m + w_br_m
                 weighted_sum = (
@@ -182,7 +183,10 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                     continue
                 
                 # Slice the array directly from memory
-                sliced_data = data[:, r0 : r0 + h, c0 : c0 + w]
+                nodata = -9999
+                not_usa = -1111
+                sliced_data = data[:, r0 : r0 + h, c0 : c0 + w].copy()
+                sliced_data[sliced_data == not_usa] = nodata
 
             # Update metadata
             new_transform = rasterio.windows.transform(window, transform)
@@ -191,6 +195,7 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                 "height": sliced_data.shape[1],
                 "width": sliced_data.shape[2],
                 "transform": new_transform,
+                "nodata": -9999,
                 "compress": "lzw"
             })
             
