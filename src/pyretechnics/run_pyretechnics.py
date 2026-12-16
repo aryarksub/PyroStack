@@ -221,13 +221,15 @@ def feds_ignition_field(args):
     perim_init = perimeters[perimeters["duration"] == args.start_day]
     perim_final = perimeters[perimeters["duration"] == args.start_day + args.duration]
     fline_init = flines[flines["t"] == perim_init["t"].iloc[0]]
+
+    crs_projected = "EPSG:3338" if 'AK' in args.fid else "EPSG:5070"
     
     perimeter_reprojected = gpd.GeoDataFrame(geometry=perim_init["geometry"],
-                                             crs="EPSG:4326").to_crs("EPSG:5070")
+                                             crs="EPSG:4326").to_crs(crs_projected)
     perimeter_final_reprojected = gpd.GeoDataFrame(geometry=perim_final["geometry"],
-                                                   crs="EPSG:4326").to_crs("EPSG:5070")
+                                                   crs="EPSG:4326").to_crs(crs_projected)
     fline_reprojected = gpd.GeoDataFrame(geometry=fline_init["geometry"],
-                                         crs="EPSG:4326").to_crs("EPSG:5070")
+                                         crs="EPSG:4326").to_crs(crs_projected)
 
     ignition_hour = fline_init["t"].iloc[0].hour
     fuel_tif = os.path.join(args.pyrostack_path, 'output', 'cubes', args.fid, 'fuel_structure', 'cc.tif')
@@ -436,12 +438,14 @@ def make_simple_plot(args, pre_burn, ignition, toa_matrix, gpkg_path):
     perimeters = gpd.read_file(gpkg_path, layer="perimeter")
     perimeters["duration"] = perimeters["duration"].apply(pd.to_numeric, errors='coerce')
     flines = gpd.read_file(gpkg_path, layer="fireline")
+
+    crs_projected = "EPSG:3338" if 'AK' in args.fid else "EPSG:5070"
     
     perims = perimeters[(perimeters["duration"] == args.start_day) | (perimeters["duration"] == args.start_day + args.duration)]
     fline_init = flines[flines["t"] == perims["t"].iloc[0]]
-    perimeters_reprojected = perims.to_crs("EPSG:5070")
+    perimeters_reprojected = perims.to_crs(crs_projected)
     fline_reprojected = gpd.GeoDataFrame(geometry=fline_init["geometry"],
-                                         crs="EPSG:4326").to_crs("EPSG:5070")
+                                         crs="EPSG:4326").to_crs(crs_projected)
 
     # crop to the region where the burn occurs
     rows, cols = np.where((toa_matrix > 0) | (pre_burn))
@@ -471,7 +475,7 @@ def make_simple_plot(args, pre_burn, ignition, toa_matrix, gpkg_path):
     fig, ax = plt.subplots(figsize=(fig_width, fig_height), subplot_kw={'projection': map_proj})
 
     # plot hillshade layer
-    data_crs = ccrs.epsg(5070)
+    data_crs = ccrs.epsg(3338 if 'AK' in args.fid else 5070)
     ax.imshow(hillshade, cmap='gray', extent=extent, 
               origin='upper', transform=data_crs, interpolation='none', alpha=1.0)
 

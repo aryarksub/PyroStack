@@ -1,0 +1,5 @@
+# Disk cap per config (the key is the config file name). A download refuses to start, or
+# stops cleanly, if `measure_dir` would exceed `max_bytes`.
+hpc:
+  measure_dir: $TMPDIR
+  max_bytes: 180000000000

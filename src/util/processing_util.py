@@ -158,8 +158,10 @@ def change_tif_crs(in_tif_file, out_tif_file, new_crs):
             'crs': new_crs,
             'transform': transform,
             'width': width,
-            'height': height
+            'height': height,
+            'nodata': src.nodata if src.nodata is not None else GLOBAL_NULL_VALUE
         })
+        nodata = kwargs['nodata']
 
         with rasterio.open(out_tif_file, 'w', **kwargs) as dst:
             for i in range(1, src.count + 1):  # assuming each time-band is a separate band
@@ -170,6 +172,8 @@ def change_tif_crs(in_tif_file, out_tif_file, new_crs):
                     src_crs=src.crs,
                     dst_transform=transform,
                     dst_crs=new_crs,
+                    dst_nodata=nodata,
+                    init_dest_nodata=True,
                     resampling=Resampling.nearest,  # or bilinear/cubic etc.
                     num_threads=USE_THREADS
                 )
@@ -224,6 +228,7 @@ def resample_tif(in_tif, out_tif, target_res=None, catype=False):
             blockysize=512,
             interleave="band",
             compress="lzw",
+            nodata=src.nodata if src.nodata is not None else GLOBAL_NULL_VALUE,
         )
 
         with rasterio.open(out_tif, "w", **profile) as dst:
@@ -238,6 +243,8 @@ def resample_tif(in_tif, out_tif, target_res=None, catype=False):
                     src_transform=src.transform,
                     src_crs=src.crs,
                     dst_transform=transform,
+                    dst_nodata=profile['nodata'],
+                    init_dest_nodata=True,
                     dst_crs=src.crs,
                     resampling=resampling
                 )
@@ -261,7 +268,7 @@ def crop_tif_based_on_area(in_tif, out_tif, bounds):
 
         # Read the data within the window
         data = src.read(window=window)
-
+        
         # Compute the new transform for the cropped window
         new_transform = src.window_transform(window)
 
@@ -392,3 +399,18 @@ def convert_null_values_to_nan(in_tif, out_tif=None, null_values=[GLOBAL_NULL_VA
         dst.write(data.astype("float32"))
 
     return out_tif
+
+def get_crs_projected(event_id):
+    """
+    Get the projected coordinate system for the given fire event:
+        CONUS fires --> EPSG:5070
+        AK fires --> EPSG:3338
+
+    Args:
+        event_id (str): Fire event ID.
+
+    Returns:
+        crs: EPSG string for the projected coordinate system.
+    """
+
+    return 'EPSG:3338' if event_id.startswith('AK') else 'EPSG:5070'

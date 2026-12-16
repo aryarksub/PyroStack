@@ -10,9 +10,9 @@
 #SBATCH --tmp=40G
 
 LF_PATH="path/to/LANDFIRE/data"
-OUTPUT_DIR="../../../temp/full_extent_tifs/"
-PYROSTACK="../../../"
-CSV_PATH="../../../temp/full_extent_tifs/"
+OUTPUT_DIR="path/to/output/tifs"
+PYROSTACK="../../"
+CSV_PATH="../../temp/LF_2022_CONUS.csv"
 REGION="CONUS"
 VERSION="2022"
 VARS=(

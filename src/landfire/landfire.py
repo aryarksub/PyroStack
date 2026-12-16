@@ -8,6 +8,7 @@ from datetime import datetime
 
 import util.general_util as gen_util
 import util.processing_util as proc_util
+import local_store.landfire as local
 
 LF_BASE_URL = "https://lfps.usgs.gov"
 LF_JOB_URL = f"{LF_BASE_URL}/api/job/submit"
@@ -190,8 +191,7 @@ def get_lf_layers_given_vars_and_start_time(var_names, start_time, state):
         layers.append(layer_name)
     return layers
 
-
-def driver_landfire(fid, var_names, bounds, fire_start, plot_types=[]):
+def driver_landfire(fid, var_names, bounds, fire_start, plot_types=[], download=True):
     """
     Driver function for downloading, cropping, resampling, and plotting LANDFIRE data.
 
@@ -203,22 +203,27 @@ def driver_landfire(fid, var_names, bounds, fire_start, plot_types=[]):
         fire_start (pandas.TimeStamp): Time of fire start (including buffer).
         plot_types (list, optional): List of types of data plots should be created for. Available types of data are listed
          in gen_util.var_types. Defaults to [].
+        download (bool, optional): True to download from API; False to retrieve from local storage. Defaults to True.
 
     Raises:
         RuntimeError: Occurs when LANDFIRE download failed.
     """
-    # bounds should be in W,S,E,N format
-    layers = get_lf_layers_given_vars_and_start_time(var_names, fire_start, fid[:2])
-    lf_zip_path = gen_util.get_lf_zip_filename(fid)
-
-    download_success = download_landfire_data(
-        bounds=bounds, out_file=lf_zip_path,
-        layers=layers, out_proj="102003", resample_res=30, redo=False
-    )
-    if not download_success:
-        raise RuntimeError('LANDFIRE data download failed')
     
-    split_tifs_in_zip(lf_zip_path, fid)
+    if download:
+        # bounds should be in W,S,E,N format
+        layers = get_lf_layers_given_vars_and_start_time(var_names, fire_start, fid[:2])
+        lf_zip_path = gen_util.get_lf_zip_filename(fid)
+
+        download_success = download_landfire_data(
+            bounds=bounds, out_file=lf_zip_path,
+            layers=layers, out_proj="102003", resample_res=30, redo=False
+        )
+        if not download_success:
+            raise RuntimeError('LANDFIRE data download failed')
+        
+        split_tifs_in_zip(lf_zip_path, fid)
+    else:
+        local.read_local_landfire(fid, layers=var_names)
 
     # Get all LANDFIRE data variables
     data_vars = gen_util.get_tif_vars_in_dir(
@@ -242,11 +247,12 @@ def driver_landfire(fid, var_names, bounds, fire_start, plot_types=[]):
             for vtype in gen_util.var_types
         ]
 
-        # Change CRS of original data to EPSG:5070
-        proc_util.change_tif_crs(lf_var_fnames[0], lf_var_fnames[1], 'EPSG:5070')
+        # Change CRS of original data to projected coordinates:
+        crs_projected = proc_util.get_crs_projected(fid)
+        proc_util.change_tif_crs(lf_var_fnames[0], lf_var_fnames[1], crs_projected)
         # Resample CRS-converted data to resolution defined in resample_tif (closest multiple of 30)
         proc_util.resample_tif(lf_var_fnames[1], lf_var_fnames[2], target_res=None, catype=True)
-
+        
         # Plot the specified types of data (original/converted/resampled)
         for plot_type in set(plot_types):
             if plot_type in gen_util.var_types:
