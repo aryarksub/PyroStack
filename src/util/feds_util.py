@@ -269,7 +269,7 @@ def rasterize_gdf_and_save_as_tif(
         if t in gdf_times:
             geoms = list(gdf.geometry[(gdf['t_shift'] == t) & gdf.geometry.notna()])
             fareas = list(farea.geometry[(farea['t_shift'] == t) & farea.geometry.notna()])
-            raster = rasterize_FEDS_variable(var, geoms, fareas, state, transform, (height, width))  # NaN band if no data
+            raster = rasterize_FEDS_variable(var, geoms, fareas, state, transform, (height, width), perim_shrink_m=0)  # NaN band if no data
             prev_non_null_df_time = t
         elif not use_prev:
             continue
