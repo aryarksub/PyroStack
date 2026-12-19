@@ -9,6 +9,98 @@ import time
 import tempfile
 import shutil
 import math
+import numpy as np
+
+ALBERS_PARAMS = {
+    5070: {  # NAD83 / Conus Albers
+        "lat_1": 29.5,
+        "lat_2": 45.5,
+        "lat_0": 23.0,
+        "lon_0": -96.0,
+        "x_0": 0.0,
+        "y_0": 0.0,
+    },
+    3338: {  # NAD83 / Alaska Albers
+        "lat_1": 55.0,
+        "lat_2": 65.0,
+        "lat_0": 50.0,
+        "lon_0": -154.0,
+        "x_0": 0.0,
+        "y_0": 0.0,
+    },
+}
+
+GRS80_A = 6378137.0
+GRS80_INV_F = 298.257222101
+
+def get_albers_apex(crs_or_epsg):
+    if isinstance(crs_or_epsg, int):
+        epsg = crs_or_epsg
+    else:
+        epsg = crs_or_epsg.to_epsg() if crs_or_epsg is not None else None
+
+    if epsg not in ALBERS_PARAMS:
+        raise ValueError(
+            f"Expected EPSG:5070 or EPSG:3338, got {epsg!r} ({crs_or_epsg}). "
+        )
+
+    params = ALBERS_PARAMS[epsg]
+    f = 1.0 / GRS80_INV_F
+    e2 = 2.0 * f - f * f
+    e = np.sqrt(e2)
+
+    def m(phi):
+        s = np.sin(phi)
+        return np.cos(phi) / np.sqrt(1.0 - e2 * s * s)
+
+    def q(phi):
+        s = np.sin(phi)
+        return (1.0 - e2) * (s / (1.0 - e2 * s * s) + np.arctanh(e * s) / e)
+
+    phi_1 = np.radians(params["lat_1"])
+    phi_2 = np.radians(params["lat_2"])
+    phi_0 = np.radians(params["lat_0"])
+
+    m1, m2 = m(phi_1), m(phi_2)
+    q1, q2, q0 = q(phi_1), q(phi_2), q(phi_0)
+
+    n = (m1 * m1 - m2 * m2) / (q2 - q1)
+    c = m1 * m1 + n * q1
+    rho_0 = (GRS80_A / n) * np.sqrt(c - n * q0)
+    return float(rho_0), params["x_0"], params["y_0"]
+
+def aspect_true_to_grid_array(arr, transform, apex, nodata, flat_value):
+    rho_0, x_0, y_0 = apex
+    in_dtype = arr.dtype
+
+    out = arr.copy()
+
+    valid = np.isfinite(arr) & (arr != nodata) & (arr != flat_value)
+
+    if not np.any(valid):
+        return out
+
+    height, width = arr.shape[-2], arr.shape[-1]
+    cols = np.arange(width, dtype=np.float64) + 0.5
+    rows = np.arange(height, dtype=np.float64) + 0.5
+
+    if transform.b == 0.0 and transform.d == 0.0:
+        x = (transform.c + transform.a * cols)[None, :]
+        y = (transform.f + transform.e * rows)[:, None]
+    else:
+        c_grid, r_grid = np.meshgrid(cols, rows)
+        x = transform.c + transform.a * c_grid + transform.b * r_grid
+        y = transform.f + transform.d * c_grid + transform.e * r_grid
+
+    convergence_deg = np.degrees(np.arctan2(x - x_0, rho_0 - (y - y_0)))
+    conv = np.broadcast_to(convergence_deg[None, :, :], arr.shape)
+
+    corrected = (arr[valid].astype(np.float64) - conv[valid]) % 360.0
+
+    corrected = (np.rint(corrected) % 360.0).astype(in_dtype)
+
+    out[valid] = corrected
+    return out
 
 def get_zip_path_from_LF_version_and_variable(landfire_dir, LF_year, variable, region):
     SCHEMA = {
@@ -106,6 +198,8 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
         tif_save_path = os.path.join(tmp_dir, variable)
         os.mkdir(tif_save_path)
 
+        aspect_apex = get_albers_apex(profile["crs"]) if variable == "ASP" else None
+
         # Iterate through the fires and slice the array
         if bilinear:
             print("Generating tifs with bilinear resampling...")
@@ -198,6 +292,16 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                 "nodata": -9999,
                 "compress": "lzw"
             })
+
+            # Correct aspect direction to grid-relative
+            if variable == "ASP":
+                sliced_data = aspect_true_to_grid_array(
+                    sliced_data,
+                    transform=new_transform,
+                    apex=aspect_apex,
+                    nodata=-9999,
+                    flat_value=-1,
+                )
             
             # Save to temporary directory
             out_path = os.path.join(tif_save_path, f"{fire_id}.tif")
