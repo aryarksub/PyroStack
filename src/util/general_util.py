@@ -44,6 +44,31 @@ var_types = [subdir_type_original, subdir_type_converted, subdir_type_resample]
 
 data_batches = [subdir_vis, subdir_lrc, subdir_hrc, subdir_fuel_structure, subdir_vfmt, subdir_firespread]#, subdir_frp]
 
+var_to_catype = {
+    "d2m" : False,
+    "sp" : False,
+    "t2m" : False,
+    "tp" : False,
+    "lh" : False,
+    "lw" : False,
+    "m1" : False,
+    "m10" : False,
+    "m100" : False,
+    "wd" : True,
+    "ws" : False,
+    "cbd" : False,
+    "cbh" : False,
+    "cc" : False,
+    "ch": False,
+    "evt" : True,
+    "fbfm13" : True,
+    "fbfm40" : True,
+    "roads" : True,
+    "asp" : True,
+    "elev" : False,
+    "slpd" : False,
+}
+
 def create_dirs_for_fire(fid):
     """
     Create the required directories for the given fire.
