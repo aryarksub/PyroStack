@@ -103,42 +103,12 @@ def _mean_elevation_series(fline_tif: Path, dem_tif: Path,
     return pd.Series(vals, index=fire_times)
 
 
-def _extract_firelist_window(row: pd.Series):
-    """
-    Find start/end columns across multiple possible firelist schemas.
-    """
-    candidates = [
-        ("tst", "ted"),
-        ("start_local", "end_local"), ("Start_local", "End_local"),
-        ("start", "end"), ("Start", "End"),
-        ("t_start", "t_end"), ("t0", "t1"),
-        ("start_time", "end_time"), ("Start Time", "End Time"),
-    ]
-    for a, b in candidates:
-        if a in row and b in row and pd.notna(row[a]) and pd.notna(row[b]):
-            s_raw, e_raw = str(row[a]), str(row[b])
-            s = pd.to_datetime(s_raw, errors="coerce")
-            e = pd.to_datetime(e_raw, errors="coerce")
-            # If date only, pin start to 01:30 local to line up with FEDS t0+30m
-            if not _has_time_token(s_raw):
-                s = s + pd.Timedelta(hours=1, minutes=30)
-            # If end has time token "12:00" without AM/PM, interpret as midnight
-            if _has_time_token(e_raw):
-                low = e_raw.strip().lower()
-                if ("12:00" in low) and ("am" not in low) and ("pm" not in low):
-                    e = e.replace(hour=0, minute=0, second=0)
-            else:
-                e = e.replace(hour=0, minute=0, second=0)
-            return s, e, (a, b), s_raw, e_raw
-    return None, None, (None, None), None, None
-
-
 def _frp_series(cubes_dir: Path,
                 fire_times_feds: pd.Series) -> tuple[pd.Series, pd.Series, pd.Series, pd.Series]:
     """
     FRP time series (density, total, restricted to fireline).
     """
-    frp_tif = cubes_dir / "frp" / "frp.tif"
+    frp_tif = cubes_dir / "fire_spread" / "frp.tif"
     if not frp_tif.exists():
         return None, None, None, None
 
@@ -429,7 +399,7 @@ def build_table(fid: str) -> Path:
         df["wd_mean"] = wd_s.reindex(df.index)      # deg (FROM)
 
     # Circular-mean aspects per source
-    asp_fp     = cubes_dir / "veg_fm_topo" / "asp2020.tif"
+    asp_fp     = cubes_dir / "veg_fm_topo" / "asp.tif"
 
     asp_deg = _aspect_circ_mean_from(asp_fp)
     if asp_deg is not None:
@@ -437,7 +407,7 @@ def build_table(fid: str) -> Path:
 
     # Generic ingestion for everything else
     # Skip those handled specially above to avoid duplicates/overwrite.
-    skip_vars = {"fline", "farea", "nfp", "frp", "ws", "wd", "asp2020"}
+    skip_vars = {"fline", "farea", "nfp", "frp", "frpconf", "ws", "wd", "asp"}
     for var, folder in discovered.items():
         if var in skip_vars:
             continue
@@ -455,7 +425,7 @@ def build_table(fid: str) -> Path:
 
     # Elevation along fireline over time
     fline_tif = cubes_dir / "fire_spread" / "fline.tif"
-    dem_tif = cubes_dir / "veg_fm_topo" / "elev2020.tif"
+    dem_tif = cubes_dir / "veg_fm_topo" / "elev.tif"
     if fline_tif.exists() and dem_tif.exists():
         df["fline_mean_elev_m"] = _mean_elevation_series(
             fline_tif, dem_tif, fire_times_feds
@@ -518,7 +488,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 1:
         build_table(fid_to_use)
     elif len(sys.argv) != 2:
-        print("Usage: python src/make_table.py <FIRE_EVENT_ID>")
+        print("Usage: python src/util/vis_util/make_table.py <FIRE_EVENT_ID>")
         raise SystemExit(2)
     else:
         build_table(sys.argv[1])

@@ -80,7 +80,7 @@ def get_fires_for_LF_versions(LF_versions, region='CONUS', subset=None):
     if subset is None:
         return df_all_versions[['Year', 'Event_ID', 'LF_version']]
     else:
-        df_subset = df_all_versions[np.isin(df_all_versions['Event_ID'], subset)]
+        df_subset = df_all_versions[df_all_versions['Event_ID'].str.contains(subset, regex=False)]
         if len(df_subset.index) == 0:
             raise ValueError("Provided FID subset does not match any fires from the specified LF version")
         return df_subset[['Year', 'Event_ID', 'LF_version']]

@@ -1,6 +1,6 @@
 [project]
 name = "pyrostack"
-version = "0.1.0"
+version = "1.1.0"
 description = "Code used to generate the PyroStack wildfire trajectory dataset"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
@@ -43,5 +43,5 @@ py-modules = ["main"]
 [tool.setuptools.packages.find]
 where = ["src"]
 namespaces = true
-include = ["era5*", "landfire*", "ml*", "pyregence*", "util*"]
+include = ["era5*", "landfire*", "local_store*", "ml*", "pyregence*", "trim_filter*", "util*"]
 exclude = ["pyretechnics*"]

@@ -378,7 +378,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 1:
         make_plots(fid_to_use)
     elif len(sys.argv) != 2:
-        print("Usage: python src/make_linear.py <FIRE_EVENT_ID>")
+        print("Usage: python src/util/vis_util/make_linear.py <FIRE_EVENT_ID>")
         raise SystemExit(2)
     else:
         make_plots(sys.argv[1])

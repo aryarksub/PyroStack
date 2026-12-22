@@ -52,7 +52,7 @@ def check_gdffile(event_id):
         bool: True if a GeoPackage file exists; False otherwise.
     """
     fnm = set_gdffile(event_id)
-    return os.path.exists(os.path.expanduser(fnm))
+    return fnm is not None and os.path.exists(os.path.expanduser(fnm))
 
 def set_dd(layer="perimeter"):
     """
@@ -132,8 +132,8 @@ def read_gdf_fire(event_id, layer='perimeter'):
         for k, tp in dd.items():
             gdf[k] = gdf[k].astype(tp)        
     else:
-        gdf = None
         print('File does not exist')
+        return None
 
     gdf_trimmed = trim_gdf_fire(gdf, event_id)
     

@@ -176,7 +176,7 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
         with zipfile.ZipFile(zip_path, 'r') as zip_ref:
             tif_files = [f for f in zip_ref.namelist() if f.endswith('.tif')]
             if not tif_files:
-                raise ValueError(f"No {tif_name} found in the provided zip archive.")
+                raise ValueError(f"No .tif file found in {zip_path}.")
             tif_name = tif_files[0]
 
             zip_ref.extract(tif_name, tmp_dir)
@@ -289,7 +289,8 @@ def process_landfire_variable(landfire_dir, landfire_version, variable, csv_path
                 "height": sliced_data.shape[1],
                 "width": sliced_data.shape[2],
                 "transform": new_transform,
-                "nodata": -9999,
+                # -9999 does not fit unsigned rasters (e.g., Alaska elevation is uint16); keep LANDFIRE's own value there
+                "nodata": -9999 if np.can_cast(np.int16, sliced_data.dtype) else profile["nodata"],
                 "compress": "lzw"
             })
 

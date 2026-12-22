@@ -8,7 +8,7 @@ Purpose:
         Plots an example output figure
 
 Usage:
-    python src/run_pyretechnics.py 
+    python src/pyretechnics/run_pyretechnics.py
         --fire-id FIRE_ID
         --start-day START_DAY
         --duration DURATION
@@ -69,15 +69,13 @@ def parse_args(args=None):
     parser.add_argument(
         '--start-day',
         type=str2float,
-        required=False,
-        default=None,
+        required=True,
         help='Start day of the desired interval to plot.'
     )
     parser.add_argument(
         '--duration',
         type=str2float,
-        required=False,
-        default=None,
+        required=True,
         help='Duration in days of the desired interval to plot.'
     )
     parser.add_argument(
@@ -134,7 +132,8 @@ def get_pyrostack_indices(args, gpkg_path):
     longitude = projected_geometry.centroid.x
     
     t_start_utc = t_start - pd.to_timedelta(round(longitude / 15), unit="hours")
-    t0_tif = (t0_gpkg - pd.to_timedelta(round(longitude / 15), unit="hours") - pd.Timedelta(days=1)).normalize()
+    fire_times = pd.read_csv(os.path.join(args.pyrostack_path, "output", "cubes", args.fid, "fire_times.csv"), parse_dates=["time"])
+    t0_tif = fire_times["time"].iloc[0] # first hour (UTC) of the cube, which may start after the first gpkg entry (trimmed fires)
     
     #4) use difference between timestamps to find the start and end index
     timesteps = int(args.duration * 24)
@@ -354,8 +353,8 @@ def load_and_transform_rasters(args, band_slice):
     canopy_bulk_density_array[np.isnan(canopy_bulk_density_array)] = -9999
 
     # WIND_SPEED
-    wind_speed_10m_array = rasters_dict["wind_speed_10m"]["array"] # miles/hour at 20 ft
-    np.multiply(wind_speed_10m_array, 1.609344 * 1.15, out=wind_speed_10m_array) # convert to km/h at 10 meters
+    wind_speed_10m_array = rasters_dict["wind_speed_10m"]["array"] # miles/hour at 10 meters (version 1.0 was at 20 ft, hence its 1.15 factor)
+    np.multiply(wind_speed_10m_array, 1.609344, out=wind_speed_10m_array) # convert to km/h at 10 meters
 
     # UPWIND_DIRECTION
     upwind_direction_array = rasters_dict["upwind_direction"]["array"]
@@ -404,10 +403,9 @@ def make_simple_plot(args, pre_burn, ignition, toa_matrix, gpkg_path):
 
     # retrieve tif data
     pyrostack_output_dir = os.path.join(args.pyrostack_path, "output", "cubes", args.fid)
-    prefix = 'ak_' if 'AK' in args.fid else ''
-    with rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', prefix + 'elev2020.tif')) as dem_src, \
-         rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', prefix + 'slpd2020.tif')) as slp_src, \
-         rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', prefix + 'asp2020.tif')) as asp_src:
+    with rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', 'elev.tif')) as dem_src, \
+         rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', 'slpd.tif')) as slp_src, \
+         rasterio.open(os.path.join(pyrostack_output_dir, 'veg_fm_topo', 'asp.tif')) as asp_src:
 
         dem = dem_src.read(1)
         slp = slp_src.read(1)
