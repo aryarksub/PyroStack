@@ -4,6 +4,7 @@ notes.txt
 src/temp*
 src/*/temp*
 src/output_folder
+paper_items/
 
 # Final output folder for Zenodo
 pyrostack/
