@@ -8,6 +8,8 @@ import xarray as xr
 
 import util.general_util as gen_util
 import util.processing_util as proc_util
+from util.validation_util import GLOBAL_NULL_VALUE
+import local_store.era5 as local
 
 def download_ERA5_reg_1m(y,m,days,bnds, varERA5 = ['2m_temperature'], tmpfile='ERA5.grib'):
     """
@@ -135,7 +137,7 @@ def convert_era5_nc_to_tif(ds, fid, data_variables):
         # Compute transform (assumes regular grid)
         res_lat = abs(lat[1] - lat[0])
         res_lon = abs(lon[1] - lon[0])
-        transform = from_origin(west=lon[0], north=lat[0], xsize=res_lon, ysize=res_lat)
+        transform = from_origin(west=lon[0] - res_lon / 2, north=lat[0] + res_lat / 2, xsize=res_lon, ysize=res_lat)
 
         # Write to multi-band GeoTIFF
         with rasterio.open(
@@ -151,11 +153,12 @@ def convert_era5_nc_to_tif(ds, fid, data_variables):
             dtype=data.dtype,
             crs="EPSG:4326",
             transform=transform,
+            nodata=GLOBAL_NULL_VALUE,
         ) as dst:
             for i in range(data.shape[0]):
                 dst.write(data[i, :, :], i + 1)
 
-def driver_era5(fid, vars, df_t, bounds, out_nc_file, plot_types=[]):
+def driver_era5(fid, vars, df_t, bounds, out_nc_file, plot_types=[], download=True):
     """
     Driver function for downloading, cropping, resampling, and plotting ERA5 data.
 
@@ -169,10 +172,14 @@ def driver_era5(fid, vars, df_t, bounds, out_nc_file, plot_types=[]):
         out_nc_file (str): Name of file to which final data will be stored (should have .nc suffix for NetCDF format).
         plot_types (list, optional): List of types of data plots should be created for. Available types of data are listed
          in gen_util.var_types. Defaults to [].
+        download (bool, optional): True to download from API; False to retrieve from local storage. Defaults to True.
     """
 
     # Download ERA5 data
-    download_ERA5_reg(fid, df_t, bounds, vars, out_nc_file, redo=False)
+    if download:
+        download_ERA5_reg(fid, df_t, bounds, vars, out_nc_file, redo=False)
+    else:
+        local.read_local_ERA5(fid, df_t, bounds, vars, out_nc_file)
     ds = xr.open_dataset(out_nc_file, engine='netcdf4')
     data_vars = get_data_vars_from_era5_dataset(ds)
     # Convert data for TIF files
@@ -195,8 +202,9 @@ def driver_era5(fid, vars, df_t, bounds, out_nc_file, plot_types=[]):
             for vtype in gen_util.var_types
         ]
 
-        # Change CRS of original data to EPSG:5070
-        proc_util.change_tif_crs(era5_var_fnames[0], era5_var_fnames[1], 'EPSG:5070')
+        # Change CRS of original data to projected coordinates
+        crs_projected = proc_util.get_crs_projected(fid)
+        proc_util.change_tif_crs(era5_var_fnames[0], era5_var_fnames[1], crs_projected)
         # Resample CRS-converted data to resolution of 9000m (9km)
         proc_util.resample_tif(era5_var_fnames[1], era5_var_fnames[2], 9000)
 

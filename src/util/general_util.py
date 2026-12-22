@@ -26,6 +26,8 @@ subdir_type_original = 'original'
 subdir_type_converted = 'converted'
 subdir_type_resample = 'resample'
 
+fuel_structure_vars = ['cc', 'ch', 'cbd', 'cbh']
+
 dir_output = 'output'
 dir_sum_vis = 'sum_vis' # summary visualizations
 dir_cubes = 'cubes' # top-level dir for cube outputs
@@ -41,6 +43,31 @@ data_sources = [subdir_era5, subdir_pyr, subdir_lf, subdir_feds]#, subdir_frp]
 var_types = [subdir_type_original, subdir_type_converted, subdir_type_resample]
 
 data_batches = [subdir_vis, subdir_lrc, subdir_hrc, subdir_fuel_structure, subdir_vfmt, subdir_firespread]#, subdir_frp]
+
+var_to_catype = {
+    "d2m" : False,
+    "sp" : False,
+    "t2m" : False,
+    "tp" : False,
+    "lh" : False,
+    "lw" : False,
+    "m1" : False,
+    "m10" : False,
+    "m100" : False,
+    "wd" : True,
+    "ws" : False,
+    "cbd" : False,
+    "cbh" : False,
+    "cc" : False,
+    "ch": False,
+    "evt" : True,
+    "fbfm13" : True,
+    "fbfm40" : True,
+    "roads" : True,
+    "asp" : True,
+    "elev" : False,
+    "slpd" : False,
+}
 
 def create_dirs_for_fire(fid):
     """
@@ -163,6 +190,8 @@ def get_out_batch_for_tif(tif):
     with rasterio.open(tif) as src:
         res_x, res_y = src.transform.a, -src.transform.e
         assert res_x == res_y
+
+    path = Path(tif)
     
     # ERA5 variables have resolution 9000m and are under the "low-resolution climate" batch
     if res_x == 9000 and subdir_era5 in tif:
@@ -171,7 +200,7 @@ def get_out_batch_for_tif(tif):
     elif res_x == 600 and subdir_pyr in tif:
         return subdir_hrc
     # Pyregence variables that have resolution 30m are under the "fuel structure" batch
-    elif res_x == 30 and subdir_pyr in tif:
+    elif res_x == 30 and (subdir_pyr in tif or path.stem in fuel_structure_vars):
         return subdir_fuel_structure
     # LANDFIRE variables have their own batch ("vfmt" -> vegetation, fuel model, topography)
     elif subdir_lf in tif:

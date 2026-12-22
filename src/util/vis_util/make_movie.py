@@ -243,7 +243,7 @@ def _secondary_time_axis(ax, local2utc, utc2local, lo_local, hi_local):
 
 def make_trio_over_dem(fid: str, df: pd.DataFrame, local2utc, utc2local,
                        movies_dir: Path, fire_name: str, cube_dirs: dict):
-    dem_path = cube_dirs["veg_fm_topo"] / "elev2020.tif"
+    dem_path = cube_dirs["veg_fm_topo"] / "elev.tif"
     spread_dir = cube_dirs["fire_spread"]
     fpaths = {
         "fline":  spread_dir / "fline.tif",
@@ -682,7 +682,7 @@ def make_combo_over_evt(fid: str, df: pd.DataFrame, local2utc, utc2local,
 
 def make_combo_over_dem(fid: str, df: pd.DataFrame, local2utc, utc2local,
                         movies_dir: Path, fire_name: str, cube_dirs: dict):
-    dem_path = cube_dirs["veg_fm_topo"] / "elev2020.tif"
+    dem_path = cube_dirs["veg_fm_topo"] / "elev.tif"
     spread_dir = cube_dirs["fire_spread"]
     fline_path = spread_dir / "fline.tif"
     fperim_path = spread_dir / "farea.tif"
@@ -855,7 +855,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 1:
         make_movies(fid_to_use)
     elif len(sys.argv) != 2:
-        print("Usage: python src/make_movie.py <FIRE_EVENT_ID>")
+        print("Usage: python src/util/vis_util/make_movie.py <FIRE_EVENT_ID>")
         raise SystemExit(2)
     else:
         make_movies(sys.argv[1])

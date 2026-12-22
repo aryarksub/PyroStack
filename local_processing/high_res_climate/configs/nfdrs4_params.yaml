@@ -1,0 +1,62 @@
+# NFDRS4 parameters.
+
+# Dead sticks: the values firelab's NFDRS4_cli passes to Set{One,Ten,Hundred}HourParams. The
+# other stick parameters are derived from the radius, as in the C++ (nodes -1 = derived).
+# After a gap of more than 30 days the C++ re-initialises and resets adsorption rate, max
+# local moisture, density and desorption rate to the library defaults; the port does the same.
+dead:
+  one_hr:     {radius: 0.2,  adsorption_rate: 0.462252733, max_local_moisture: 0.35, stick_density: 0.400, desorption_rate: 0.06, nodes: -1}
+  ten_hr:     {radius: 0.64, adsorption_rate: 0.079548303, max_local_moisture: 0.35, stick_density: 0.400, desorption_rate: 0.06, nodes: -1}
+  hundred_hr: {radius: 2.0,  adsorption_rate: 0.06,        max_local_moisture: 0.35, stick_density: 0.400, desorption_rate: 0.06, nodes: -1}
+  barometric_pressure_cal_cm3: 0.02179999999
+
+# Live fuels: the C++ defaults.
+herb:
+  MaxGSI: 1.0
+  GreenupThreshold: 0.5
+  MinLFMVal: 30.0      # %
+  MaxLFMVal: 250.0     # %
+  MAPeriod: 21         # days
+  TminMin: -2.0        # degC
+  TminMax: 5.0
+  VPDMin: 900.0        # Pa
+  VPDMax: 4100.0
+  DaylMin: 36000.0     # s
+  DaylMax: 39600.0
+  UseVPDAvg: false
+  UseRTPrecip: false
+  nPrecipDays: 30      # used only if UseRTPrecip
+  rtPrecipMin: 0.5
+  rtPrecipMax: 1.5
+  # IsAnnual is per cell and year, from the static store
+
+woody:
+  MaxGSI: 1.0
+  GreenupThreshold: 0.5
+  MinLFMVal: 60.0
+  MaxLFMVal: 200.0
+  MAPeriod: 21
+  TminMin: -2.0
+  TminMax: 5.0
+  VPDMin: 900.0
+  VPDMax: 4100.0
+  DaylMin: 36000.0
+  DaylMax: 39600.0
+  UseVPDAvg: false
+  UseRTPrecip: false
+  nPrecipDays: 30      # used only if UseRTPrecip
+  rtPrecipMin: 0.5
+  rtPrecipMax: 1.5
+  IsAnnual: false
+
+driver:
+  fuel_model: Y
+  RegObsHour: 13       # local standard time
+  SNOWDAYS_TRIGGER: 5
+  nPrecipQueueDays: 90
+  # Live-fuel products, both from one run: daymet_climatology (per-cell MaxGSI, `static
+  # gsi-max`) -> live/; constant (MaxGSI above) -> live_gsi1/
+  gsi_max_modes: [daymet_climatology, constant]
+  dead_model: nfdrs4           # nfdrs4 -> fm/ | simard_lag (fmpipe/simard_lag.py) -> fm_simard_lag/
+  snow_frac_threshold: 0.5     # snow-covered fraction of the cell that counts as a snow day
+  annual_frac_threshold: 0.5   # annual share of the cell's vegetated EVT pixels that sets IsAnnual

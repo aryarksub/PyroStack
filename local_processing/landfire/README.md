@@ -14,3 +14,6 @@ The workflow automates the process of categorizing fire events by their optimal 
     Loads full-extent `.tif` files from the local LANDFIRE archives (which must be pre-downloaded from [landfire.gov](https://www.landfire.gov/)) into memory and rapidly slices them into each fire's respective spatial domain.
 * `process_lf_version.sh`  
     A shell script that streamlines the pipeline, allowing you to iteratively process all variables for a single LANDFIRE version in a single execution.
+* `convert_to_zipped_tif.py`
+    Converts legacy ESRI rasters from LF2010 to tif format.
+

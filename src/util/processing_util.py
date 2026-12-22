@@ -3,6 +3,7 @@ import numpy as np
 import pandas as pd
 import rasterio
 from rasterio.warp import calculate_default_transform, reproject, Resampling
+from rasterio.transform import from_origin
 from rasterio.windows import from_bounds, Window
 import xarray as xr
 import multiprocessing as mpc
@@ -10,6 +11,7 @@ import os
 import psutil
 
 from util.validation_util import GLOBAL_NULL_VALUE
+from util.general_util import var_to_catype
 
 TOT_THREADS = mpc.cpu_count()
 USE_THREADS = max(1, TOT_THREADS // 4)
@@ -22,7 +24,6 @@ gdal_cache_mb = int(available_ram * 0.2 / 1024 / 1024)
 # Clamp to reasonable bounds
 gdal_cache_mb = max(1024, min(gdal_cache_mb, 16384))
 os.environ["GDAL_CACHEMAX"] = str(gdal_cache_mb)
-
 
 def bufferbnds(bnds, res=0.005, bufgd=1):
     """
@@ -158,8 +159,10 @@ def change_tif_crs(in_tif_file, out_tif_file, new_crs):
             'crs': new_crs,
             'transform': transform,
             'width': width,
-            'height': height
+            'height': height,
+            'nodata': src.nodata if src.nodata is not None else GLOBAL_NULL_VALUE
         })
+        nodata = kwargs['nodata']
 
         with rasterio.open(out_tif_file, 'w', **kwargs) as dst:
             for i in range(1, src.count + 1):  # assuming each time-band is a separate band
@@ -170,6 +173,8 @@ def change_tif_crs(in_tif_file, out_tif_file, new_crs):
                     src_crs=src.crs,
                     dst_transform=transform,
                     dst_crs=new_crs,
+                    dst_nodata=nodata,
+                    init_dest_nodata=True,
                     resampling=Resampling.nearest,  # or bilinear/cubic etc.
                     num_threads=USE_THREADS
                 )
@@ -224,6 +229,7 @@ def resample_tif(in_tif, out_tif, target_res=None, catype=False):
             blockysize=512,
             interleave="band",
             compress="lzw",
+            nodata=src.nodata if src.nodata is not None else GLOBAL_NULL_VALUE,
         )
 
         with rasterio.open(out_tif, "w", **profile) as dst:
@@ -238,9 +244,23 @@ def resample_tif(in_tif, out_tif, target_res=None, catype=False):
                     src_transform=src.transform,
                     src_crs=src.crs,
                     dst_transform=transform,
+                    dst_nodata=profile['nodata'],
+                    init_dest_nodata=True,
                     dst_crs=src.crs,
                     resampling=resampling
                 )
+
+def get_catype_from_tif_path(tif_path):
+    """
+    Returns whether a tif is categorical given it's basename.
+
+    Args:
+        tif_path (str): Path of the TIF file.
+    """
+    
+    filename = os.path.basename(tif_path)
+    basename, _ = os.path.splitext(filename)
+    return var_to_catype.get(basename)
 
 def crop_tif_based_on_area(in_tif, out_tif, bounds):
     """
@@ -252,29 +272,41 @@ def crop_tif_based_on_area(in_tif, out_tif, bounds):
         bounds (list): List of bounding box coordinates in the same CRS as the input TIF. There should be
          four coordinates: x_min, y_min, x_max, y_max.
     """
+
+    catype = get_catype_from_tif_path(in_tif)
+    resampling = Resampling.nearest if catype else Resampling.bilinear
+
     with rasterio.open(in_tif) as src:
-        # Create a window from the bounding box
-        x1,y1,x2,y2 = bounds
-        window = from_bounds(x1, y1, x2, y2, transform=src.transform)
-        # Round window bounds up to make sure we get the entire fire area
-        window = Window(window.col_off, window.row_off, int(round(window.width)), int(round(window.height)))
+        x1, y1, x2, y2 = bounds
+        xres, yres = src.res
 
-        # Read the data within the window
-        data = src.read(window=window)
+        width = int(round((x2 - x1) / xres))
+        height = int(round((y2 - y1) / yres))
+        new_transform = from_origin(x1, y2, xres, yres)
 
-        # Compute the new transform for the cropped window
-        new_transform = src.window_transform(window)
-
-        # Define new metadata
+        nodata = src.nodata if src.nodata is not None else GLOBAL_NULL_VALUE
         new_meta = src.meta.copy()
         new_meta.update({
-            "height": data.shape[1],
-            "width": data.shape[2],
-            "transform": new_transform
+            "height": height,
+            "width": width,
+            "transform": new_transform,
+            "nodata": nodata,
         })
 
-        with rasterio.open(out_tif, 'w', **new_meta) as dst:
-            dst.write(data)
+        with rasterio.open(out_tif, "w", **new_meta) as dst:
+            for i in range(1, src.count + 1):
+                reproject(
+                    source=rasterio.band(src, i),
+                    destination=rasterio.band(dst, i),
+                    src_transform=src.transform,
+                    src_crs=src.crs,
+                    dst_transform=new_transform,
+                    dst_crs=src.crs,
+                    src_nodata=nodata,
+                    dst_nodata=nodata,
+                    init_dest_nodata=True,
+                    resampling=resampling,
+                )
 
 def pad_bounds_to_resolution_multiple(bounds, coarsest_res=9000):
     """
@@ -392,3 +424,18 @@ def convert_null_values_to_nan(in_tif, out_tif=None, null_values=[GLOBAL_NULL_VA
         dst.write(data.astype("float32"))
 
     return out_tif
+
+def get_crs_projected(event_id):
+    """
+    Get the projected coordinate system for the given fire event:
+        CONUS fires --> EPSG:5070
+        AK fires --> EPSG:3338
+
+    Args:
+        event_id (str): Fire event ID.
+
+    Returns:
+        crs: EPSG string for the projected coordinate system.
+    """
+
+    return 'EPSG:3338' if event_id.startswith('AK') else 'EPSG:5070'
